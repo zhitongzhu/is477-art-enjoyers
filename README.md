@@ -86,7 +86,11 @@ The cleaning process improved date format consistency and validity while preserv
 #### Reproducibility and Data Integrity:
 The original datasets were preserved in data/cleaned/. SHA-256 integrity verification confirmed that our original datasets remained unchanged after the initial cleaning. The cleaned datasets retain the input structures required by integrate.py. The run_all.py workflow was updated in order to execute data cleaning, post-cleaning quality assessment, as well as quality comparison before integration. 
 
-
+#### Cleaning Outputs:
+Summary of Cleaning Operations: results/cleaning_summary.csv
+Post-cleaning quality assessment: results/cleaned_quality.csv
+Quality Comparison: results/quality_comparison.csv
+Flagging date values and timing conflicts: results/unresolved_quality_issues.csv
 ### Post-integration quality assessment
 
 [`scripts/assess_integration.py`](scripts/assess_integration.py) measures the integrated data on all four dimensions. It writes [`results/integration/post_integration_quality.csv`](results/integration/post_integration_quality.csv).
