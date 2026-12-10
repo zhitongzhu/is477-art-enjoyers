@@ -12,7 +12,7 @@
 
 - Documented the matching rules and data dictionary.
 
-**Jared: Data Acquisition and Storage
+**Jared: Data Acquisition and Storage**
 - Acquired and organized datasets from the Metropolitan Museum of Art, Cleveland Museum of Art, and Wikidata.
 - Developed scripts/acquire_met.py, scripts/acquire_cleveland.py, and scripts/acquire_wikidata.py to retrieve source data.
 - Implemented automated Box downloads for large datasets and SHA-256 checksum verification to ensure data integrity.
