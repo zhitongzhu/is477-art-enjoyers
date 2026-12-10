@@ -1,6 +1,5 @@
 
 from pathlib import Path
-import argparse
 import hashlib
 import subprocess
 import sys
@@ -9,25 +8,23 @@ ROOT = Path(__file__).resolve().parent
 RAW_DIR = ROOT / "data" / "raw"
 
 DATASETS = [
-    {
-        "name": "Met",
-        "script": "scripts/acquire_met.py",
-        "data": "met_artworks.csv",
-        "checksum": "met_sha256.txt",
-    },
-    {
-        "name": "Cleveland",
-        "script": "scripts/acquire_cleveland.py",
-        "data": "cleveland_artworks.json",
-        "checksum": "cleveland_sha256.txt",
-    },
-    {
-        "name": "Wikidata",
-        "script": "scripts/acquire_wikidata.py",
-        "data": "wikidata_artists.json",
-        "checksum": "wikidata_sha256.txt",
-    },
+    ("met_artworks.csv", "met_sha256.txt"),
+    ("cleveland_artworks.json", "cleveland_sha256.txt"),
+    ("wikidata_artists.json", "wikidata_sha256.txt"),
 ]
+
+
+def run_script(script, *args):
+    path = ROOT / "scripts" / script
+
+    if not path.is_file():
+        raise FileNotFoundError(f"Missing script: {path}")
+
+    subprocess.run(
+        [sys.executable, str(path), *args],
+        cwd=ROOT,
+        check=True,
+    )
 
 
 def verify_checksum(data_path, checksum_path):
@@ -36,93 +33,67 @@ def verify_checksum(data_path, checksum_path):
     ).strip().lower()
 
     if len(expected) != 64:
-        raise ValueError(
-            f"Invalid SHA-256 checksum: {checksum_path.name}"
-        )
+        raise ValueError(f"Invalid checksum: {checksum_path}")
 
     sha256 = hashlib.sha256()
 
     with data_path.open("rb") as file:
-        for chunk in iter(
-            lambda: file.read(1024 * 1024), b""
-        ):
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
             sha256.update(chunk)
 
     actual = sha256.hexdigest()
 
     if actual != expected:
         raise ValueError(
-            f"Checksum mismatch: {data_path.name}"
+            f"Checksum mismatch: {data_path.name}\n"
+            f"Expected: {expected}\n"
+            f"Actual: {actual}"
         )
 
-    print(f"[VERIFIED] {data_path.name}")
-
-
-def acquire_dataset(dataset):
-    name = dataset["name"]
-    data_path = RAW_DIR / dataset["data"]
-    checksum_path = RAW_DIR / dataset["checksum"]
-
-    if data_path.is_file():
-        if not checksum_path.is_file():
-            raise FileNotFoundError(
-                f"Missing checksum for {name}"
-            )
-
-        verify_checksum(data_path, checksum_path)
-        print(f"[SKIPPED] {name}: existing snapshot")
-        return
-
-    if checksum_path.is_file():
-        raise FileNotFoundError(
-            f"{name} data is missing, but its checksum "
-            "exists. Restore the matching snapshot "
-            "rather than downloading a different version."
-        )
-
-    script = ROOT / dataset["script"]
-
-    if not script.is_file():
-        raise FileNotFoundError(
-            f"Missing acquisition script: {script}"
-        )
-
-    print(f"[RUNNING] {name} acquisition", flush=True)
-
-    subprocess.run(
-        [sys.executable, str(script)],
-        cwd=ROOT,
-        check=True,
-    )
-
-    if not data_path.is_file():
-        raise RuntimeError(
-            f"Expected output missing: {data_path.name}"
-        )
-
-    if not checksum_path.is_file():
-        raise RuntimeError(
-            f"Expected checksum missing: {checksum_path.name}"
-        )
-
-    verify_checksum(data_path, checksum_path)
-    print(f"[SUCCESS] {name} acquisition")
+    print(f"[VERIFIED] {data_path.name}", flush=True)
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Museum data workflow orchestrator"
-    )
-    parser.parse_args()
-
-    print("Starting IS 477 museum data workflow")
-
     RAW_DIR.mkdir(parents=True, exist_ok=True)
 
     try:
-        # Met must be processed before Wikidata.
-        for dataset in DATASETS:
-            acquire_dataset(dataset)
+        print("\n[1/7] Dataset acquisition", flush=True)
+        run_script("download_box.py")
+
+        print("\n[2/7] SHA-256 integrity verification", flush=True)
+
+        for data_name, checksum_name in DATASETS:
+            verify_checksum(
+                RAW_DIR / data_name,
+                RAW_DIR / checksum_name,
+            )
+
+        print("\n[3/7] Source data quality assessment", flush=True)
+        run_script("assess_quality.py")
+
+        print("\n[4/7] Data integration and record linkage", flush=True)
+        run_script(
+            "integrate.py",
+            "--out", "results/integration",
+            "--integrated-out", "data/integrated",
+            "--year-tolerance", "2",
+            "--sample-cleveland", "0",
+            "--seed", "477",
+        )
+
+        print("\n[5/7] Post-integration quality assessment", flush=True)
+        run_script(
+            "assess_integration.py",
+            "--results", "results/integration",
+            "--integrated",
+            "data/integrated/artwork_artist_integrated.csv",
+        )
+
+        print("\n[6/7] Data analysis", flush=True)
+        run_script("analyze_data.py")
+
+        print("\n[7/7] Data visualization", flush=True)
+        run_script("visualize.py")
 
     except (
         OSError,
@@ -130,11 +101,10 @@ def main():
         RuntimeError,
         subprocess.CalledProcessError,
     ) as error:
-        print(f"[FAILED] {error}", file=sys.stderr)
+        print(f"\n[FAILED] {error}")
         return 1
 
-    print("\nAcquisition and integrity checks complete.")
-    print("Remaining workflow stages are not connected.")
+    print("\n[SUCCESS] All workflow stages completed.")
     return 0
 
 

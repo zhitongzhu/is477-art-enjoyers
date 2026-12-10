@@ -1,58 +1,156 @@
 
-# Museum Data Integration Workflow
+# Workflow Documentation
 
-## Workflow Overview
+## Overview
+
+The project uses a modular Python workflow to reproduce
+the acquisition, verification, integration, assessment,
+analysis, and visualization of museum collection data.
+
+The main entry point is [run_all.py](../run_all.py).
+
+## Workflow Diagram
 
 ```mermaid
 flowchart TD
-    A[Met Acquisition] --> D[Integrity Verification]
-    B[Cleveland Acquisition] --> D
-    A --> C[Wikidata Acquisition]
-    C --> D
-
-    D --> E[Pre-integration Quality Assessment]
-    E --> F[Data Cleaning]
-    F --> G[Data Integration and Record Linkage]
-    G --> H[Post-integration Quality Assessment]
-    H --> I[Data Analysis]
-    I --> J[Visualization and Reporting]
+    A[Met and Cleveland Box Snapshots] --> D[Dataset Retrieval]
+    B[Wikidata GitHub Snapshot] --> E[SHA-256 Verification]
+    D --> E
+    E --> F[Source Data Quality Assessment]
+    F --> G[Normalization and Duplicate Resolution]
+    G --> H[Record Linkage and Fuzzy Matching]
+    H --> I[Integrated Dataset]
+    I --> J[Post-integration Quality Assessment]
+    J --> K[Data Analysis]
+    K --> L[Visualization]
+    L --> M[Research Findings]
 ```
 
-## Workflow Orchestration
+## Workflow Components
 
-The project uses `run_all.py` to coordinate
-separate Python scripts.
+| Stage | Script | Output |
+|---|---|---|
+| 1. Dataset retrieval | [download_box.py](../scripts/download_box.py) | Raw museum datasets |
+| 2. Integrity verification | [run_all.py](../run_all.py) | SHA-256 validation |
+| 3. Source quality assessment | [assess_quality.py](../scripts/assess_quality.py) | preliminary_quality.csv |
+| 4. Integration | [integrate.py](../scripts/integrate.py) | Integrated datasets and matching results |
+| 5. Post-integration assessment | [assess_integration.py](../scripts/assess_integration.py) | post_integration_quality.csv |
+| 6. Analysis | [analyze_data.py](../scripts/analyze_data.py) | Four analytical CSV files |
+| 7. Visualization | [visualize.py](../scripts/visualize.py) | Four PNG figures |
 
-### Currently Implemented
+## Data Acquisition and Integrity
 
-- Acquisition script orchestration
-- Existing dataset detection
-- SHA-256 integrity verification
-- Error handling and failure reporting
-- Dependency ordering between Met and Wikidata
+The Met and Cleveland datasets are retrieved from Box
+using the automated download script.
 
-### Pending Implementation
+The Wikidata snapshot is stored in the GitHub repository.
 
-- Pre-integration quality assessment
-- Data cleaning
-- Data integration and record linkage
-- Post-integration quality assessment
-- Data analysis and visualization
+All three datasets are verified against their original
+SHA-256 checksums before processing.
 
-## Current Issue
+The [.gitattributes](../.gitattributes) configuration
+prevents automatic line-ending conversion in raw data
+files.
 
-The Wikidata dataset checksum does not match
-the recorded SHA-256 value.
+A previously encountered Wikidata checksum discrepancy
+was resolved by restoring the verified original bytes.
 
-The issue has been identified during workflow
-testing and requires confirmation of the
-correct dataset snapshot and checksum.
+The workflow terminates if integrity verification fails.
 
-## Future Development
+## Data Integration
 
-Additional scripts will be integrated after
-their interfaces, inputs, and outputs have
-been confirmed with the team.
+The integration process performs:
 
-The final workflow will support reproducible
-execution from a fresh GitHub clone.
+- Creator name normalization.
+- Multi-creator record parsing.
+- Artist identifier resolution.
+- Duplicate artist record merging.
+- Wikidata QID-based linkage.
+- Exact name and life-year matching.
+- Fuzzy name matching.
+- Biographical information enrichment.
+
+Integration parameters:
+
+- Year tolerance: 2
+- Random seed: 477
+- Cleveland sample size: 0 (all creators)
+
+The current integration contains 536,240 artwork-creator
+associations.
+
+The workflow includes internal normalization and duplicate
+resolution, but separate source-level cleaning has not
+yet been incorporated.
+
+See [Integration Plan](integration_plan.md) for details.
+
+## Post-integration Quality Assessment
+
+The assessment script generates 32 metrics covering:
+
+- Accuracy
+- Completeness
+- Consistency
+- Timeliness
+
+The latest assessment identified no duplicate
+artwork-creator keys and no join-related row inflation.
+
+See [Quality Assessment Results](../results/integration/post_integration_quality.csv).
+
+## Data Analysis and Visualization
+
+The analytical workflow addresses four research questions:
+
+1. Artist nationality distribution.
+2. Historical representation.
+3. Shared artists across museums.
+4. Biographical completeness before and after enrichment.
+
+The shared artist analysis includes confirmed and probable
+fuzzy matches. Probable matches remain uncertain and
+should not be interpreted as independently verified
+artist identities.
+
+Analytical outputs:
+
+- [Analysis Results](../results/analysis/)
+- [Visualizations](../results/figures/)
+- [Integration Summary](../results/integration/match_summary.json)
+
+## Execution
+
+Install the dependencies listed in
+[requirements.txt](../requirements.txt).
+
+From the repository root, execute:
+
+```bash
+python run_all.py
+```
+
+The workflow executes all seven stages sequentially
+and stops when a required stage fails.
+
+## Reproducibility Status
+
+All seven stages have been executed successfully,
+including the updated integration and analysis scripts.
+
+All three raw datasets passed SHA-256 verification.
+
+Independent Box download tests also passed checksum
+verification.
+
+A final uninterrupted execution and fresh-clone test
+remain to be completed.
+
+## Supporting Documentation
+
+- [README](../README.md)
+- [Data Dictionary](data_dictionary.md)
+- [Integrated Data Dictionary](integrated_data_dictionary.md)
+- [Integration Plan](integration_plan.md)
+- [Machine-readable Metadata](../metadata.json)
+- [Data Licensing](../DATA_LICENSE.md)
