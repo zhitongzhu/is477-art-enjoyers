@@ -1,261 +1,156 @@
 
-# Museum Data Integration Workflow
+# Workflow Documentation
 
-## 1. Workflow Overview
+## Overview
 
-The project uses a modular Python workflow to retrieve,
-verify, assess, integrate, analyze, and visualize museum
-collection data.
+The project uses a modular Python workflow to reproduce
+the acquisition, verification, integration, assessment,
+analysis, and visualization of museum collection data.
 
-The workflow is coordinated by `run_all.py`.
+The main entry point is [run_all.py](../run_all.py).
+
+## Workflow Diagram
 
 ```mermaid
 flowchart TD
-    A[Met Dataset - Box] --> D[download_box.py]
-    B[Cleveland Dataset - Box] --> D
-    D --> E[SHA-256 Integrity Verification]
-    C[Wikidata Dataset - GitHub] --> E
-
-    E --> F{Integrity Verified?}
-    F -->|Yes| G[assess_quality.py]
-    F -->|No| X[Stop Workflow]
-    F -->|Explicit Wikidata Override| W[Preliminary Results Only]
-    W --> G
-
-    G --> H[integrate.py]
-    H --> I[Integrated Artwork-Artist Dataset]
-    I --> J[analyze_data.py]
-
-    J --> K[Nationality Distribution]
-    J --> L[Historical Representation]
-    J --> M[Shared Artists]
-    J --> N[Biographical Completeness]
-
-    K --> O[visualize.py]
-    L --> O
-    M --> O
-    N --> O
-
-    O --> P[Research Figures]
-    P --> Q[README and Final Report]
+    A[Met and Cleveland Box Snapshots] --> D[Dataset Retrieval]
+    B[Wikidata GitHub Snapshot] --> E[SHA-256 Verification]
+    D --> E
+    E --> F[Source Data Quality Assessment]
+    F --> G[Normalization and Duplicate Resolution]
+    G --> H[Record Linkage and Fuzzy Matching]
+    H --> I[Integrated Dataset]
+    I --> J[Post-integration Quality Assessment]
+    J --> K[Data Analysis]
+    K --> L[Visualization]
+    L --> M[Research Findings]
 ```
 
-## 2. Workflow Orchestration
+## Workflow Components
 
-The main workflow orchestrator is
-[run_all.py](../run_all.py).
-
-Each stage is implemented as a separate Python script
-or verification function.
-
-The orchestrator executes stages in dependency order
-and stops when a required stage fails.
-
-| Stage | Component | Purpose |
+| Stage | Script | Output |
 |---|---|---|
-| 1 | [download_box.py](../scripts/download_box.py) | Retrieve museum dataset snapshots from Box |
-| 2 | [run_all.py](../run_all.py) | Verify source files using SHA-256 checksums |
-| 3 | [assess_quality.py](../scripts/assess_quality.py) | Assess source data quality |
-| 4 | [integrate.py](../scripts/integrate.py) | Perform artist matching and data integration |
-| 5 | [analyze_data.py](../scripts/analyze_data.py) | Generate analytical results |
-| 6 | [visualize.py](../scripts/visualize.py) | Generate research visualizations |
+| 1. Dataset retrieval | [download_box.py](../scripts/download_box.py) | Raw museum datasets |
+| 2. Integrity verification | [run_all.py](../run_all.py) | SHA-256 validation |
+| 3. Source quality assessment | [assess_quality.py](../scripts/assess_quality.py) | preliminary_quality.csv |
+| 4. Integration | [integrate.py](../scripts/integrate.py) | Integrated datasets and matching results |
+| 5. Post-integration assessment | [assess_integration.py](../scripts/assess_integration.py) | post_integration_quality.csv |
+| 6. Analysis | [analyze_data.py](../scripts/analyze_data.py) | Four analytical CSV files |
+| 7. Visualization | [visualize.py](../scripts/visualize.py) | Four PNG figures |
 
-## 3. Data Acquisition
+## Data Acquisition and Integrity
 
-The original acquisition scripts are retained to document
-how the source datasets were collected:
+The Met and Cleveland datasets are retrieved from Box
+using the automated download script.
 
-- [Met Acquisition](../scripts/acquire_met.py)
-- [Cleveland Acquisition](../scripts/acquire_cleveland.py)
-- [Wikidata Acquisition](../scripts/acquire_wikidata.py)
+The Wikidata snapshot is stored in the GitHub repository.
 
-For reproducibility, the current workflow uses preserved
-dataset snapshots rather than downloading updated records
-from the original providers.
+All three datasets are verified against their original
+SHA-256 checksums before processing.
 
-The Met and Cleveland datasets are stored externally on
-Box because of their file sizes.
+The [.gitattributes](../.gitattributes) configuration
+prevents automatic line-ending conversion in raw data
+files.
 
-The Wikidata dataset is stored in the GitHub repository.
+A previously encountered Wikidata checksum discrepancy
+was resolved by restoring the verified original bytes.
 
-The download script retrieves the museum datasets and
-places them in `data/raw/`.
+The workflow terminates if integrity verification fails.
 
-Existing museum datasets are checked before downloading
-to avoid unnecessary repeated downloads.
+## Data Integration
 
-## 4. Data Integrity Verification
+The integration process performs:
 
-SHA-256 checksums are used to verify that the source
-datasets match their recorded snapshots.
+- Creator name normalization.
+- Multi-creator record parsing.
+- Artist identifier resolution.
+- Duplicate artist record merging.
+- Wikidata QID-based linkage.
+- Exact name and life-year matching.
+- Fuzzy name matching.
+- Biographical information enrichment.
 
-| Dataset | Checksum File | Current Status |
-|---|---|---|
-| Met | [met_sha256.txt](../data/raw/met_sha256.txt) | Verified |
-| Cleveland | [cleveland_sha256.txt](../data/raw/cleveland_sha256.txt) | Verified |
-| Wikidata | [wikidata_sha256.txt](../data/raw/wikidata_sha256.txt) | Mismatch under investigation |
+Integration parameters:
 
-Both museum datasets have been successfully downloaded
-into an independent temporary directory and verified
-against their recorded checksums.
+- Year tolerance: 2
+- Random seed: 477
+- Cleveland sample size: 0 (all creators)
 
-The default workflow stops when integrity verification fails.
+The current integration contains 536,240 artwork-creator
+associations.
 
-## 5. Data Quality Assessment
+The workflow includes internal normalization and duplicate
+resolution, but separate source-level cleaning has not
+yet been incorporated.
 
-The quality assessment stage examines source data
-characteristics, including missing values, duplicate
-records, and date-related issues.
+See [Integration Plan](integration_plan.md) for details.
 
-Script:
-[assess_quality.py](../scripts/assess_quality.py).
+## Post-integration Quality Assessment
 
-Output:
-[preliminary_quality.csv](../results/preliminary_quality.csv).
+The assessment script generates 32 metrics covering:
 
-The assessment provides evidence for subsequent cleaning
-and integration decisions.
+- Accuracy
+- Completeness
+- Consistency
+- Timeliness
 
-A separate final data cleaning stage has not yet been
-connected to the workflow.
+The latest assessment identified no duplicate
+artwork-creator keys and no join-related row inflation.
 
-## 6. Data Integration and Record Linkage
+See [Quality Assessment Results](../results/integration/post_integration_quality.csv).
 
-The integration stage combines museum artwork records
-with artist information retrieved from Wikidata.
+## Data Analysis and Visualization
 
-The integration process uses available identifiers,
-artist names, and biographical information to support
-artist matching.
+The analytical workflow addresses four research questions:
 
-Script:
-[integrate.py](../scripts/integrate.py).
+1. Artist nationality distribution.
+2. Historical representation.
+3. Shared artists across museums.
+4. Biographical completeness before and after enrichment.
 
-The workflow uses a year tolerance of 2 and a random
-seed of 477.
+The shared artist analysis includes confirmed and probable
+fuzzy matches. Probable matches remain uncertain and
+should not be interpreted as independently verified
+artist identities.
 
-The primary generated dataset is:
+Analytical outputs:
 
-`data/integrated/artwork_artist_integrated.csv`
+- [Analysis Results](../results/analysis/)
+- [Visualizations](../results/figures/)
+- [Integration Summary](../results/integration/match_summary.json)
 
-The integrated dataset is generated locally and is not
-committed to GitHub.
+## Execution
 
-Additional integration documentation is available in
-[integration_plan.md](integration_plan.md).
+Install the dependencies listed in
+[requirements.txt](../requirements.txt).
 
-## 7. Data Analysis
-
-The analysis stage addresses four research questions.
-
-| Research Question | Output |
-|---|---|
-| RQ1: How does artist nationality representation differ between museums? | [nationality_distribution.csv](../results/analysis/nationality_distribution.csv) |
-| RQ2: How does nationality representation vary across historical periods? | [historical_representation.csv](../results/analysis/historical_representation.csv) |
-| RQ3: Which artists appear in both museum collections? | [shared_artists.csv](../results/analysis/shared_artists.csv) |
-| RQ4: How does Wikidata integration affect biographical completeness? | [biographical_completeness.csv](../results/analysis/biographical_completeness.csv) |
-
-Script:
-[analyze_data.py](../scripts/analyze_data.py).
-
-The analysis uses distinct artist identifiers and distinct
-artwork identifiers where appropriate to reduce double counting.
-
-Biographical completeness is evaluated by comparing
-museum-recorded and integrated birth and death year fields.
-
-Field definitions and analytical units are documented in
-[data_dictionary.md](data_dictionary.md).
-
-## 8. Visualization
-
-The visualization stage converts analytical CSV outputs
-into research figures.
-
-Script:
-[visualize.py](../scripts/visualize.py).
-
-Generated figures:
-
-- [Nationality Distribution](../results/figures/nationality_distribution.png)
-- [Historical Representation](../results/figures/historical_representation.png)
-- [Shared Artists](../results/figures/shared_artists.png)
-- [Biographical Completeness](../results/figures/biographical_completeness.png)
-
-These figures support interpretation of the research
-questions and reporting in the project README.
-
-## 9. Running the Workflow
-
-The workflow has been tested using Python 3.10.11.
-
-Install the required software dependencies:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-Run the standard workflow:
+From the repository root, execute:
 
 ```bash
 python run_all.py
 ```
 
-The standard workflow requires all source datasets to
-pass integrity verification.
+The workflow executes all seven stages sequentially
+and stops when a required stage fails.
 
-### Preliminary Development Mode
+## Reproducibility Status
 
-During development, the following command allows
-execution despite the known Wikidata checksum mismatch:
+All seven stages have been executed successfully,
+including the updated integration and analysis scripts.
 
-```bash
-python run_all.py --allow-wikidata-mismatch
-```
+All three raw datasets passed SHA-256 verification.
 
-This option is intended only for preliminary testing.
+Independent Box download tests also passed checksum
+verification.
 
-It does not establish the integrity of the Wikidata
-dataset and must not be interpreted as successful
-final reproducibility verification.
+A final uninterrupted execution and fresh-clone test
+remain to be completed.
 
-## 10. Workflow Testing Status
+## Supporting Documentation
 
-| Component | Status |
-|---|---|
-| Box dataset download | Tested successfully |
-| Met integrity verification | Passed |
-| Cleveland integrity verification | Passed |
-| Wikidata integrity verification | Unresolved |
-| Data quality assessment | Executed successfully |
-| Data integration | Executed successfully |
-| Data analysis | Executed successfully |
-| Visualization | Executed successfully |
-| Preliminary end-to-end execution | Passed with explicit Wikidata override |
-| Final cleaning integration | Pending confirmation |
-| Strict end-to-end execution | Pending |
-| Fresh environment reproducibility | Pending |
-
-## 11. Remaining Limitations
-
-The current workflow successfully generates preliminary
-analytical results and visualizations.
-
-However, the following issues must be addressed before
-the workflow is considered fully finalized:
-
-- Resolve the Wikidata checksum discrepancy.
-- Confirm and incorporate final data cleaning procedures.
-- Rerun the workflow without the checksum override.
-- Test reproducibility from a fresh repository clone
-  and a clean Python environment.
-- Confirm external dataset accessibility for evaluators.
-
-## 12. Related Documentation
-
-- [Project Report](../README.md)
+- [README](../README.md)
 - [Data Dictionary](data_dictionary.md)
+- [Integrated Data Dictionary](integrated_data_dictionary.md)
 - [Integration Plan](integration_plan.md)
 - [Machine-readable Metadata](../metadata.json)
-- [Software Dependencies](../requirements.txt)
-- [Workflow Orchestrator](../run_all.py)
+- [Data Licensing](../DATA_LICENSE.md)

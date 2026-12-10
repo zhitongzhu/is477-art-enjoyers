@@ -26,7 +26,7 @@ The Met and Cleveland datasets are retrieved from Box using
 
 The Wikidata dataset is stored in the GitHub repository.
 
-Record counts reflect the preliminary dataset snapshots.
+Record counts reflect the verified source dataset snapshots.
 
 ## 3. Metropolitan Museum of Art
 
@@ -73,7 +73,7 @@ Acquisition script:
 Artist information is retrieved using SPARQL queries based on
 Wikidata identifiers extracted from the Met dataset.
 
-The preliminary integration identified 25,679 query bindings
+The integration identified 25,679 query bindings
 and 19,665 distinct Wikidata identifiers.
 
 The retrieved information supports artist identification
@@ -221,8 +221,8 @@ An artist may appear in multiple historical periods.
 | total_artworks | Integer | Combined artwork count across both museums |
 | difference_met_minus_cleveland | Integer | Met artwork count minus Cleveland artwork count |
 
-Only confirmed Cleveland matches are eligible for this
-cross-museum comparison.
+Confirmed and probable fuzzy Cleveland matches are eligible for this
+cross-museum comparison. Probable fuzzy matches remain uncertain.
 
 ### 7.4 Biographical Completeness
 
@@ -266,7 +266,7 @@ The project evaluates four dimensions of data quality:
 Quality assessment script:
 [scripts/assess_quality.py](../scripts/assess_quality.py).
 
-Preliminary quality results:
+Source data quality results:
 [results/preliminary_quality.csv](../results/preliminary_quality.csv).
 
 Known limitations include:
@@ -285,9 +285,9 @@ Anonymous creator records and records without a usable
 unified artist identifier are excluded from the current
 analytical workflow.
 
-The current analysis uses preliminary integrated data.
-Final cleaning operations and their effects must be confirmed
-before the results are treated as final.
+The current analysis uses the updated integration pipeline,
+including normalization, duplicate resolution, and fuzzy matching.
+Separate source-level cleaning has not yet been incorporated.
 
 ## 10. Data Integrity
 
@@ -297,17 +297,16 @@ SHA-256 checksums are used to detect changes to source files.
 |---|---|
 | Met | Verified |
 | Cleveland | Verified |
-| Wikidata | Checksum mismatch under investigation |
+| Wikidata | Verified |
 
 The Met and Cleveland datasets have been successfully
 downloaded from Box and verified against their recorded
 SHA-256 checksums.
 
-The Wikidata discrepancy remains unresolved.
+The Wikidata checksum discrepancy has been resolved.
 
-The preliminary workflow can be executed using an explicit
-checksum-mismatch override for development purposes.
-This does not constitute successful integrity verification.
+All three source datasets passed SHA-256 verification.
+The workflow stops if any checksum verification fails.
 
 ## 11. Data Provenance and Reproducibility
 

@@ -1,19 +1,19 @@
 museum,nationality,artist_count,percentage
-cleveland,American,3080,33.95
-cleveland,French,1263,13.92
-cleveland,Unknown,803,8.85
-cleveland,British,733,8.08
+cleveland,American,3080,33.98
+cleveland,French,1260,13.9
+cleveland,Unknown,803,8.86
+cleveland,British,732,8.08
 cleveland,Italian,555,6.12
 cleveland,German,479,5.28
-cleveland,Japanese,451,4.97
+cleveland,Japanese,451,4.98
 cleveland,Chinese,240,2.65
-cleveland,Dutch,219,2.41
+cleveland,Dutch,217,2.39
 cleveland,Flemish,86,0.95
 cleveland,Indian,81,0.89
-cleveland,Swiss,81,0.89
+cleveland,Swiss,80,0.88
 cleveland,Austrian,79,0.87
 cleveland,Spanish,58,0.64
-cleveland,Netherlandish,52,0.57
+cleveland,Netherlandish,51,0.56
 cleveland,Russian,46,0.51
 cleveland,Mexican,45,0.5
 cleveland,Belgian,42,0.46
@@ -109,6 +109,7 @@ cleveland,Croatian,1,0.01
 cleveland,Crown Derby Period) (British,1,0.01
 cleveland,Denmark,1,0.01
 cleveland,Dominican American,1,0.01
+cleveland,Dutch | Netherlandish,1,0.01
 cleveland,Ecuadorian,1,0.01
 cleveland,Emirati,1,0.01
 cleveland,Enrolled member of the Mad River Band of Wiyot Tribe,1,0.01
@@ -222,23 +223,23 @@ cleveland,with his initials wp,1,0.01
 cleveland,with his initials wt,1,0.01
 cleveland,with his intials mp,1,0.01
 cleveland,with initials R.T.,1,0.01
-met,American,14970,23.96
-met,Unknown,9695,15.52
-met,British,9326,14.93
-met,French,8533,13.66
+met,American,14968,23.97
+met,Unknown,9689,15.51
+met,British,9322,14.93
+met,French,8529,13.66
 met,Italian,4191,6.71
-met,German,3870,6.19
-met,Japanese,1709,2.74
-met,Dutch,1024,1.64
-met,Chinese,914,1.46
-met,"British, Scottish",675,1.08
+met,German,3868,6.19
+met,Japanese,1707,2.73
+met,Dutch,1023,1.64
+met,Chinese,912,1.46
+met,"British, Scottish",674,1.08
 met,Austrian,553,0.89
 met,Spanish,536,0.86
 met,Russian,481,0.77
-met,Netherlandish,463,0.74
-met,Swiss,358,0.57
+met,Netherlandish,462,0.74
+met,Swiss,357,0.57
 met,Flemish,350,0.56
-met,Mexican,258,0.41
+met,Mexican,257,0.41
 met,Irish,246,0.39
 met,Belgian,200,0.32
 met,Swedish,200,0.32
@@ -388,7 +389,6 @@ met,Uruguyan,4,0.01
 met,"American, Irish",3,0.0
 met,"American, born Belgium",3,0.0
 met,"American, born Bulgaria",3,0.0
-met,"American, born Holland",3,0.0
 met,"American, born India",3,0.0
 met,"American, born Israel",3,0.0
 met,"American, born Korea",3,0.0
@@ -436,6 +436,7 @@ met,"American, born Armenia",2,0.0
 met,"American, born Austria-Hungary",2,0.0
 met,"American, born Dominican Republic",2,0.0
 met,"American, born Egypt",2,0.0
+met,"American, born Holland",2,0.0
 met,"American, born Netherlands",2,0.0
 met,"American, born Norway",2,0.0
 met,"American, born Panama",2,0.0
@@ -572,6 +573,7 @@ met,"American, born France or Russia | French",1,0.0
 met,"American, born Germany | German",1,0.0
 met,"American, born Haiti",1,0.0
 met,"American, born Hebrides, Scotland",1,0.0
+met,"American, born Holland | Dutch",1,0.0
 met,"American, born Incheon, South Korea",1,0.0
 met,"American, born Koblenz, Germany",1,0.0
 met,"American, born London, England",1,0.0
@@ -821,6 +823,8 @@ met,German and American,1,0.0
 met,German or Austrian,1,0.0
 met,German or Polish,1,0.0
 met,German or Swiss,1,0.0
+met,German | Netherlandish,1,0.0
+met,German | Swiss,1,0.0
 met,"German, Austrian",1,0.0
 met,"German, British",1,0.0
 met,"German, Danzig",1,0.0

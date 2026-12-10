@@ -42,31 +42,32 @@ cleveland,1500-1699,?,1,0.1
 cleveland,1500-1699,American,4,0.41
 cleveland,1500-1699,Austrian,3,0.31
 cleveland,1500-1699,Bohemian,1,0.1
-cleveland,1500-1699,British,15,1.54
-cleveland,1500-1699,Chinese,59,6.07
+cleveland,1500-1699,British,15,1.55
+cleveland,1500-1699,Chinese,59,6.09
 cleveland,1500-1699,Czech,1,0.1
 cleveland,1500-1699,Danish,1,0.1
-cleveland,1500-1699,Dutch,143,14.71
+cleveland,1500-1699,Dutch,141,14.55
+cleveland,1500-1699,Dutch | Netherlandish,1,0.1
 cleveland,1500-1699,English,1,0.1
 cleveland,1500-1699,Ethiopia,1,0.1
-cleveland,1500-1699,Flemish,75,7.72
+cleveland,1500-1699,Flemish,75,7.74
 cleveland,1500-1699,France,1,0.1
-cleveland,1500-1699,French,100,10.29
-cleveland,1500-1699,German,107,11.01
-cleveland,1500-1699,Indian,46,4.73
+cleveland,1500-1699,French,100,10.32
+cleveland,1500-1699,German,107,11.04
+cleveland,1500-1699,Indian,46,4.75
 cleveland,1500-1699,Iranian,10,1.03
 cleveland,1500-1699,Irish,1,0.1
-cleveland,1500-1699,Italian,248,25.51
-cleveland,1500-1699,Japanese,70,7.2
+cleveland,1500-1699,Italian,248,25.59
+cleveland,1500-1699,Japanese,70,7.22
 cleveland,1500-1699,Juntei) (Japanese,1,0.1
 cleveland,1500-1699,Korean,3,0.31
-cleveland,1500-1699,Netherlandish,25,2.57
+cleveland,1500-1699,Netherlandish,24,2.48
 cleveland,1500-1699,Netherlands,1,0.1
 cleveland,1500-1699,Persian,9,0.93
 cleveland,1500-1699,Polish,1,0.1
 cleveland,1500-1699,Russian,1,0.1
-cleveland,1500-1699,Spanish,12,1.23
-cleveland,1500-1699,Swiss,7,0.72
+cleveland,1500-1699,Spanish,12,1.24
+cleveland,1500-1699,Swiss,6,0.62
 cleveland,1500-1699,The Greek A) Factory (Netherlands,1,0.1
 cleveland,1500-1699,Tibetan,1,0.1
 cleveland,1500-1699,Turkish,1,0.1
@@ -75,28 +76,28 @@ cleveland,1500-1699,called Jonson van Ceulen) (British,1,0.1
 cleveland,1500-1699,probably Ethiopian,1,0.1
 cleveland,1500-1699,probably Persian,1,0.1
 cleveland,1500-1699,undetermined,1,0.1
-cleveland,1700-1799,American,74,7.83
+cleveland,1700-1799,American,74,7.84
 cleveland,1700-1799,Austrian,13,1.38
 cleveland,1700-1799,Belgian,2,0.21
 cleveland,1700-1799,Bohemian,1,0.11
 cleveland,1700-1799,Britain,2,0.21
-cleveland,1700-1799,British,155,16.4
+cleveland,1700-1799,British,155,16.42
 cleveland,1700-1799,British (modern),3,0.32
 cleveland,1700-1799,Chelsea-Derby Period,1,0.11
 cleveland,1700-1799,Chinese,29,3.07
 cleveland,1700-1799,Crown Derby Period) (British,1,0.11
 cleveland,1700-1799,Dutch,29,3.07
 cleveland,1700-1799,English,2,0.21
-cleveland,1700-1799,Flemish,6,0.63
+cleveland,1700-1799,Flemish,6,0.64
 cleveland,1700-1799,France,4,0.42
-cleveland,1700-1799,French,276,29.21
+cleveland,1700-1799,French,275,29.13
 cleveland,1700-1799,German,80,8.47
 cleveland,1700-1799,Hungarian,1,0.11
 cleveland,1700-1799,I) Bateman (British,1,0.11
 cleveland,1700-1799,Indian,17,1.8
 cleveland,1700-1799,Irish,3,0.32
-cleveland,1700-1799,Italian,95,10.05
-cleveland,1700-1799,Japanese,90,9.52
+cleveland,1700-1799,Italian,95,10.06
+cleveland,1700-1799,Japanese,90,9.53
 cleveland,1700-1799,Korean,1,0.11
 cleveland,1700-1799,Muncheong) (Japanese or Korean,1,0.11
 cleveland,1700-1799,Persian,1,0.11
@@ -112,7 +113,7 @@ cleveland,1700-1799,Unknown,24,2.54
 cleveland,1800-1899,?) (American,1,0.04
 cleveland,1800-1899,Afong Studio) (Chinese,1,0.04
 cleveland,1800-1899,America,3,0.13
-cleveland,1800-1899,American,411,18.34
+cleveland,1800-1899,American,411,18.36
 cleveland,1800-1899,Ape) Pellegrini (Italian,1,0.04
 cleveland,1800-1899,Australian,1,0.04
 cleveland,1800-1899,Austrian,25,1.12
@@ -123,23 +124,23 @@ cleveland,1800-1899,Bloor Period) (British,1,0.04
 cleveland,1800-1899,Bohemian,1,0.04
 cleveland,1800-1899,Brazilian,1,0.04
 cleveland,1800-1899,Britain,1,0.04
-cleveland,1800-1899,British,369,16.47
+cleveland,1800-1899,British,369,16.48
 cleveland,1800-1899,British (modern),5,0.22
 cleveland,1800-1899,British | British (modern),1,0.04
 cleveland,1800-1899,British) Edwards (British,1,0.04
 cleveland,1800-1899,Canadian,2,0.09
 cleveland,1800-1899,Ceylonese,1,0.04
-cleveland,1800-1899,Chinese,14,0.62
+cleveland,1800-1899,Chinese,14,0.63
 cleveland,1800-1899,Crown Derby Period) (British,1,0.04
 cleveland,1800-1899,Czech,7,0.31
 cleveland,1800-1899,Danish,9,0.4
-cleveland,1800-1899,Dutch,29,1.29
+cleveland,1800-1899,Dutch,29,1.3
 cleveland,1800-1899,English,2,0.09
 cleveland,1800-1899,Eugène) Colliau (French,1,0.04
 cleveland,1800-1899,Finnish,4,0.18
 cleveland,1800-1899,Flemish,4,0.18
 cleveland,1800-1899,Florentine,1,0.04
-cleveland,1800-1899,French,662,29.54
+cleveland,1800-1899,French,660,29.48
 cleveland,1800-1899,Georges Gourçat) (French,1,0.04
 cleveland,1800-1899,German,119,5.31
 cleveland,1800-1899,German or French,1,0.04
@@ -149,7 +150,7 @@ cleveland,1800-1899,Hungarian,10,0.45
 cleveland,1800-1899,I) Bateman (British,1,0.04
 cleveland,1800-1899,Indian,11,0.49
 cleveland,1800-1899,Irish,2,0.09
-cleveland,1800-1899,Italian,83,3.7
+cleveland,1800-1899,Italian,83,3.71
 cleveland,1800-1899,Italian?,1,0.04
 cleveland,1800-1899,Japanese,101,4.51
 cleveland,1800-1899,Korean,5,0.22
@@ -173,7 +174,7 @@ cleveland,1800-1899,Swiss,23,1.03
 cleveland,1800-1899,Swiss French,1,0.04
 cleveland,1800-1899,Turkish,2,0.09
 cleveland,1800-1899,United States,1,0.04
-cleveland,1800-1899,Unknown,214,9.55
+cleveland,1800-1899,Unknown,214,9.56
 cleveland,1800-1899,Ya Zhen?) (Chinese,1,0.04
 cleveland,1800-1899,Yokayo Pomo,1,0.04
 cleveland,1800-1899,Zurich,1,0.04
@@ -190,8 +191,8 @@ cleveland,1900-1949,Abel Sanchez) (San Ildefonso Pueblo,1,0.04
 cleveland,1900-1949,African,1,0.04
 cleveland,1900-1949,Alfonso Roybal) (San Ildefonso Pueblo,1,0.04
 cleveland,1900-1949,Algerian,1,0.04
-cleveland,1900-1949,America,9,0.37
-cleveland,1900-1949,American,1182,49.23
+cleveland,1900-1949,America,9,0.38
+cleveland,1900-1949,American,1182,49.25
 cleveland,1900-1949,Argentinian,1,0.04
 cleveland,1900-1949,Art) Smith,1,0.04
 cleveland,1900-1949,Australian,4,0.17
@@ -202,9 +203,9 @@ cleveland,1900-1949,Belgian,17,0.71
 cleveland,1900-1949,Bohemian,1,0.04
 cleveland,1900-1949,Brazilian,1,0.04
 cleveland,1900-1949,Britain,1,0.04
-cleveland,1900-1949,British,187,7.79
-cleveland,1900-1949,Canadian,9,0.37
-cleveland,1900-1949,Chinese,21,0.87
+cleveland,1900-1949,British,186,7.75
+cleveland,1900-1949,Canadian,9,0.38
+cleveland,1900-1949,Chinese,21,0.88
 cleveland,1900-1949,Colombian,1,0.04
 cleveland,1900-1949,Costa Rican,1,0.04
 cleveland,1900-1949,Cuban,1,0.04
@@ -214,8 +215,8 @@ cleveland,1900-1949,Dutch,22,0.92
 cleveland,1900-1949,Ecuadorian,1,0.04
 cleveland,1900-1949,Finnish,5,0.21
 cleveland,1900-1949,Flemish,3,0.12
-cleveland,1900-1949,French,263,10.95
-cleveland,1900-1949,German,118,4.91
+cleveland,1900-1949,French,263,10.96
+cleveland,1900-1949,German,118,4.92
 cleveland,1900-1949,Guatamalan,1,0.04
 cleveland,1900-1949,Haitian,1,0.04
 cleveland,1900-1949,Hungarian,31,1.29
@@ -466,7 +467,7 @@ met,Before 1500,Franco-Netherlandish,4,0.17
 met,Before 1500,French,104,4.39
 met,Before 1500,French Flemish,1,0.04
 met,Before 1500,Georgian,1,0.04
-met,Before 1500,German,161,6.79
+met,Before 1500,German,161,6.8
 met,Before 1500,German (?),2,0.08
 met,Before 1500,German (Alsace),1,0.04
 met,Before 1500,"German, Middle Rhine",1,0.04
@@ -475,10 +476,10 @@ met,Before 1500,Guatemalan or Mexican,1,0.04
 met,Before 1500,Hopi,1,0.04
 met,Before 1500,Hungarian,3,0.13
 met,Before 1500,Indian,4,0.17
-met,Before 1500,Iranian,25,1.05
+met,Before 1500,Iranian,25,1.06
 met,Before 1500,"Iranian, active Istanbul",1,0.04
 met,Before 1500,Irish,1,0.04
-met,Before 1500,Italian,459,19.37
+met,Before 1500,Italian,459,19.38
 met,Before 1500,Italian (?),1,0.04
 met,Before 1500,"Italian, Bolognese",1,0.04
 met,Before 1500,"Italian, Brescia",1,0.04
@@ -487,7 +488,7 @@ met,Before 1500,"Italian, Florentine",1,0.04
 met,Before 1500,"Italian, Lombard (probably Pavia)",1,0.04
 met,Before 1500,"Italian, born Croatia",1,0.04
 met,Before 1500,"Italian, born Spain",1,0.04
-met,Before 1500,Japanese,115,4.85
+met,Before 1500,Japanese,114,4.81
 met,Before 1500,Khitan,1,0.04
 met,Before 1500,Kiowa,1,0.04
 met,Before 1500,Korean,2,0.08
@@ -518,7 +519,7 @@ met,Before 1500,Spanish,31,1.31
 met,Before 1500,Swiss,8,0.34
 met,Before 1500,Turkish,2,0.08
 met,Before 1500,Tuscany,1,0.04
-met,Before 1500,Unknown,955,40.3
+met,Before 1500,Unknown,955,40.31
 met,Before 1500,Uruguyan,3,0.13
 met,Before 1500,Venetian,1,0.04
 met,Before 1500,Yemini,1,0.04
@@ -534,7 +535,7 @@ met,1500-1699,"Austrian, Spanish",1,0.01
 met,1500-1699,"Austrian, active Rome",1,0.01
 met,1500-1699,Belgian,6,0.08
 met,1500-1699,Bohemian,6,0.08
-met,1500-1699,British,485,6.17
+met,1500-1699,British,485,6.18
 met,1500-1699,British (?),2,0.03
 met,1500-1699,British | Dutch,1,0.01
 met,1500-1699,"British, Scottish",5,0.06
@@ -543,7 +544,7 @@ met,1500-1699,"British, born The Netherlands",1,0.01
 met,1500-1699,"British, born Wales",2,0.03
 met,1500-1699,"British, born the Netherlands",1,0.01
 met,1500-1699,Central European | Flemish,1,0.01
-met,1500-1699,Chinese,242,3.08
+met,1500-1699,Chinese,240,3.06
 met,1500-1699,Continental,1,0.01
 met,1500-1699,Czech,3,0.04
 met,1500-1699,"Czech, Jáchymov",1,0.01
@@ -567,7 +568,7 @@ met,1500-1699,Flemish | Netherlandish,1,0.01
 met,1500-1699,"Flemish, active The Netherlands",1,0.01
 met,1500-1699,Florence,1,0.01
 met,1500-1699,Franco-Flemish,1,0.01
-met,1500-1699,French,1196,15.22
+met,1500-1699,French,1196,15.23
 met,1500-1699,French or Dutch,1,0.01
 met,1500-1699,French or Italian,1,0.01
 met,1500-1699,"French, Flemish",1,0.01
@@ -575,10 +576,11 @@ met,1500-1699,"French, Limoges",5,0.06
 met,1500-1699,"French, Merovingian",1,0.01
 met,1500-1699,"French, born Italy",1,0.01
 met,1500-1699,French?,6,0.08
-met,1500-1699,German,908,11.56
+met,1500-1699,German,907,11.55
 met,1500-1699,German (?),5,0.06
 met,1500-1699,German (Nuremberg),1,0.01
 met,1500-1699,German or Swiss,1,0.01
+met,1500-1699,German | Netherlandish,1,0.01
 met,1500-1699,"German, Augsburg",2,0.03
 met,1500-1699,"German, Austrian",1,0.01
 met,1500-1699,"German, Danzig",1,0.01
@@ -598,7 +600,7 @@ met,1500-1699,Iranian or Indian,1,0.01
 met,1500-1699,"Iranian, active India",1,0.01
 met,1500-1699,"Iranian, born Syria",1,0.01
 met,1500-1699,Irish,4,0.05
-met,1500-1699,Italian,1871,23.82
+met,1500-1699,Italian,1871,23.83
 met,1500-1699,Italian (?),3,0.04
 met,1500-1699,Italian French,1,0.01
 met,1500-1699,Italian or French,3,0.04
@@ -617,7 +619,7 @@ met,1500-1699,Maltese,1,0.01
 met,1500-1699,Manchu,1,0.01
 met,1500-1699,Mexican,6,0.08
 met,1500-1699,Mexican (?),1,0.01
-met,1500-1699,Netherlandish,389,4.95
+met,1500-1699,Netherlandish,388,4.94
 met,1500-1699,Netherlandish (?),6,0.08
 met,1500-1699,"Netherlandish, French",1,0.01
 met,1500-1699,"Netherlandish, German",1,0.01
@@ -654,7 +656,7 @@ met,1500-1699,Turkish,3,0.04
 met,1500-1699,"Turkish, active Cairo",1,0.01
 met,1500-1699,Tuscany,1,0.01
 met,1500-1699,Tyrolean,1,0.01
-met,1500-1699,Unknown,986,12.55
+met,1500-1699,Unknown,986,12.56
 met,1500-1699,Upper Rhine,1,0.01
 met,1500-1699,Venetian,1,0.01
 met,1500-1699,Venice,1,0.01
@@ -672,7 +674,7 @@ met,1700-1799,American | British,1,0.01
 met,1700-1799,American | French,1,0.01
 met,1700-1799,"American, Scottish",3,0.03
 met,1700-1799,"American, born Africa",1,0.01
-met,1700-1799,"American, born England",16,0.13
+met,1700-1799,"American, born England",16,0.14
 met,1700-1799,"American, born Germany",1,0.01
 met,1700-1799,"American, born Ireland",6,0.05
 met,1700-1799,"American, born Italy",1,0.01
@@ -819,14 +821,14 @@ met,1700-1799,Swiss,96,0.81
 met,1700-1799,"Swiss, born Germany",1,0.01
 met,1700-1799,Syrian,1,0.01
 met,1700-1799,Turkish,4,0.03
-met,1700-1799,Unknown,1899,16.02
+met,1700-1799,Unknown,1898,16.02
 met,1700-1799,probably British,1,0.01
 met,1800-1899,Africa,1,0.0
 met,1800-1899,African,2,0.01
 met,1800-1899,African Peruvian,1,0.0
 met,1800-1899,Algerian,1,0.0
 met,1800-1899,Algonquin family,1,0.0
-met,1800-1899,American,6801,26.93
+met,1800-1899,American,6800,26.94
 met,1800-1899,American (?),16,0.06
 met,1800-1899,American French,1,0.0
 met,1800-1899,American German,1,0.0
@@ -858,7 +860,8 @@ met,1800-1899,"American, born France or Russia | French",1,0.0
 met,1800-1899,"American, born Germany",47,0.19
 met,1800-1899,"American, born Germany | German",1,0.0
 met,1800-1899,"American, born Haiti",1,0.0
-met,1800-1899,"American, born Holland",3,0.01
+met,1800-1899,"American, born Holland",2,0.01
+met,1800-1899,"American, born Holland | Dutch",1,0.0
 met,1800-1899,"American, born Hungary",2,0.01
 met,1800-1899,"American, born India",1,0.0
 met,1800-1899,"American, born Ireland",25,0.1
@@ -899,7 +902,7 @@ met,1800-1899,"Belgian, active France",1,0.0
 met,1800-1899,"Belgian, born France",1,0.0
 met,1800-1899,Bohemian,5,0.02
 met,1800-1899,Brazilian,4,0.02
-met,1800-1899,British,5558,22.01
+met,1800-1899,British,5555,22.01
 met,1800-1899,British (?),13,0.05
 met,1800-1899,British German,2,0.01
 met,1800-1899,British Scottish,4,0.02
@@ -913,7 +916,7 @@ met,1800-1899,"British, German",1,0.0
 met,1800-1899,"British, Irish",3,0.01
 met,1800-1899,"British, Italian",1,0.0
 met,1800-1899,"British, London",14,0.06
-met,1800-1899,"British, Scottish",376,1.49
+met,1800-1899,"British, Scottish",375,1.49
 met,1800-1899,"British, Scottish, American",1,0.0
 met,1800-1899,"British, Welsh",13,0.05
 met,1800-1899,"British, active Canada and Switzerland",1,0.0
@@ -968,7 +971,7 @@ met,1800-1899,"Danish, born Poland",1,0.0
 met,1800-1899,Danish-German,1,0.0
 met,1800-1899,Dem. Republic of the Congo,1,0.0
 met,1800-1899,Democratic Republic of Congo,1,0.0
-met,1800-1899,Dutch,186,0.74
+met,1800-1899,Dutch,185,0.73
 met,1800-1899,Dutch (?),2,0.01
 met,1800-1899,Dutch (born Germany),1,0.0
 met,1800-1899,Dutch or French,1,0.0
@@ -986,7 +989,7 @@ met,1800-1899,Finnish,2,0.01
 met,1800-1899,First Nation,2,0.01
 met,1800-1899,Flemish,36,0.14
 met,1800-1899,Franco-American,2,0.01
-met,1800-1899,French,4282,16.96
+met,1800-1899,French,4278,16.95
 met,1800-1899,French (?),7,0.03
 met,1800-1899,French American,1,0.0
 met,1800-1899,French Swedish,1,0.0
@@ -1064,7 +1067,7 @@ met,1800-1899,"Italian, born Germany",3,0.01
 met,1800-1899,"Italian, born Greece",1,0.0
 met,1800-1899,"Italian, born Switzerland",1,0.0
 met,1800-1899,"Italian, born Varese",1,0.0
-met,1800-1899,Japanese,677,2.68
+met,1800-1899,Japanese,676,2.68
 met,1800-1899,"Japanese, active China",1,0.0
 met,1800-1899,Kiowa,1,0.0
 met,1800-1899,Korean,8,0.03
@@ -1134,7 +1137,7 @@ met,1800-1899,Uganda,1,0.0
 met,1800-1899,Ukrainian,1,0.0
 met,1800-1899,"Ukrainian, born Russian Empire",1,0.0
 met,1800-1899,United Kingdom,1,0.0
-met,1800-1899,Unknown,2732,10.82
+met,1800-1899,Unknown,2729,10.81
 met,1800-1899,Uruguayan,1,0.0
 met,1800-1899,Venezuelan,1,0.0
 met,1800-1899,Washoe,1,0.0
@@ -1148,7 +1151,7 @@ met,1900-1949,AMerican,1,0.01
 met,1900-1949,Africa,1,0.01
 met,1900-1949,Akimel O'odham/ Pima,1,0.01
 met,1900-1949,Algerian,2,0.02
-met,1900-1949,American,4361,35.45
+met,1900-1949,American,4360,35.45
 met,1900-1949,American (?),9,0.07
 met,1900-1949,American (born Manila),1,0.01
 met,1900-1949,American (born Switzerland),1,0.01
@@ -1247,7 +1250,7 @@ met,1900-1949,Bohemian,5,0.04
 met,1900-1949,Bolivian,1,0.01
 met,1900-1949,Bosnian (Herzegovina),1,0.01
 met,1900-1949,Brazilian,9,0.07
-met,1900-1949,British,1249,10.15
+met,1900-1949,British,1249,10.16
 met,1900-1949,British (?),8,0.07
 met,1900-1949,British and American,1,0.01
 met,1900-1949,British or American,3,0.02
@@ -1312,7 +1315,7 @@ met,1900-1949,Estonian,1,0.01
 met,1900-1949,Finnish,17,0.14
 met,1900-1949,First Nation,1,0.01
 met,1900-1949,Flemish,5,0.04
-met,1900-1949,French,1494,12.14
+met,1900-1949,French,1494,12.15
 met,1900-1949,French (?),1,0.01
 met,1900-1949,French Italian,1,0.01
 met,1900-1949,French and American,1,0.01
@@ -1338,9 +1341,10 @@ met,1900-1949,French?,14,0.11
 met,1900-1949,GErman,1,0.01
 met,1900-1949,Georgian,13,0.11
 met,1900-1949,Georgian-French,1,0.01
-met,1900-1949,German,655,5.32
+met,1900-1949,German,654,5.32
 met,1900-1949,German (?),6,0.05
 met,1900-1949,German or Austrian,1,0.01
+met,1900-1949,German | Swiss,1,0.01
 met,1900-1949,"German, active Switzerland",1,0.01
 met,1900-1949,"German, born Denmark",1,0.01
 met,1900-1949,"German, born Poland",2,0.02
@@ -1376,7 +1380,7 @@ met,1900-1949,London,2,0.02
 met,1900-1949,Macedonian (former Yugoslavia),1,0.01
 met,1900-1949,Manufacturer,1,0.01
 met,1900-1949,Martinican,1,0.01
-met,1900-1949,Mexican,125,1.02
+met,1900-1949,Mexican,124,1.01
 met,1900-1949,Mexican (?),1,0.01
 met,1900-1949,Mexican American,1,0.01
 met,1900-1949,"Mexican,",1,0.01
@@ -1431,7 +1435,7 @@ met,1900-1949,Sri Lankan,2,0.02
 met,1900-1949,Swedish,60,0.49
 met,1900-1949,"Swedish, born Austria",1,0.01
 met,1900-1949,"Swedish, born Britain",1,0.01
-met,1900-1949,Swiss,47,0.38
+met,1900-1949,Swiss,46,0.37
 met,1900-1949,"Swiss, born England",1,0.01
 met,1900-1949,"Swiss, born Germany",1,0.01
 met,1900-1949,"Swiss, born Russia",1,0.01
@@ -1443,7 +1447,7 @@ met,1900-1949,Turkish,3,0.02
 met,1900-1949,Ukrainian,8,0.07
 met,1900-1949,"Ukrainian, born Russian Empire",1,0.01
 met,1900-1949,United Kingdom,1,0.01
-met,1900-1949,Unknown,2019,16.41
+met,1900-1949,Unknown,2018,16.41
 met,1900-1949,Uruguayan,2,0.02
 met,1900-1949,Uruguayan-American,1,0.01
 met,1900-1949,Uruguyan,2,0.02

@@ -127,7 +127,7 @@ def historical_representation(df):
 def shared_artists(df):
     data = df[
         df["museum"].ne("cleveland")
-        | df["match_status"].eq("confirmed")
+        | df["match_status"].isin(["confirmed", "probable_fuzzy"])
     ]
 
     counts = data.groupby(

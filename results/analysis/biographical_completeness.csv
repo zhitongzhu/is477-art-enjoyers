@@ -1,5 +1,5 @@
 museum,field,distinct_artists,before_pct,after_pct,improvement_pp
-cleveland,birth_year,9071,76.03,76.03,0.0
-cleveland,death_year,9071,61.65,61.65,0.0
-met,birth_year,62475,75.82,76.53,0.71
-met,death_year,62475,69.72,70.48,0.76
+cleveland,birth_year,9064,76.02,76.02,0.0
+cleveland,death_year,9064,61.62,61.62,0.0
+met,birth_year,62450,75.81,76.52,0.71
+met,death_year,62450,69.71,70.47,0.76
