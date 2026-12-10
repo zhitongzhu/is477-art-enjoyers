@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>readme</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="README_files/libs/clipboard/clipboard.min.js"></script>
+<script src="README_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="README_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="README_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="README_files/libs/quarto-html/popper.min.js"></script>
+<script src="README_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="README_files/libs/quarto-html/anchor.min.js"></script>
+<link href="README_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="README_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="README_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="README_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="README_files/libs/bootstrap/bootstrap-d6a003b94517c951b2d65075d42fb01b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="is477-art-enjoyers" class="level1">
+<h1>is477-art-enjoyers</h1>
+<section id="contributors" class="level2">
+<h2 class="anchored" data-anchor-id="contributors">Contributors</h2>
+<p><strong>Zhitong: Data integration and record linkage</strong></p>
+<ul>
+<li><p>Designed the integration schema and linkage keys.</p></li>
+<li><p>Wrote <code>scripts/integrate.py</code>, covering QID linkage, exact and fuzzy record linkage, duplicate handling, and the integrated tables.</p></li>
+<li><p>Wrote <code>scripts/assess_integration.py</code> for the post-integration quality assessment.</p></li>
+<li><p>Documented the matching rules and data dictionary.</p></li>
+</ul>
+</section>
+<section id="data-integration" class="level2">
+<h2 class="anchored" data-anchor-id="data-integration">Data Integration</h2>
+<p><a href="scripts/integrate.py"><code>scripts/integrate.py</code></a> joins the three sources at the artist level. Full matching rules and the schema diagram are in <a href="docs/integration_plan.md"><code>docs/integration_plan.md</code></a>. Every output column is described in <a href="docs/integrated_data_dictionary.md"><code>docs/integrated_data_dictionary.md</code></a>.</p>
+<p><strong>Linkage keys.</strong> Met artists join to Wikidata on the QID in <code>Artist Wikidata URL</code>. Cleveland has no artist QIDs so its creators are matched on standardized name plus birth and death year. Each artist gets one <code>unified_artist_id</code> (<code>wd:Q…</code> when a QID is known) that both museums’ artworks attach to. We do not use the Met <code>Constituent ID</code> because it is linked without a delimiter on multi-creator works and 10,295 IDs are shared across 29,266 different names.</p>
+<p><strong>Steps</strong> (following the Week 8 record linkage pipeline):</p>
+<ol type="1">
+<li><p><strong>Pre-processing:</strong> split 104,526 multi-creator Met records into one row per creator. Lowercase names and remove accents and punctuation, parse Cleveland’s “Name (Nationality, birth–death)” descriptions with regular expressions, collapse 25,679 Wikidata rows to 19,665 artists which keeps multiple citizenships in one field so they cannot multiply artwork counts.</p></li>
+<li><p><strong>Deduplication:</strong> merge 25 Met records without a QID into the QID record of the same person (same name and life years).</p></li>
+<li><p><strong>Comparison and classification:</strong> a Cleveland creator is confirmed when the name matches and birth and death years agree within 2 years. Creators with no same name candidate go to a fuzzy stage. Blocking on birth year (±2), then a 0–1 name similarity ratio (Python’s <code>difflib</code> like the Levenshtein ratio from Week 8). Unresolved cases are ambiguous and kept for review. A name alone never creates a link.</p></li>
+<li><p><strong>Integrated tables:</strong> one row per museum × artwork × creator (536,240 rows, regenerated by the workflow <a href="results/integration/integrated_sample_2000.csv">sample</a>), and <a href="results/integration/artists_integrated.csv">one row per artist</a> with distinct artwork counts per museum. All joins are many to one and row counts are asserted.</p></li>
+</ol>
+<p><strong>Results</strong> (<a href="results/integration/match_summary.json"><code>match_summary.json</code></a>):</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Cleveland creators</th>
+<th>Count</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Confirmed (name + years)</td>
+<td>3,358</td>
+<td><a href="results/integration/cleveland_confirmed.csv"><code>cleveland_confirmed.csv</code></a></td>
+</tr>
+<tr class="even">
+<td>Probable (fuzzy name + years)</td>
+<td>228</td>
+<td><a href="results/integration/cleveland_probable_fuzzy.csv"><code>cleveland_probable_fuzzy.csv</code></a></td>
+</tr>
+<tr class="odd">
+<td>Ambiguous (needs review)</td>
+<td>906</td>
+<td><a href="results/integration/cleveland_ambiguous.csv"><code>cleveland_ambiguous.csv</code></a></td>
+</tr>
+<tr class="even">
+<td>Unmatched</td>
+<td>4,633</td>
+<td><a href="results/integration/cleveland_unmatched.csv"><code>cleveland_unmatched.csv</code></a></td>
+</tr>
+<tr class="odd">
+<td>Anonymous (excluded)</td>
+<td>10</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>3,525 artists appear in both museums</strong> (3,253 with a Wikidata QID).</p></li>
+<li><p><strong>Met → Wikidata:</strong> 20,137 QIDs with 17,351 consistent, 2,314 with conflicting dates (kept and flagged), and 472 absent from the Wikidata pull (mostly firms and workshops).</p></li>
+<li><p><strong>Evaluation:</strong> precision on a hand labeled sample of 71 links is 71/71 = 1.00. Recall cannot be measured without a full ground truth and the 906 ambiguous pairs are the review zone.</p></li>
+<li><p><strong>Duplicates:</strong> 53 people appear under two Cleveland creator IDs (<a href="results/integration/cleveland_possible_duplicate_creators.csv">list</a>).</p></li>
+</ul>
+</section>
+<section id="data-quality" class="level2">
+<h2 class="anchored" data-anchor-id="data-quality">Data Quality</h2>
+<section id="post-integration-quality-assessment" class="level3">
+<h3 class="anchored" data-anchor-id="post-integration-quality-assessment">Post-integration quality assessment</h3>
+<p><a href="scripts/assess_integration.py"><code>scripts/assess_integration.py</code></a> measures the integrated data on all four dimensions. It writes <a href="results/integration/post_integration_quality.csv"><code>results/integration/post_integration_quality.csv</code></a>.</p>
+<ul>
+<li><p><strong>Accuracy.</strong> Linked records agree on attributes that were not all used for linking</p>
+<ul>
+<li><p>For Met artists linked to Wikidata by QID, birth years agree exactly in 86.6% of cases and within 2 years in 91.0% (n = 17,812). Death years agree within 2 years in 92.2% (n = 16,363).</p></li>
+<li><p>The 2,314 links whose dates disagree beyond 2 years keep their link because the QID is authoritative and are flagged.</p></li>
+<li><p>For artists found in both museums, the two museums give the same birth year in 92.7% of cases (n = 3,508).</p></li>
+<li><p>A manual spot check found 25/25 confirmed matches and 46/46 fuzzy matches to be the same person.</p></li>
+</ul></li>
+<li><p><strong>Completeness.</strong></p>
+<ul>
+<li><p>After integration, 64.3% of Met artwork creator links and 56.7% of Cleveland links carry a Wikidata QID.</p></li>
+<li><p>Wikidata adds citizenship for 27.6% of Met artists and 34.0% of Cleveland artists.</p></li>
+<li><p>It raises Met birth year completeness from 75.8% to 76.5% and death year completeness from 69.7% to 70.5%.</p></li>
+<li><p>39.3% of named Cleveland creators are linked, 4,633 remain unmatched, mostly artists held only by Cleveland.</p></li>
+</ul></li>
+<li><p><strong>Consistency.</strong></p>
+<ul>
+<li><p>The integrated table has exactly 536,240 rows, equal to the 479,195 Met + 57,045 Cleveland artwork creator links so no join inflated the counts.</p></li>
+<li><p>There are no duplicate artwork creator keys and no unified artist maps to more than one QID.</p></li>
+<li><p>For shared artists, the museums’ nationality text agrees in 87.2% of cases. The differences are mostly vocabulary (“American, born Germany” vs “American”, “Netherlandish” vs “Flemish”).</p></li>
+</ul></li>
+<li><p><strong>Timeliness.</strong></p></li>
+<li><p>475 Met artists have no death year in the Met record but have one in Wikidata. 114 of them died in 2020 or later. The museum records lag behind Wikidata. All results come from fixed snapshots pinned by SHA-256 so they are reproducible but not live.</p></li>
+</ul>
+<p>Together these checks indicate that the integration is reasonably successful</p>
+<ul>
+<li><p>the links are precise with high date agreement and a clean spot check</p></li>
+<li><p>the table is structurally sound with exact row counts and no duplicate keys</p></li>
+<li><p>the remaining gaps are known and documented (Cleveland only artists, vocabulary differences).</p></li>
+</ul>
+</section>
+</section>
+<section id="findings" class="level2">
+<h2 class="anchored" data-anchor-id="findings">Findings</h2>
+<p>The integrated dataset contains 536,240 artwork-creator associations derived from 503,378 Metropolitan Museum of Art (Met) artwork records and 68,819 Cleveland Museum of Art artwork records, supplemented with Wikidata artist information. After record linkage and duplicate resolution, the analysis includes 62,450 distinct artist identifiers at the Met and 9,064 at Cleveland.</p>
+<p>Four research questions were investigated using descriptive statistics and visualizations.</p>
+<section id="rq1-artist-nationality-distribution" class="level3">
+<h3 class="anchored" data-anchor-id="rq1-artist-nationality-distribution">RQ1: Artist Nationality Distribution</h3>
+<p>American artists constitute the largest known nationality category in both museums, representing 23.97% of artists at the Met and 33.98% at Cleveland. British artists account for 14.93% of Met artists compared with 8.08% at Cleveland. French representation is relatively similar, at 13.66% and 13.90%, respectively.</p>
+<p>Cleveland has higher proportions of Japanese artists (4.98% versus 2.73%) and Chinese artists (2.65% versus 1.46%), although the Met has larger absolute counts.</p>
+<p>Unknown nationality accounts for 15.51% of Met artists and 8.86% of Cleveland artists. These differences demonstrate the importance of considering both collection size and metadata completeness when comparing artist representation.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="results/figures/nationality_distribution.png" class="img-fluid figure-img"></p>
+<figcaption>Artist Nationality Distribution</figcaption>
+</figure>
+</div>
+<p><a href="results/analysis/nationality_distribution.csv">Supporting data</a></p>
+</section>
+<section id="rq2-historical-representation" class="level3">
+<h3 class="anchored" data-anchor-id="rq2-historical-representation">RQ2: Historical Representation</h3>
+<p>Nationality representation varies substantially across artwork creation periods. Between 1500 and 1699, Italian artists represent 23.83% of artists at the Met and 25.59% at Cleveland.</p>
+<p>During 1700-1799, British artists constitute the largest nationality category at the Met (21.08%), while French artists dominate at Cleveland (29.13%).</p>
+<p>American representation becomes more prominent in later periods. Between 1950 and 1999, American artists account for 43.87% of artists at the Met and 59.30% at Cleveland. For artworks created from 2000 onward, the corresponding percentages are 40.57% and 59.92%.</p>
+<p>These patterns describe the composition of available collection records rather than historical changes in museum acquisition policies. Artists may appear in multiple periods.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="results/figures/historical_representation.png" class="img-fluid figure-img"></p>
+<figcaption>Historical Representation</figcaption>
+</figure>
+</div>
+<p><a href="results/analysis/historical_representation.csv">Supporting data</a></p>
+</section>
+<section id="rq3-shared-artists-across-museums" class="level3">
+<h3 class="anchored" data-anchor-id="rq3-shared-artists-across-museums">RQ3: Shared Artists Across Museums</h3>
+<p>The updated record linkage process identified 3,525 distinct shared artist identifiers across the two museums.</p>
+<p>The integration classified 3,358 Cleveland creator IDs as confirmed matches and 228 as probable fuzzy matches. Probable fuzzy matches are included in the overlap analysis but should not be interpreted as independently verified artist identities.</p>
+<p>Walker Evans is associated with 7,888 artworks at the Met and eight at Cleveland. Thomas Rowlandson is associated with 2,960 and 31 artworks, respectively. Jacques Callot is associated with 2,373 Met artworks and 151 Cleveland artworks.</p>
+<p>These differences demonstrate substantial variation in collection depth for individual shared artists.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="results/figures/shared_artists.png" class="img-fluid figure-img"></p>
+<figcaption>Shared Artists</figcaption>
+</figure>
+</div>
+<p><a href="results/analysis/shared_artists.csv">Supporting data</a></p>
+</section>
+<section id="rq4-biographical-completeness" class="level3">
+<h3 class="anchored" data-anchor-id="rq4-biographical-completeness">RQ4: Biographical Completeness</h3>
+<p>Wikidata integration produces modest improvements in biographical completeness at the Met. Birth year completeness increases from 75.81% to 76.52%, an improvement of 0.71 percentage points. Death year completeness increases from 69.71% to 70.47%, an improvement of 0.76 percentage points.</p>
+<p>At Cleveland, birth and death year completeness remain unchanged at 76.02% and 61.62%, respectively.</p>
+<p>The Wikidata dataset was initially constructed using Met artist identifiers, which limits its coverage of Cleveland-only artists.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="results/figures/biographical_completeness.png" class="img-fluid figure-img"></p>
+<figcaption>Biographical Completeness</figcaption>
+</figure>
+</div>
+<p><a href="results/analysis/biographical_completeness.csv">Supporting data</a></p>
+</section>
+<section id="overall-interpretation" class="level3">
+<h3 class="anchored" data-anchor-id="overall-interpretation">Overall Interpretation</h3>
+<p>The findings reveal differences in nationality composition, historical representation, collection depth, and metadata completeness across the two museums.</p>
+<p>Post-integration assessment identified no duplicate artwork-creator keys or increases in row counts caused by joins. However, missing information, inconsistent nationality labels, conflicting dates, and uncertain artist matches limit direct comparisons.</p>
+<p>The findings are based on verified source snapshots and the updated integration pipeline, including its internal normalization and duplicate resolution procedures. Separate source-level cleaning has not yet been incorporated into this analytical run.</p>
+<p>Additional resources:</p>
+<ul>
+<li><a href="scripts/analyze_data.py">Analysis Script</a></li>
+<li><a href="scripts/visualize.py">Visualization Script</a></li>
+<li><a href="scripts/integrate.py">Integration Script</a></li>
+<li><a href="results/integration/match_summary.json">Integration Summary</a></li>
+<li><a href="results/integration/post_integration_quality.csv">Post-integration Quality Assessment</a></li>
+<li><a href="results/integration/artists_integrated.csv">Integrated Artist Dataset</a></li>
+<li><a href="docs/integrated_data_dictionary.md">Integrated Data Dictionary</a></li>
+</ul>
+</section>
+<section id="reproducibility-status" class="level3">
+<h3 class="anchored" data-anchor-id="reproducibility-status">Reproducibility Status</h3>
+<p>All seven workflow stages have been executed successfully using Python 3.10.11, with all three source datasets passing SHA-256 integrity verification.</p>
+<p>The independent Box download test successfully retrieved both museum datasets and verified their checksums.</p>
+<p>The updated integration pipeline generated 536,240 artwork-creator associations and identified 3,525 shared artist identifiers, including probable fuzzy matches.</p>
+<p>Post-integration quality assessment generated 32 metrics covering accuracy, completeness, consistency, and timeliness.</p>
+<p>The current pipeline includes internal normalization and duplicate resolution. Separate source-level cleaning has not yet been incorporated.</p>
+<p>An uninterrupted execution of the updated workflow and reproducibility testing in a fresh repository clone and clean Python environment remain to be completed.</p>
+</section>
+</section>
+<section id="challenges" class="level2">
+<h2 class="anchored" data-anchor-id="challenges">Challenges</h2>
+<p><strong>Record linkage without shared identifiers.</strong></p>
+<ul>
+<li><p><em>Met IDs:</em> the Met’s own artist ID (<code>Constituent ID</code>) turned out to be unusable as a key so we keyed Met artists on Wikidata QIDs instead.</p></li>
+<li><p><em>Cleveland:</em> Cleveland has no artist QIDs. As our TA warned, aligning its artists with Wikidata required name and birth date logic. An exact name rule alone would have merged different people with the same name so every link also needs agreeing birth and death years.</p></li>
+<li><p><em>Fuzzy matching:</em> a second, fuzzy stage recovers spelling variants (“Vassily”/“Vasily Kandinsky”, “Eadweard J. Muybridge”).</p></li>
+<li><p><em>Conflicting dates:</em> some records disagree on dates. For example Walt Kuhn born 1877 in Wikidata but 1880 in Cleveland. These are kept as ambiguous rather than guessed.</p></li>
+<li><p><em>Many-to-many risk:</em> artists with several citizenships could have multiplied artwork counts. We kept citizenships in one field and asserted row counts after every join.</p></li>
+</ul>
+</section>
+<section id="future-work" class="level2">
+<h2 class="anchored" data-anchor-id="future-work">Future Work</h2>
+<ul>
+<li><p><strong>Expand Wikidata coverage.</strong> Query Wikidata by name and birth year for the 4,633 unmatched Cleveland creators. The current pull was seeded from Met QIDs only which is why Cleveland only artists get no enrichment.</p></li>
+<li><p><strong>Review the ambiguous matches.</strong> Review the 906 ambiguous matches, starting with <a href="results/integration/manual_review_sample.csv"><code>manual_review_sample.csv</code></a> and turn the review decisions into rules.</p></li>
+<li><p><strong>Replace the hand-set thresholds with a classifier.</strong> A trained model on name similarity and date difference features, as our TA suggested, could replace the fixed thresholds with precision measured on a labeled sample.</p></li>
+<li><p><strong>Map nationality vocabularies.</strong> Map the museums’ nationality terms to Wikidata citizenship so nationality can be compared across sources.</p></li>
+</ul>
+</section>
+<section id="reproducing" class="level2">
+<h2 class="anchored" data-anchor-id="reproducing">Reproducing</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/integrate.py            <span class="co"># integration and record linkage (~1 min)</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/assess_integration.py   <span class="co"># post-integration quality assessment</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ul>
+<li><p>The pandas development team. <em>pandas</em> (v3.1.1). https://pandas.pydata.org</p></li>
+<li><p>Python Software Foundation. <em>difflib — Helpers for computing deltas</em> (Python 3 standard library). https://docs.python.org/3/library/difflib.html</p></li>
+<li><p>Wikidata contributors. <em>Wikidata Query Service.</em> https://query.wikidata.org (data CC0)</p></li>
+</ul>
+</section>
+<section id="licensing" class="level2">
+<h2 class="anchored" data-anchor-id="licensing">Licensing</h2>
+<p>The source datasets are available under CC0 1.0.</p>
+<p>See <a href="DATA_LICENSE.md">Data Licensing and Usage</a> for source licenses, attribution, and ethical considerations.</p>
+<p>The proposed software license is MIT, pending confirmation from the project contributors.</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
