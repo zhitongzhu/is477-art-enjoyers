@@ -1,32 +1,42 @@
 """
-Preliminary artist-level integration and record linkage.
+Artist-level integration and record linkage (Met + Cleveland + Wikidata).
 
 Links artists across:
   * The Met (data/raw/met_artworks.csv)
   * Cleveland Museum of Art (data/raw/cleveland_artworks.json)
   * Wikidata SPARQL bindings (data/raw/wikidata_artists.json)
 
-STATUS: PRELIMINARY. This version runs on the *raw* files for the interim
-report. The final version should be pointed at Bernice's cleaned files via
-the --met / --cleveland / --wikidata arguments (see docs/integration_plan.md).
-Raw files are only read, never modified.
+Input files can be swapped for cleaned versions with --met / --cleveland /
+--wikidata, as long as they keep the source structure (see
+docs/integration_plan.md, section 6). Input files are only read, never
+modified.
 
-Usage (from the repository root):
+Steps:
+  1. Split Met multi-creator cells; key artists on Wikidata QID, else on
+     normalized name + life years. Merge no-QID duplicates into QID records.
+  2. Collapse Wikidata bindings to one row per QID (citizenships as a list).
+  3. Parse Cleveland creator records (stable museum creator IDs).
+  4. Link Met -> Wikidata by QID; match Cleveland -> Met/Wikidata by exact
+     normalized name + birth/death years, then a fuzzy-name stage for the rest.
+  5. Build the integrated artwork-artist table with many-to-one joins only.
+
+Usage (from the repository root, ~1 minute):
     python scripts/integrate.py
-    python scripts/integrate.py --sample-cleveland 500 --seed 477
 
 Outputs:
-    results/preliminary/*.csv, *.json, *.md   (small, committed)
-    data/integrated/artwork_artist_integrated.csv  (large, git-ignored)
+    results/integration/*.csv, match_summary.json   (committed)
+    data/integrated/artwork_artist_integrated.csv    (85 MB, git-ignored)
 """
 
 from __future__ import annotations
 
 import argparse
+import time
 import json
 import re
 import unicodedata
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import pandas as pd
@@ -243,26 +253,92 @@ def assign_met_artist_keys(links: pd.DataFrame) -> pd.DataFrame:
     return links
 
 
+def consolidate_met_keys(links: pd.DataFrame, tol: int) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Merge Met no-QID artist keys into a QID record of the same person.
+
+    The Met often has one record with a Wikidata URL and other records for
+    the same person without one (spelling or script variants, e.g.
+    'Kano Motonobu' vs 'Kano Motonobu 狩野元信'). A no-QID key is merged
+    only when a name variant matches exactly, BOTH life years are known on
+    both sides and agree within `tol`, and exactly one QID qualifies.
+    """
+    artists = build_met_artists(links)
+    qid_rows = artists[artists["qid"] != ""]
+    q_qid = qid_rows["qid"].tolist()
+    q_birth = qid_rows["birth_year_met"].tolist()
+    q_death = qid_rows["death_year_met"].tolist()
+    index: dict[str, set[int]] = {}
+    for i, rec in enumerate(qid_rows.itertuples(index=False)):
+        for n in rec.name_variants.split("; "):
+            for v in name_variants(n):
+                index.setdefault(v, set()).add(i)
+
+    mapping = []
+    for rec in artists[artists["qid"] == ""].itertuples(index=False):
+        if pd.isna(rec.birth_year_met) or pd.isna(rec.death_year_met):
+            continue
+        hits = set()
+        for n in rec.name_variants.split("; "):
+            for v in name_variants(n):
+                hits |= index.get(v, set())
+        ok = {
+            q_qid[i] for i in hits
+            if years_agree(rec.birth_year_met, q_birth[i], tol)
+            and years_agree(rec.death_year_met, q_death[i], tol)
+        }
+        if len(ok) == 1:
+            mapping.append({"met_artist_key_original": rec.met_artist_key,
+                            "met_artist_key": f"wd:{next(iter(ok))}",
+                            "artist_name": rec.artist_name})
+
+    mapping = pd.DataFrame(mapping, columns=["met_artist_key_original",
+                                             "met_artist_key", "artist_name"])
+    remap = dict(zip(mapping["met_artist_key_original"], mapping["met_artist_key"]))
+    links = links.copy()
+    links["met_artist_key_original"] = links["met_artist_key"]
+    links["met_artist_key"] = links["met_artist_key"].map(lambda k: remap.get(k, k))
+    moved = links["met_artist_key_original"] != links["met_artist_key"]
+    links.loc[moved, "qid"] = links.loc[moved, "met_artist_key"].str[3:]
+    return links, mapping
+
+
+def group_mode(df: pd.DataFrame, key: str, col: str) -> pd.Series:
+    """Most frequent non-empty value of `col` per `key` (vectorized)."""
+    d = df[[key, col]].dropna()
+    d = d[d[col].astype(str) != ""]
+    counts = d.groupby([key, col]).size().reset_index(name="_n")
+    counts = counts.sort_values([key, "_n", col], ascending=[True, False, True])
+    return counts.drop_duplicates(key).set_index(key)[col]
+
+
+def group_join(df: pd.DataFrame, key: str, col: str) -> pd.Series:
+    """Sorted unique non-empty values of `col` per `key`, joined with '; '."""
+    d = df[[key, col]].dropna()
+    d = d[d[col].astype(str) != ""].drop_duplicates()
+    d = d.assign(**{col: d[col].astype(str)}).sort_values([key, col])
+    return d.groupby(key)[col].agg("; ".join)
+
+
 def build_met_artists(links: pd.DataFrame) -> pd.DataFrame:
+    links = pd.DataFrame(links)          # plain copy without .attrs (fast groupby)
+    links.attrs = {}
     named = links[links["met_artist_key"] != ""]
-
-    def mode(series):
-        s = series.dropna()
-        s = s[s.astype(str) != ""]
-        return s.mode().iloc[0] if not s.empty else None
-
-    grouped = named.groupby("met_artist_key")
+    k = "met_artist_key"
+    g = named.groupby(k)
     artists = pd.DataFrame({
-        "artist_name": grouped["artist_name"].agg(mode),
-        "name_variants": grouped["artist_name"].agg(join_unique),
-        "qid": grouped["qid"].agg(lambda s: mode(s) or ""),
-        "nationality_met": grouped["nationality_museum"].agg(join_unique),
-        "birth_year_met": grouped["birth_year_museum"].agg(mode),
-        "death_year_met": grouped["death_year_museum"].agg(mode),
-        "n_distinct_birth_years_met": grouped["birth_year_museum"].nunique(),
-        "met_artwork_count": grouped["artwork_id"].nunique(),  # distinct artworks
-    }).reset_index()
-    return artists
+        "artist_name": group_mode(named, k, "artist_name"),
+        "name_variants": group_join(named, k, "artist_name"),
+        "qid": group_mode(named, k, "qid"),
+        "nationality_met": group_join(named, k, "nationality_museum"),
+        "birth_year_met": group_mode(named, k, "birth_year_museum"),
+        "death_year_met": group_mode(named, k, "death_year_museum"),
+        "n_distinct_birth_years_met": g["birth_year_museum"].nunique(),
+        "met_artwork_count": g["artwork_id"].nunique(),  # distinct artworks
+    })
+    artists.index.name = k
+    for c in ["qid", "nationality_met"]:
+        artists[c] = artists[c].fillna("")
+    return artists.reset_index()
 
 
 # ---------------------------------------------------------------------------
@@ -496,6 +572,56 @@ def match_cleveland(cle_artists: pd.DataFrame, entities: pd.DataFrame, tol: int)
             for v in name_variants(n):
                 index.setdefault(v, set()).add(i)
 
+    # Precomputed per-entity data for the fuzzy stage (fast lookups)
+    ent_deaths = [list(e["death_met"]) + ([int(e["death_wd"])] if pd.notna(e["death_wd"]) else [])
+                  for _, e in entities.iterrows()]
+    ent_names = [[(" ".join(sorted(normalize_name(n).split())), normalize_name(n).split()[-1:])
+                  for n in names] for names in entities["names"]]
+
+    # Birth-year blocking index for the fuzzy stage
+    by_birth: dict[int, set[int]] = {}
+    for i, e in entities.iterrows():
+        years = list(e["birth_met"]) + ([int(e["birth_wd"])] if pd.notna(e["birth_wd"]) else [])
+        for y in years:
+            by_birth.setdefault(int(y), set()).add(i)
+
+    def fuzzy(cle) -> list[tuple[int, float]]:
+        """Fuzzy name stage, only for creators with no exact-name candidate.
+
+        Blocking: candidates whose birth year is within ±tol.
+        Accept a candidate only if
+          * both life years agree (or neither side has a death year), and
+          * the token-sorted name similarity is >= 0.85 AND the surnames
+            (last tokens) are equal, or the similarity is >= 0.93.
+        """
+        if pd.isna(cle.birth_year_cle):
+            return []
+        b = int(cle.birth_year_cle)
+        pool = set()
+        for y in range(b - tol, b + tol + 1):
+            pool |= by_birth.get(y, set())
+        target = " ".join(sorted(normalize_name(cle.artist_name).split()))
+        last = normalize_name(cle.artist_name).split()[-1:] or [""]
+        out = []
+        matcher = SequenceMatcher(None, autojunk=False)
+        matcher.set_seq2(target)
+        for i in pool:
+            deaths = ent_deaths[i]
+            d = evaluate(cle.death_year_cle, deaths, tol)
+            if not (d is True or (pd.isna(cle.death_year_cle) and not deaths)):
+                continue
+            best = 0.0
+            for cand, cand_last in ent_names[i]:
+                matcher.set_seq1(cand)
+                if matcher.real_quick_ratio() < 0.85 or matcher.quick_ratio() < 0.85:
+                    continue
+                score = matcher.ratio()
+                if score >= 0.93 or (score >= 0.85 and cand_last == last):
+                    best = max(best, score)
+            if best:
+                out.append((i, round(best, 3)))
+        return out
+
     cand_rows, result_rows = [], []
     for cle in cle_artists.itertuples(index=False):
         base = {"cle_creator_id": cle.cle_creator_id, "cle_name": cle.artist_name,
@@ -533,7 +659,28 @@ def match_cleveland(cle_artists: pd.DataFrame, entities: pd.DataFrame, tol: int)
                               "cand_deaths": "; ".join(map(str, sorted(set(deaths)))),
                               "birth_agree": b, "death_agree": d, "verdict": verdict})
 
-        if not hits:
+        fz = fuzzy(cle) if not hits else []
+        fuzzy_score = None
+        for i, score in fz:
+            e = entities.iloc[i]
+            cand_rows.append({**base, "entity_id": e["entity_id"], "qid": e["qid"],
+                              "cand_births": "; ".join(map(str, sorted(set(e["birth_met"])))),
+                              "cand_deaths": "; ".join(map(str, sorted(set(e["death_met"])))),
+                              "birth_agree": True, "death_agree": None,
+                              "verdict": f"fuzzy {score}"})
+        fz_qids = {entities.iloc[i]["qid"] for i, _ in fz} - {""}
+
+        # One fuzzy candidate, or several that share a single QID (Met-side
+        # duplicates) -> probable. Different QIDs -> ambiguous.
+        fz_single = len(fz) == 1 or (len(fz) > 1 and len(fz_qids) == 1)
+        if not hits and fz and fz_single:
+            chosen = max(fz, key=lambda t: (entities.iloc[t[0]]["qid"] != "", t[1]))[0]
+            status = "probable_fuzzy"
+            reason = "similar name (fuzzy) + birth/death years agree"
+            fuzzy_score = dict(fz)[chosen]
+        elif not hits and fz:
+            status, reason, chosen = "ambiguous", "several similar-name candidates with agreeing dates", None
+        elif not hits:
             status, reason, chosen = "unmatched", "no Met/Wikidata name match", None
         elif len(strong) == 1:
             status, chosen = "confirmed", strong[0]
@@ -565,7 +712,8 @@ def match_cleveland(cle_artists: pd.DataFrame, entities: pd.DataFrame, tol: int)
         result_rows.append({**base, "match_status": status, "reason": reason,
                             "matched_entity_id": "" if e is None else e["entity_id"],
                             "matched_qid": "" if e is None else e["qid"],
-                            "n_name_candidates": len(hits)})
+                            "n_name_candidates": len(hits),
+                            "fuzzy_score": fuzzy_score})
 
     return pd.DataFrame(result_rows), pd.DataFrame(cand_rows)
 
@@ -610,6 +758,36 @@ def build_integrated(met_links, cle_links, cle_matches, wd) -> pd.DataFrame:
     return both
 
 
+
+def build_artist_table(integrated: pd.DataFrame) -> pd.DataFrame:
+    """One row per unified artist with per-museum artwork counts.
+
+    Counts are DISTINCT artworks, so an artist listed twice on one artwork
+    (e.g. 'Maker|Maker') is counted once. Anonymous creators are excluded.
+    """
+    named = integrated[(integrated["match_status"] != "excluded_anonymous")
+                       & (integrated["unified_artist_id"] != "")].copy()
+    for c in ["qid", "wd_label", "wd_countries", "artist_name", "nationality_museum"]:
+        named[c] = named[c].replace("", pd.NA)
+
+    g = named.groupby("unified_artist_id")
+    table = g[["artist_name", "qid", "wd_label", "birth_year", "death_year",
+               "wd_countries"]].first()          # first non-missing value
+    for museum, label in [("met", "met"), ("cleveland", "cleveland")]:
+        sub = named[named["museum"] == museum].groupby("unified_artist_id")
+        table[f"nationality_{label}"] = sub["nationality_museum"].first()
+        table[f"{label}_artwork_count"] = sub["artwork_id"].nunique()
+    table["cleveland_match_status"] = (named[named["museum"] == "cleveland"]
+                                       .groupby("unified_artist_id")["match_status"].first())
+    for c in ["met_artwork_count", "cleveland_artwork_count"]:
+        table[c] = table[c].fillna(0).astype(int)
+    table["qid"] = table["qid"].fillna("")
+    table["in_met"] = table["met_artwork_count"] > 0
+    table["in_cleveland"] = table["cleveland_artwork_count"] > 0
+    table["in_both"] = table["in_met"] & table["in_cleveland"]
+    return table.reset_index()
+
+
 # ---------------------------------------------------------------------------
 # 6. Driver
 # ---------------------------------------------------------------------------
@@ -624,7 +802,7 @@ def main():
     p.add_argument("--met", default="data/raw/met_artworks.csv")
     p.add_argument("--cleveland", default="data/raw/cleveland_artworks.json")
     p.add_argument("--wikidata", default="data/raw/wikidata_artists.json")
-    p.add_argument("--out", default="results/preliminary")
+    p.add_argument("--out", default="results/integration")
     p.add_argument("--integrated-out", default="data/integrated")
     p.add_argument("--year-tolerance", type=int, default=2,
                    help="max difference in years still counted as agreeing")
@@ -635,23 +813,28 @@ def main():
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    t0 = time.time()
+
+    def log(msg):
+        print(f"[{time.time() - t0:6.1f}s] {msg}", flush=True)
     tol = args.year_tolerance
 
-    print("Loading Met …")
+    log("Loading Met …")
     met_links = assign_met_artist_keys(load_met(Path(args.met)))
+    met_links, met_merged = consolidate_met_keys(met_links, tol)
     met_artists = build_met_artists(met_links)
 
-    print("Loading Wikidata …")
+    log("Loading Wikidata …")
     wd = load_wikidata(Path(args.wikidata))
 
-    print("Loading Cleveland …")
+    log("Loading Cleveland …")
     cle_links = load_cleveland(Path(args.cleveland))
     cle_artists = build_cleveland_artists(cle_links)
 
-    print("Linking Met -> Wikidata …")
+    log("Linking Met -> Wikidata …")
     met_wd = link_met_to_wikidata(met_artists, wd, tol)
 
-    print("Matching Cleveland -> Met/Wikidata …")
+    log("Matching Cleveland -> Met/Wikidata …")
     entities = build_candidate_entities(met_artists, wd)
     to_match = cle_artists
     if args.sample_cleveland:
@@ -661,11 +844,12 @@ def main():
 
     # ---- write artist-level results (small) ----
     met_artists.to_csv(out / "met_artists.csv", index=False)
+    met_merged.to_csv(out / "met_duplicate_records_merged.csv", index=False)
     met_wd.to_csv(out / "met_wikidata_links.csv", index=False)
     cle_artists.to_csv(out / "cleveland_artists.csv", index=False)
     cle_matches.to_csv(out / "cleveland_matches.csv", index=False)
     cle_candidates.to_csv(out / "cleveland_match_candidates.csv", index=False)
-    for status in ["confirmed", "ambiguous", "unmatched"]:
+    for status in ["confirmed", "probable_fuzzy", "ambiguous", "unmatched"]:
         cle_matches[cle_matches["match_status"] == status].to_csv(
             out / f"cleveland_{status}.csv", index=False)
 
@@ -679,6 +863,9 @@ def main():
     # Fixed random sample for manual review (documented in docs/).
     review = pd.concat([
         conf.sample(n=min(25, len(conf)), random_state=args.seed),
+        cle_matches[cle_matches["match_status"] == "probable_fuzzy"].sample(
+            n=min(25, (cle_matches["match_status"] == "probable_fuzzy").sum()),
+            random_state=args.seed),
         cle_matches[cle_matches["match_status"] == "ambiguous"].sample(
             n=min(25, (cle_matches["match_status"] == "ambiguous").sum()),
             random_state=args.seed),
@@ -689,6 +876,7 @@ def main():
     # ---- integrated artwork-artist table (large, git-ignored) ----
     integrated = None
     if not args.sample_cleveland:
+        log("Building integrated table …")
         integrated = build_integrated(met_links, cle_links, cle_matches, wd)
         int_dir = Path(args.integrated_out)
         int_dir.mkdir(parents=True, exist_ok=True)
@@ -696,7 +884,10 @@ def main():
         integrated.sample(n=2000, random_state=args.seed).sort_values(
             ["museum", "artwork_id", "position"]).to_csv(
             out / "integrated_sample_2000.csv", index=False)
+        artists_tbl = build_artist_table(integrated)
+        artists_tbl.to_csv(out / "artists_integrated.csv", index=False)
 
+    log("Writing summary …")
     # ---- summary numbers ----
     status_counts = cle_matches["match_status"].value_counts().to_dict()
     reason_counts = cle_matches.groupby(["match_status", "reason"]).size()
@@ -717,6 +908,7 @@ def main():
             "distinct_artist_keys": len(met_artists),
             "distinct_qids": int((met_artists["qid"] != "").sum()),
             "artist_keys_without_qid": int((met_artists["qid"] == "").sum()),
+            "no_qid_records_merged_into_qid_records": len(met_merged),
             "cells_with_more_than_one_qid_for_one_creator": int((met_links["n_qids_in_cell"] > 1).sum()),
         },
         "wikidata": {
@@ -759,9 +951,14 @@ def main():
         overlap = cle_matches[cle_matches["match_status"] == "confirmed"]
         s["completeness_by_distinct_artist"] = comp
         s["integrated_rows"] = len(integrated)
+        fuzzy_links = cle_matches[cle_matches["match_status"] == "probable_fuzzy"]
         s["overlap"] = {
-            "confirmed_cleveland_creators_in_met": len(overlap),
-            "of_which_with_qid": int((overlap["matched_qid"] != "").sum()),
+            "confirmed_cleveland_creator_ids": len(overlap),
+            "probable_fuzzy_cleveland_creator_ids": len(fuzzy_links),
+            "distinct_artists_in_both_museums": int(artists_tbl["in_both"].sum()),
+            "distinct_artists_in_both_with_qid": int((artists_tbl["in_both"] & (artists_tbl["qid"] != "")).sum()),
+            "distinct_artists_met_only": int((artists_tbl["in_met"] & ~artists_tbl["in_cleveland"]).sum()),
+            "distinct_artists_cleveland_only": int((~artists_tbl["in_met"] & artists_tbl["in_cleveland"]).sum()),
         }
 
     with open(out / "match_summary.json", "w", encoding="utf-8") as f:
