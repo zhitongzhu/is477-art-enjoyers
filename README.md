@@ -12,7 +12,8 @@
 
 - Documented the matching rules and data dictionary.
 
-**Jared: Data Acquisition and Storage**
+
+**Jared: Data Profile**
 
 - Acquired and organized datasets from the Metropolitan Museum of Art, Cleveland Museum of Art, and Wikidata.
 
@@ -33,6 +34,34 @@
 - Updated `run_all.py` to incorporate source-level cleaning before integration and successfully tested the complete workflow.
 
 - Documented quality findings, cleaning procedures, and remaining limitations in `README.md`, `docs/data_cleaning.md`, and `docs/workflow.md`.
+  
+## Data Profile
+
+This project integrates three datasets acquired from the Metropolitan Museum of Art (Met), Cleveland Museum of Art, and Wikidata. Python acquisition scripts were developed in order to retrieve and organize the datasets while also preserving their original formats.
+
+#### Metropolitan Museum of Art
+
+The Met dataset was acquired through the official [Met Open Access repository](https://github.com/metmuseum/openaccess) using `scripts/acquire_met.py`. The dataset contains 503,378 artwork records with 54 attributes, including artwork information, artist names, nationalities, biographical dates, and Wikidata identifiers. The official bulk CSV was used to obtain collection-wide metadata and the dataset is approximately 325 MB and is stored as `data/raw/met_artworks.csv`.
+
+#### Cleveland Museum of Art
+
+The Cleveland dataset was acquired through the [Cleveland Museum Open Access repository](https://github.com/ClevelandMuseumArt/openaccess) using `scripts/acquire_cleveland.py`. The dataset contains 68,819 artwork records with artwork metadata and nested creator information, including artist names, birth and death years, and biographical descriptions. An initial attempt to acquire records through API pagination ended up in duplicate artwork identifiers. In order to address this issue, we decided to switch to the official bulk JSON dataset, which contained 68,819 unique artwork IDs. The dataset is approximately 330 MB and is stored as `data/raw/cleveland_artworks.json`.
+
+#### Wikidata
+
+Artist information was acquired through the [Wikidata Query Service](https://query.wikidata.org/) using SPARQL queries implemented in `scripts/acquire_wikidata.py`. The queries used artist identifiers from the Met dataset in order to retrieve artist names, birth and death dates, and countries of citizenship. Because the queries were based on Met identifiers, artists appearing exclusively in Cleveland may not be properly represented. This creates a limitation in the coverage of artist biographical information across the two museums. The dataset is approximately 17 MB and is stored as `data/raw/wikidata_artists.json`.
+
+### Data Storage
+
+The two museum datasets used exceeds GitHub's file size limit and are stored in the team's [shared Box folder](https://uofi.app.box.com/folder/439406075201). The smaller Wikidata dataset is stored directly in the GitHub repository and automated retrieval allows the museum datasets to be downloaded directly into `data/raw/`, which removes the need to manually download files from Box.
+
+### Data Integrity Verification
+
+SHA-256 checksums were generated for all three datasets during acquisition. The verification script, `scripts/verify_integrity.py`, calculates each dataset's checksum and compares it against its recorded value to ensure that the original files remain unchanged. All 3 datasets successfully passed SHA-256 integrity verification and the automated Box downloads were also tested by removing the local museum datasets and retrieving new copies. Both downloaded files matched their original checksums, demonstrating that the acquisition and retrieval processes are reproducible.
+
+### Reproducibility
+
+The original dataset snapshots can be verified from the repository root using `python scripts/verify_integrity.py`. The complete automated workflow can be also be executed using `python run_all.py`. The workflow retrieves the  datasets from Box, verifies the data integrity, and performs the preliminary quality assessment, data cleaning, quality reassessment, integration, analysis, and visualization. For any additional information about acquisition methods, licensing, and known limitations, see [Data Sources and Acquisition Documentation](docs/data_sources.md).
 
 **Tongxin: Workflow Automation, Analysis, and Documentation**
 
@@ -83,13 +112,13 @@ The largest limitation is that our Wikidata extract was seeded from Met identifi
 
 **Steps** (following the Week 8 record linkage pipeline):
 
-1. **Pre-processing:** split 104,526 multi-creator Met records into one row per creator. Lowercase names and remove accents and punctuation, parse Cleveland's "Name (Nationality, birth–death)" descriptions with regular expressions, collapse 25,679 Wikidata rows to 19,665 artists which keeps multiple citizenships in one field so they cannot multiply artwork counts.
+1. **Pre-processing:** split 104,526 multi-creator Met records into one row per creator. Made all names and removed accents and punctuation, parse Cleveland's "Name (Nationality, birth–death)" descriptions with regular expressions, collapse 25,679 Wikidata rows to 19,665 artists which keeps multiple citizenships in one field so they cannot multiply artwork counts.
 
 2. **Deduplication:** merge 25 Met records without a QID into the QID record of the same person (same name and life years).
 
-3. **Comparison and classification:** a Cleveland creator is confirmed when the name matches and birth and death years agree within 2 years. Creators with no same name candidate go to a fuzzy stage. Blocking on birth year (±2), then a 0–1 name similarity ratio (Python's `difflib` like the Levenshtein ratio from Week 8). Unresolved cases are ambiguous and kept for review. A name alone never creates a link.
+3. **Comparison and classification:** a Cleveland creator is confirmed when the name of the creator matches and birth and death years agree within 2 years. Creators with no same name candidate go to a fuzzy stage. Blocking on birth year (±2), then a 0–1 name similarity ratio (Python's `difflib` like the Levenshtein ratio from Week 8). Unresolved cases are ambiguous and kept for review. We never use the name alone to connect any data as it is unreliable.
 
-4. **Integrated tables:** one row per museum × artwork × creator (536,240 rows, regenerated by the workflow [sample](results/integration/integrated_sample_2000.csv)), and [one row per artist](results/integration/artists_integrated.csv) with distinct artwork counts per museum. All joins are many to one and row counts are asserted.
+4. **Integrated tables:** one row per museum, artwork, creator (536,240 rows, regenerated by the workflow [sample](results/integration/integrated_sample_2000.csv)), and [one row per artist](results/integration/artists_integrated.csv) with distinct artwork counts per museum. All joins are many to one and row counts are asserted.
 
 **Results** ([`match_summary.json`](results/integration/match_summary.json)):
 
@@ -109,6 +138,13 @@ The largest limitation is that our Wikidata extract was seeded from Met identifi
 
 - **Duplicates:** 53 people appear under two Cleveland creator IDs ([list](results/integration/cleveland_possible_duplicate_creators.csv)).
 
+#### Relevance to Research Questions
+
+The Metropolitan and Cleveland datasets provide artwork and artist information which is important to compare the nationality distribution, historical representation, and shared artists across the museum collections. Wikidata suuports these datasets with artist biographical information, which allows us to evaluate whether integration improves data completeness.
+
+#### Ethical and Legal Considerations
+
+All three source datasets are available under CC0 1.0, allowing their reuse and redistribution. We preserve source attribution and document licensing information in DATA_LICENSE.md. Any missing biographical information and inconsistent nationality classifications may introduce bias into comparisons. Therefore, our findings are representative of the available records opposed to the broader population of artists.
 
 ## Data Quality
 ### Pre-integration Quality Assessment
@@ -368,17 +404,21 @@ The only differences were the PNG chart files (different bytes, same content) an
 
 ## Challenges
 
-**Record linkage without shared identifiers.**
+### Data Acquisition and Storage
 
-- *Met IDs:* the Met's own artist ID (`Constituent ID`) turned out to be unusable as a key so we keyed Met artists on Wikidata QIDs instead.
+One of the first challenges we encountered was acquiring the Cleveland Museum of Art dataset. When we initially tried to retrieve the data through API pagination, we found that there were duplicate artwork identifiers. We resolved this by switching to the official bulk JSON dataset. Another challenge was that both museum datasets were too large to upload directly to GitHub so we stored them in Box.
 
-- *Cleveland:* Cleveland has no artist QIDs. As our TA warned, aligning its artists with Wikidata required name and birth date logic. An exact name rule alone would have merged different people with the same name so every link also needs agreeing birth and death years.
+### Missing and Inconsistent Data
 
-- *Fuzzy matching:* a second, fuzzy stage recovers spelling variants ("Vassily"/"Vasily Kandinsky", "Eadweard J. Muybridge").
+When conducting our preliminary data quality assessment, we realized how much artist information was missing across the three datasets. This included artist nationalities, birth and death years, and Wikidata identifiers. We also found inconsistent date formats and instances where an artist's death year preceded their birth year. While we were able to standardize date formats and address placeholder values, it was difficult to determine how to handle conflicting information. We decided to flag these issues rather than make assumptions about which values were correct, as we did not want to introduce additional inaccuracies into our datasets.
 
-- *Conflicting dates:* some records disagree on dates. For example Walt Kuhn born 1877 in Wikidata but 1880 in Cleveland. These are kept as ambiguous rather than guessed.
+### Record Linkage
 
-- *Many-to-many risk:* artists with several citizenships could have multiplied artwork counts. We kept citizenships in one field and asserted row counts after every join.
+One of the biggest challenges of our project was finding a way to match artists across the three datasets. We initially considered using the Met's Constituent ID but found that it was not a reliable identifier. While we were able to use Wikidata identifiers for many Met artists, Cleveland did not provide these identifiers. This meant that we had to find another way to match artists using their names and biographical information. We also had to account for differences in spelling and the possibility that two different artists could have the same name. To address this, we incorporated birth and death years into our matching criteria and used fuzzy matching to identify potential matches.
+
+### Conflicting Information and Duplicates
+
+We also encountered artists with conflicting biographical information, multiple citizenships, and multiple creator identifiers. One concern was that artists with multiple citizenships could be counted more than once during integration, which would affect our analysis. We addressed this by storing multiple citizenships within a single field and checking our row counts throughout the integration process.
 
 ## Future Work
 
