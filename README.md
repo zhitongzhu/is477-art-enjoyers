@@ -12,7 +12,7 @@
 
 - Documented the matching rules and data dictionary.
 
-**Jared: Data Acquisition and Storage**
+**Jared: Data Profile**
 - Acquired and organized datasets from the Metropolitan Museum of Art, Cleveland Museum of Art, and Wikidata.
 - Developed scripts/acquire_met.py, scripts/acquire_cleveland.py, and scripts/acquire_wikidata.py to retrieve source data.
 - Implemented automated Box downloads for large datasets and SHA-256 checksum verification to ensure data integrity.
@@ -87,6 +87,13 @@ The original dataset snapshots can be verified from the repository root using `p
 
 - **Duplicates:** 53 people appear under two Cleveland creator IDs ([list](results/integration/cleveland_possible_duplicate_creators.csv)).
 
+### Relevance to Research Questions
+
+The Metropolitan and Cleveland datasets provide artwork and artist information which is important to compare the nationality distribution, historical representation, and shared artists across the museum collections. Wikidata suuports these datasets with artist biographical information, which allows us to evaluate whether integration improves data completeness.
+
+### Ethical and Legal Considerations
+
+All three source datasets are available under CC0 1.0, allowing their reuse and redistribution. We preserve source attribution and document licensing information in DATA_LICENSE.md. Any missing biographical information and inconsistent nationality classifications may introduce bias into comparisons. Therefore, our findings are representative of the available records opposed to the broader population of artists.
 
 ## Data Quality
 ### Pre-integration Quality Assessment
