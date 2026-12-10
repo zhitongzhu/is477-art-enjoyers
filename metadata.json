@@ -1,0 +1,95 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Exploring Artist Representation in Museum Collections",
+  "description": "An IS 477 data curation project examining artist representation across the Metropolitan Museum of Art and the Cleveland Museum of Art, using Wikidata to support artist identification and biographical enrichment.",
+  "url": "https://github.com/zhitongzhu/is477-art-enjoyers",
+  "version": "1.0",
+  "inLanguage": "en",
+  "creator": [
+    {
+      "@type": "Person",
+      "givenName": "Jared",
+      "familyName": "Yung"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Bernice"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Zhitong",
+      "familyName": "Zhu"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Tongxin",
+      "familyName": "Yang"
+    }
+  ],
+  "keywords": [
+    "Museum collections",
+    "Artist representation",
+    "Nationality",
+    "Data curation",
+    "Data quality",
+    "Data integration",
+    "Wikidata",
+    "Reproducibility"
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "Metropolitan Museum of Art Open Access Dataset",
+      "url": "https://github.com/metmuseum/openaccess"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Cleveland Museum of Art Open Access Dataset",
+      "url": "https://openaccess-api.clevelandart.org/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Met artwork dataset",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://uofi.box.com/shared/static/er1olgxk2bb2677twjwszow92jivjxrz.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Cleveland artwork dataset",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://uofi.box.com/shared/static/iaigc1ednoc7vbmlbx0pbcs8ajb1exoh.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Wikidata artist dataset",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/zhitongzhu/is477-art-enjoyers/main/data/raw/wikidata_artists.json"
+    }
+  ],
+  "measurementTechnique": "Programmatic data acquisition, SHA-256 integrity verification, data quality assessment, artist entity matching, data integration, descriptive statistical analysis, and visualization.",
+  "variableMeasured": [
+    "Artist nationality",
+    "Artwork creation period",
+    "Artist identity",
+    "Museum representation",
+    "Artwork count",
+    "Birth year completeness",
+    "Death year completeness"
+  ],
+  "subjectOf": {
+    "@type": "SoftwareSourceCode",
+    "name": "Museum Data Curation Workflow",
+    "codeRepository": "https://github.com/zhitongzhu/is477-art-enjoyers",
+    "programmingLanguage": "Python",
+    "runtimePlatform": "Python 3.10.11"
+  }
+}
