@@ -18,6 +18,12 @@
 - Implemented automated Box downloads for large datasets and SHA-256 checksum verification to ensure data integrity.
 - Documented dataset sources, formats, licensing, storage, and acquisition challenges in docs/data_sources.md.
 - Tested the acquisition and verification processes alongside the integration and post-integration quality assessment scripts.
+  
+**Bernice: Data Quality Assessment and Cleaning:**
+- Assessed all three datasets across accuracy, completeness, consistency, and timeliness.
+- Developed scripts for data cleaning, quality reassessment, and before-and-after quality comparison.
+- Updated `run_all.py` to incorporate source-level cleaning before integration and successfully tested the complete workflow.
+- Documented quality findings, cleaning procedures, and remaining limitations in `README.md`, `docs/data_cleaning.md`, and `docs/workflow.md`.
 
 ## Data Integration
 
