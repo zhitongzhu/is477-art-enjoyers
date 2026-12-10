@@ -16,3 +16,5 @@ data/raw/cleveland_artworks.json
 data/raw/
 # Integrated outputs (large, regenerate with scripts/integrate.py)
 data/integrated/
+
+/data/cleaned/

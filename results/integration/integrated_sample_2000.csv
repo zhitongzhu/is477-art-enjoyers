@@ -211,13 +211,13 @@ met,113491,0,1,Designer,,J. & J. Slater,met:j and j slater||,met:j and j slater|
 met,11384,0,1,Artist,,John La Farge,wd:Q3120087,wd:Q3120087,met_qid,Q3120087,American,1835.0,1910.0,1903.0,1903.0,John La Farge,1835.0,1910.0,United States,1835.0,1910.0
 met,11533,0,1,Artist,,Jervis McEntee,wd:Q2580100,wd:Q2580100,met_qid,Q2580100,American,1828.0,1891.0,1888.0,1888.0,Jervis McEntee,1828.0,1891.0,United States,1828.0,1891.0
 met,116182,0,1,Designer,,"Emme, Inc.",met:emme inc||,met:emme inc||,met_no_qid,,,,,1966.0,1966.0,,,,,,
-met,117141,0,2,Designer,,Judith Leiber,wd:Q6303531,wd:Q6303531,met_qid,Q6303531,American,,,1982.0,1982.0,Judith Leiber,1921.0,2018.0,Hungary; United States,1921.0,2018.0
+met,117141,0,2,Designer,,Judith Leiber,wd:Q6303531,wd:Q6303531,met_qid,Q6303531,American,1921.0,2018.0,1982.0,1982.0,Judith Leiber,1921.0,2018.0,Hungary; United States,1921.0,2018.0
 met,119340,1,3,Designer,,Mary Pearsall Cadwallader,met:mary pearsall cadwallader|1899|1977,met:mary pearsall cadwallader|1899|1977,met_no_qid,,American,1899.0,1977.0,1950.0,1950.0,,,,,1899.0,1977.0
 met,121030,0,2,Photographer,,Irving Penn,wd:Q318604,wd:Q318604,met_qid,Q318604,American,1917.0,2009.0,1974.0,1975.0,Irving Penn,1917.0,2009.0,United States,1917.0,2009.0
 met,12166,1,2,Artist,,Nicolas Poussin,wd:Q41554,wd:Q41554,met_qid,Q41554,French,1594.0,1665.0,1874.0,1880.0,Nicolas Poussin,1594.0,1665.0,France; Kingdom of France,1594.0,1665.0
 met,12538,0,1,Maker,,Wilhelm Schimmel,wd:Q43136550,wd:Q43136550,met_qid,Q43136550,American,1817.0,1890.0,1865.0,1890.0,Wilhelm Schimmel,1817.0,1890.0,Germany,1817.0,1890.0
 met,129573,1,2,Manufacturer,,Massaro,met:massaro|1894|,met:massaro|1894|,met_no_qid,,French,1894.0,,1960.0,1969.0,,,,,1894.0,
-met,129906,1,2,Designer,,Malcolm McLaren,wd:Q325377,wd:Q325377,met_qid,Q325377,British,,,1980.0,1982.0,Malcolm McLaren,1946.0,2010.0,United Kingdom,1946.0,2010.0
+met,129906,1,2,Designer,,Malcolm McLaren,wd:Q325377,wd:Q325377,met_qid,Q325377,British,1946.0,2010.0,1980.0,1982.0,Malcolm McLaren,1946.0,2010.0,United Kingdom,1946.0,2010.0
 met,136731,1,2,Design House,,Halston,wd:Q456243,wd:Q456243,met_qid,Q456243,American,1932.0,1990.0,1970.0,1970.0,Halston,1932.0,1990.0,United States,1932.0,1990.0
 met,144006,0,2,Designer,,Giorgio di Sant'Angelo,wd:Q5563512,wd:Q5563512,met_qid,Q5563512,American,1933.0,1989.0,1966.0,1989.0,Giorgio di Sant' Angelo,1933.0,1989.0,Italy; Kingdom of Italy,1933.0,1989.0
 met,14435,0,1,Maker,,Stickley Brothers,met:stickley brothers|1891|1954,met:stickley brothers|1891|1954,met_no_qid,,American,1891.0,1954.0,1904.0,1904.0,,,,,1891.0,1954.0
@@ -274,7 +274,7 @@ met,175368,0,1,Retailer,,Wallachs,met:wallachs||,met:wallachs||,met_no_qid,,,,,1
 met,175820,1,3,Secondary Line,,EISA,met:eisa||,met:eisa||,met_no_qid,,Spanish,,,1956.0,1960.0,,,,,,
 met,17800,0,1,Artist,,John Townsend,wd:Q56006667,wd:Q56006667,met_qid,Q56006667,American,1732.0,1809.0,1760.0,1770.0,John Townsend,,1809.0,United States,1732.0,1809.0
 met,185141,1,2,Designer,,Rei Kawakubo,wd:Q268033,wd:Q268033,met_qid,Q268033,Japanese,1942.0,,1984.0,1984.0,Rei Kawakubo,1942.0,,Japan,1942.0,
-met,185209,1,3,Designer,,Malcolm McLaren,wd:Q325377,wd:Q325377,met_qid,Q325377,British,,,1977.0,1977.0,Malcolm McLaren,1946.0,2010.0,United Kingdom,1946.0,2010.0
+met,185209,1,3,Designer,,Malcolm McLaren,wd:Q325377,wd:Q325377,met_qid,Q325377,British,1946.0,2010.0,1977.0,1977.0,Malcolm McLaren,1946.0,2010.0,United Kingdom,1946.0,2010.0
 met,186061,0,1,Maker,,Dr. Antonio Salviati Company,met:dr antonio salviati company|1859|1987,met:dr antonio salviati company|1859|1987,met_no_qid,,Italian,1859.0,1987.0,1855.0,1880.0,,,,,1859.0,1987.0
 met,186704,3,4,Factory director,,Baron Dominique Vivant Denon,wd:Q468618,wd:Q468618,met_qid,Q468618,French,1747.0,1825.0,1809.0,1809.0,Vivant Denon,1747.0,1825.0,France,1747.0,1825.0
 met,188653,0,1,Factory,,"Royal Porcelain Manufactory, Berlin",wd:Q516134,wd:Q516134,met_qid,Q516134,German,1763.0,,1785.0,1795.0,,,,,1763.0,
@@ -352,7 +352,7 @@ met,261913,1,2,Person in Photograph,,Leonor Fini,wd:Q464011,wd:Q464011,met_qid,Q
 met,261996,0,1,Artist,,P. Loubère,met:p loubere||,met:p loubere||,met_no_qid,,,,,1871.0,1871.0,,,,,,
 met,262088,0,1,Artist,,Morgan Whitney,met:morgan whitney|1869|1913,met:morgan whitney|1869|1913,met_no_qid,,American,1869.0,1913.0,1890.0,1909.0,,,,,1869.0,1913.0
 met,262355,0,1,Artist,,Unknown,,,excluded_anonymous,Q24238356,,,,1950.0,1959.0,,,,,,
-met,262870,0,1,Artist,,Adolf de Meyer,wd:Q365911,wd:Q365911,met_qid,Q365911,"American, born France",,,1900.0,1900.0,Adolph de Meyer,1868.0,1946.0,France; Germany,1868.0,1946.0
+met,262870,0,1,Artist,,Adolf de Meyer,wd:Q365911,wd:Q365911,met_qid,Q365911,"American, born France",1868.0,1946.0,1900.0,1900.0,Adolph de Meyer,1868.0,1946.0,France; Germany,1868.0,1946.0
 met,263181,1,3,Artist,,Robert  Adamson,wd:Q509636,wd:Q509636,met_qid,Q509636,"British, Scottish",1821.0,1848.0,1843.0,1847.0,Robert Adamson,1821.0,1848.0,United Kingdom; United Kingdom of Great Britain and Ireland,1821.0,1848.0
 met,263304,1,2,Printer,,Nicolaas Henneman,wd:Q1726164,wd:Q1726164,met_qid,Q1726164,Dutch,1813.0,1898.0,1851.0,1851.0,Nicolaas Henneman,1813.0,1898.0,Kingdom of the Netherlands,1813.0,1898.0
 met,263369,1,2,Printer,,Morris & Bendien,met:morris and bendien||,met:morris and bendien||,met_no_qid,,American,,,1915.0,1915.0,,,,,,
@@ -413,7 +413,7 @@ met,274611,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,Americ
 met,274684,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1930.0,1931.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
 met,274887,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1932.0,1932.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
 met,276102,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1935.0,1935.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
-met,276669,0,1,Author,,John Donne,met:john donne||,met:john donne||,met_no_qid,,British,,,1932.0,1932.0,,,,,,
+met,276669,0,1,Author,,John Donne,met:john donne|1572|1631,met:john donne|1572|1631,met_no_qid,,British,1572.0,1631.0,1932.0,1932.0,,,,,1572.0,1631.0
 met,276990,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1929.0,1930.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
 met,277148,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1929.0,1934.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
 met,277558,0,1,Artist,,Walker Evans,wd:Q363308,wd:Q363308,met_qid,Q363308,American,1903.0,1975.0,1937.0,1937.0,Walker Evans,1903.0,1975.0,United States,1903.0,1975.0
@@ -480,8 +480,8 @@ met,298957,0,1,Artist,,Robert Frank,wd:Q467574,wd:Q467574,met_qid,Q467574,"Ameri
 met,302449,0,1,Artist,,John Frederick Kensett,wd:Q982284,wd:Q982284,met_qid,Q982284,American,1816.0,1872.0,1874.0,1874.0,John Frederick Kensett,1816.0,1872.0,United States,1816.0,1872.0
 met,306160,0,1,Artist,,André-Adolphe-Eugène Disdéri,wd:Q515461,wd:Q515461,met_qid,Q515461,French,1819.0,1889.0,1863.0,1863.0,Eugène Disdéri,1819.0,1889.0,France,1819.0,1889.0
 met,306182,0,2,Artist,,William Eggleston,wd:Q389912,wd:Q389912,met_qid,Q389912,American,1939.0,,1974.0,1974.0,William Eggleston,1939.0,,United States,1939.0,
-met,306260,1,2,Printer,,Neil Selkirk,wd:Q6989295,wd:Q6989295,met_qid,Q6989295,"American, born England",,,1970.0,1970.0,Neil Selkirk,1947.0,,United States,1947.0,
-met,306274,0,3,Artist,,Diane Arbus,wd:Q234608,wd:Q234608,met_qid,Q234608,American,,,1965.0,1965.0,Diane Arbus,1923.0,1971.0,United States,1923.0,1971.0
+met,306260,1,2,Printer,,Neil Selkirk,wd:Q6989295,wd:Q6989295,met_qid,Q6989295,"American, born England",1947.0,,1970.0,1970.0,Neil Selkirk,1947.0,,United States,1947.0,
+met,306274,0,3,Artist,,Diane Arbus,wd:Q234608,wd:Q234608,met_qid,Q234608,American,1923.0,1971.0,1965.0,1965.0,Diane Arbus,1923.0,1971.0,United States,1923.0,1971.0
 met,307015,0,1,Artist,,Alphonse Bertillon,wd:Q568386,wd:Q568386,met_qid,Q568386,French,1853.0,1914.0,1894.0,1894.0,Alphonse Bertillon,1853.0,1914.0,France,1853.0,1914.0
 met,307298,0,1,Artist,,Daniel Faust,wd:Q22237544,wd:Q22237544,met_qid,Q22237544,American,1956.0,,1989.0,1989.0,,1956.0,,United States,1956.0,
 met,3079,0,1,Manufacturer,,Jersey Glass Company of George Dummer,wd:Q6184867,wd:Q6184867,met_qid,Q6184867,American,1824.0,1862.0,1824.0,1840.0,,,,,1824.0,1862.0
@@ -583,7 +583,7 @@ met,346501,1,3,Artist,,Pierre Aveline,met:pierre aveline|1679|1722,met:pierre av
 met,346636,10,17,Illustrator,,Yves Tanguy,wd:Q66809948,wd:Q66809948,met_qid,Q66809948,"American, born France",1900.0,1955.0,1933.0,1933.0,,,,,1900.0,1955.0
 met,346784,0,4,Author,,Jean Bruno,met:jean bruno||,met:jean bruno||,met_no_qid,,French,,,1872.0,1872.0,,,,,,
 met,346910,0,2,Artist,,Robert Rauschenberg,wd:Q164358,wd:Q164358,met_qid,Q164358,American,1925.0,2008.0,1984.0,1984.0,Robert Rauschenberg,1925.0,2008.0,Germany; United States,1925.0,2008.0
-met,347104,1,2,Publisher,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,2050.0,1965.0,1965.0,,,,,1957.0,2050.0
+met,347104,1,2,Publisher,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,,1965.0,1965.0,,,,,1957.0,
 met,347272,0,1,Author,,Central Iron & Wire Works,met:central iron and wire works|1900|1950,met:central iron and wire works|1900|1950,met_no_qid,,American,1900.0,1950.0,1900.0,1950.0,,,,,1900.0,1950.0
 met,347319,3,6,Engraver,,Paul Sandby,wd:Q266637,wd:Q266637,met_qid,Q266637,British,1731.0,1809.0,1757.0,1757.0,Paul Sandby,1725.0,1809.0,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,1731.0,1809.0
 met,347325,1,3,Publisher,,J. des Champs,met:j des champs||,met:j des champs||,met_no_qid,,French,,,1507.0,1507.0,,,,,,
@@ -698,7 +698,7 @@ met,357594,0,1,Author,,Stevens Brothers,met:stevens brothers|1850|1900,met:steve
 met,357645,1,2,Printer,,Raynor & Taylor,met:raynor and taylor|1850|1950,met:raynor and taylor|1850|1950,met_no_qid,,American,1850.0,1950.0,1897.0,1897.0,,,,,1850.0,1950.0
 met,357687,3,4,Engraver,,Edward Rooker,wd:Q5345108,wd:Q5345108,met_qid,Q5345108,British,1711.0,1774.0,1745.0,1745.0,Edward Rooker,,1774.0,United Kingdom; United Kingdom of Great Britain and Ireland,1711.0,1774.0
 met,357862,0,1,Artist,,Eugène Cicéri,wd:Q3059780,wd:Q3059780,met_qid,Q3059780,French,1813.0,1890.0,1828.0,1890.0,Eugène Ciceri,1813.0,1890.0,France,1813.0,1890.0
-met,358039,2,3,Printer,,James Lanier,met:james lanier|1900|2060,met:james lanier|1900|2060,met_no_qid,,American,1900.0,2060.0,1962.0,1962.0,,,,,1900.0,2060.0
+met,358039,2,3,Printer,,James Lanier,met:james lanier|1900|,met:james lanier|1900|,met_no_qid,,American,1900.0,,1962.0,1962.0,,,,,1900.0,
 met,358060,0,1,Designer,,Jean Bernard Toro,wd:Q2898693,wd:Q2898693,met_qid,Q2898693,French,1672.0,1731.0,1716.0,1716.0,Bernard Turreau,,1731.0,France,1672.0,1731.0
 met,358159,5,22,Engraver,,Robert Paterson,met:robert paterson|1850|1899,met:robert paterson|1850|1899,met_no_qid,,British,1850.0,1899.0,1876.0,1881.0,,,,,1850.0,1899.0
 met,358273,2,4,Sitter,,Sébastien Leclerc I,wd:Q1805696,wd:Q1805696,met_qid,Q1805696,French,1637.0,1714.0,1715.0,1715.0,Sébastien Leclerc,1637.0,1714.0,France,1637.0,1714.0
@@ -751,7 +751,7 @@ met,365393,0,1,Artist,,Giovanni Battista Piranesi,wd:Q316307,wd:Q316307,met_qid,
 met,36566,0,1,Artist,,Utagawa Hiroshige,wd:Q200798,wd:Q200798,met_qid,Q200798,Japanese,1797.0,1858.0,1828.0,1848.0,Utagawa Hiroshige,1797.0,1858.0,Japan,1797.0,1858.0
 met,365670,1,2,Lithographer,,Walter Frères,met:walter freres||,met:walter freres||,met_no_qid,,French,,,1800.0,1899.0,,,,,,
 met,365680,0,1,Artist,,Yvonne Jacquette,wd:Q8062463,wd:Q8062463,met_qid,Q8062463,American,1934.0,2023.0,1945.0,1977.0,Yvonne Jacquette,1934.0,2023.0,United States,1934.0,2023.0
-met,365686,2,3,Publisher,,724 Prints,met:724 prints|1950|2050,met:724 prints|1950|2050,met_no_qid,,American,1950.0,2050.0,1979.0,1979.0,,,,,1950.0,2050.0
+met,365686,2,3,Publisher,,724 Prints,met:724 prints|1950|,met:724 prints|1950|,met_no_qid,,American,1950.0,,1979.0,1979.0,,,,,1950.0,
 met,365874,3,19,Engraver,,Pierre François Tardieu,wd:Q12070632,wd:Q12070632,met_qid,Q12070632,French,1711.0,1771.0,1789.0,1789.0,Pierre François Tardieu,1711.0,1771.0,France,1711.0,1771.0
 met,365930,0,1,Artist,,Adamo (Ghisi) Scultori,wd:Q4680183,wd:Q4680183,met_qid,Q4680183,Italian,1530.0,1587.0,1535.0,1585.0,Adamo Scultori,1530.0,1585.0,,1530.0,1587.0
 met,366049,0,1,Artist,,Louise M. Boyer,met:louise m boyer|1890|1977,met:louise m boyer|1890|1977,met_no_qid,,American,1890.0,1977.0,1910.0,1955.0,,,,,1890.0,1977.0
@@ -906,7 +906,7 @@ met,387770,1,2,Publisher,,Melchior Tavernier,wd:Q21552991,wd:Q21552991,met_qid,Q
 met,387992,0,3,Artist,,Camille Corot,wd:Q148475,wd:Q148475,met_qid,Q148475,French,1796.0,1875.0,1871.0,1871.0,Jean-Baptiste Camille Corot,1796.0,1875.0,France,1796.0,1875.0
 met,388024,0,1,Artist,,Albrecht Dürer,wd:Q5580,wd:Q5580,met_qid,Q5580,German,1471.0,1528.0,1511.0,1511.0,,1471.0,1528.0,Duchy of Bavaria,1471.0,1528.0
 met,388032,0,1,Artist,,John Frederick Kensett,wd:Q982284,wd:Q982284,met_qid,Q982284,American,1816.0,1872.0,1830.0,1872.0,John Frederick Kensett,1816.0,1872.0,United States,1816.0,1872.0
-met,388217,3,4,Publisher,,"G. P. Putnam, New York",met:g p putnam new york|1848|2999,met:g p putnam new york|1848|2999,met_no_qid,,American,1848.0,2999.0,1800.0,1900.0,,,,,1848.0,2999.0
+met,388217,3,4,Publisher,,"G. P. Putnam, New York",met:g p putnam new york|1848|,met:g p putnam new york|1848|,met_no_qid,,American,1848.0,,1800.0,1900.0,,,,,1848.0,
 met,388255,1,2,Artist,,Eugène-Pierre Gourdet,wd:Q78409579,wd:Q78409579,met_qid,Q78409579,French,1820.0,1889.0,1850.0,1900.0,Eugène-Pierre Gourdet,1819.0,1889.0,France,1820.0,1889.0
 met,388267,1,2,Artist,,Eugène-Pierre Gourdet,wd:Q78409579,wd:Q78409579,met_qid,Q78409579,French,1820.0,1889.0,1850.0,1900.0,Eugène-Pierre Gourdet,1819.0,1889.0,France,1820.0,1889.0
 met,388272,0,2,Artist,,Jules-Edmond-Charles Lachaise,wd:Q78402912,wd:Q78402912,met_qid,Q78402912,French,1897.0,1897.0,1850.0,1900.0,Jules Lachaise,1836.0,1896.0,France,1897.0,1897.0
@@ -982,7 +982,7 @@ met,398713,0,1,Artist,,Paul Gavarni [Chevalier],wd:Q1074290,wd:Q1074290,met_qid,
 met,398799,0,2,Artist,,Albert James Webb,wd:Q105488937,wd:Q105488937,met_qid,Q105488937,American,1891.0,1975.0,1935.0,1943.0,Albert James Webb,1891.0,1975.0,United States,1891.0,1975.0
 met,399003,0,2,Artist,,Sargent Claude Johnson,wd:Q125653,wd:Q125653,met_qid,Q125653,American,1888.0,1967.0,1938.0,1938.0,Sargent Claude Johnson,1887.0,1967.0,United States,1888.0,1967.0
 met,399143,0,1,Artist,,Antonio Lombardo,wd:Q602863,wd:Q602863,met_qid,Q602863,Italian,1453.0,1516.0,1501.0,1501.0,Antonio Lombardo,1458.0,1516.0,Republic of Venice,1453.0,1516.0
-met,399316,1,3,Publisher,,Life Publishing Company,met:life publishing company|1880|2050,met:life publishing company|1880|2050,met_no_qid,,American,1880.0,2050.0,1899.0,1899.0,,,,,1880.0,2050.0
+met,399316,1,3,Publisher,,Life Publishing Company,met:life publishing company|1880|,met:life publishing company|1880|,met_no_qid,,American,1880.0,,1899.0,1899.0,,,,,1880.0,
 met,399408,1,2,Publisher,,Nicolas de Poilly,wd:Q21710847,wd:Q21710847,met_qid,Q21710847,French,1627.0,1696.0,1635.0,1645.0,Nicolas de Poilly,1626.0,1696.0,France,1627.0,1696.0
 met,399410,0,1,Artist,,Jean-Baptiste Le Prince,wd:Q562013,wd:Q562013,met_qid,Q562013,French,1734.0,1781.0,1734.0,1781.0,Jean-Baptiste Le Prince,1734.0,1781.0,France,1734.0,1781.0
 met,399794,0,3,Artist,,Agnes Ernst Meyer,wd:Q394508,wd:Q394508,met_qid,Q394508,American,1887.0,1970.0,1915.0,1915.0,Agnes E. Meyer,1887.0,1970.0,United States,1887.0,1970.0
@@ -1238,7 +1238,7 @@ met,485813,0,1,Artist,,John Piper,wd:Q4363211,wd:Q4363211,met_qid,Q4363211,Briti
 met,486101,0,1,Artist,,Dennis Oppenheim,wd:Q439856,wd:Q439856,met_qid,Q439856,American,1938.0,2011.0,1968.0,1968.0,Dennis Oppenheim,1967.0,2011.0,Chile,1938.0,2011.0
 met,486375,0,1,Artist,,Nicolas Granger-Taylor,wd:Q16195089,wd:Q16195089,met_qid,Q16195089,British,1963.0,,1993.0,1993.0,Nicolas Granger-Taylor,1963.0,,United Kingdom,1963.0,
 met,487092,0,2,Artist,,Terry Winters,wd:Q2405815,wd:Q2405815,met_qid,Q2405815,American,1949.0,,1989.0,1989.0,Terry Winters,1949.0,,United States,1949.0,
-met,487147,1,3,Printer,,Grenfell Press,met:grenfell press|1980|2050,met:grenfell press|1980|2050,met_no_qid,,American,1980.0,2050.0,1995.0,1995.0,,,,,1980.0,2050.0
+met,487147,1,3,Printer,,Grenfell Press,met:grenfell press|1980|,met:grenfell press|1980|,met_no_qid,,American,1980.0,,1995.0,1995.0,,,,,1980.0,
 met,487359,1,2,Designer,,Dagobert Peche,wd:Q87024,wd:Q87024,met_qid,Q87024,Austrian,1887.0,1923.0,1911.0,1913.0,Dagobert Peche,1887.0,1923.0,Austria,1887.0,1923.0
 met,487445,1,2,Manufacturer,,Karlsbader Kristallglasfabriken A. G. Ludwig Moser & Söhn und Meyer’s Neffe,met:karlsbader kristallglasfabriken a g ludwig moser and sohn und meyer s neffe||,met:karlsbader kristallglasfabriken a g ludwig moser and sohn und meyer s neffe||,met_no_qid,,Czech,,,1916.0,1917.0,,,,,,
 met,487586,0,2,Designer,,Simon Gate,wd:Q2287506,wd:Q2287506,met_qid,Q2287506,Swedish,1883.0,1945.0,1926.0,1926.0,Simon Gate,1883.0,1945.0,Sweden,1883.0,1945.0
@@ -1553,7 +1553,7 @@ met,708753,0,1,Artist,,Sir David Young Cameron,wd:Q3703382,wd:Q3703382,met_qid,Q
 met,709153,0,2,Artist,,Louis-Emile Durandelle,wd:Q15556390,wd:Q15556390,met_qid,Q15556390,French,1839.0,1917.0,1865.0,1865.0,Louis-Emile Durandelle,1839.0,1917.0,France,1839.0,1917.0
 met,709203,1,2,Photography Studio,,Delmaet & Durandelle,met:delmaet and durandelle|1854|1890,met:delmaet and durandelle|1854|1890,met_no_qid,,French,1854.0,1890.0,1865.0,1865.0,,,,,1854.0,1890.0
 met,709210,0,2,Artist,,Louis-Emile Durandelle,wd:Q15556390,wd:Q15556390,met_qid,Q15556390,French,1839.0,1917.0,1865.0,1865.0,Louis-Emile Durandelle,1839.0,1917.0,France,1839.0,1917.0
-met,709326,3,4,Printer,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,2050.0,1967.0,1975.0,,,,,1957.0,2050.0
+met,709326,3,4,Printer,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,,1967.0,1975.0,,,,,1957.0,
 met,710176,0,1,Artist,,Charles Pratt,wd:Q42156264,wd:Q42156264,met_qid,Q42156264,American,1926.0,1976.0,1973.0,1973.0,Charles Pratt,1926.0,1976.0,United States,1926.0,1976.0
 met,710467,0,2,Publisher,,Raphael Sadeler I,wd:Q19569785,wd:Q19569785,met_qid,Q19569785,Netherlandish,1560.0,1628.0,1578.0,1628.0,Raphael Sadeler the Elder,1560.0,,,1560.0,1628.0
 met,710574,1,2,Artist,,Anonymous,,,excluded_anonymous,,,,,1578.0,1625.0,,,,,,
@@ -1719,7 +1719,7 @@ met,780294,0,1,Publisher,,S. Anargyros Tobacco Company,met:s anargyros tobacco c
 met,780383,0,2,Publisher,,Royal Bengals Little Cigars,met:royal bengals little cigars|1900|1950,met:royal bengals little cigars|1900|1950,met_no_qid,,American,1900.0,1950.0,1911.0,1911.0,,,,,1900.0,1950.0
 met,780882,0,1,Publisher,,Underwood & Underwood,wd:Q2492951,wd:Q2492951,met_qid,Q2492951,American,,,1901.0,1901.0,,,,,,
 met,781136,0,1,Artist,,Unknown,,,excluded_anonymous,Q24238356,,,,1860.0,1889.0,,,,,,
-met,781714,1,3,Publisher,,Getty Research Institute,wd:Q11203476,wd:Q11203476,met_qid,Q11203476,,1985.0,2099.0,2017.0,2017.0,,,,,1985.0,2099.0
+met,781714,1,3,Publisher,,Getty Research Institute,wd:Q11203476,wd:Q11203476,met_qid,Q11203476,,1985.0,,2017.0,2017.0,,,,,1985.0,
 met,781793,0,1,Artist,,Jan van de Velde II,wd:Q473684,wd:Q473684,met_qid,Q473684,Dutch,1593.0,1641.0,1618.0,1618.0,Jan van de Velde,1593.0,1641.0,Kingdom of the Netherlands,1593.0,1641.0
 met,782155,0,2,Designer,,Frank Lloyd Wright,wd:Q5604,wd:Q5604,met_qid,Q5604,American,1867.0,1959.0,1955.0,1955.0,Frank Lloyd Wright,1867.0,1959.0,United States,1867.0,1959.0
 met,782162,0,1,Publisher,,American Tobacco Company,wd:Q467075,wd:Q467075,met_qid,Q467075,,,,1911.0,1911.0,,,,,,
@@ -1728,7 +1728,7 @@ met,784151,0,1,Publisher,,Recruit Little Cigars,met:recruit little cigars|1850|1
 met,78571,0,1,Artist,,Akatsuki no Kanenari 暁鐘成,met:akatsuki no kanenari 暁鐘成|1793|1861,met:akatsuki no kanenari 暁鐘成|1793|1861,met_no_qid,,Japanese,1793.0,1861.0,1827.0,1827.0,,,,,1793.0,1861.0
 met,786106,0,1,Artist,,Auguste Edouart,wd:Q2870949,wd:Q2870949,met_qid,Q2870949,French,1789.0,1861.0,1826.0,1849.0,Auguste Edouart,1789.0,1861.0,France,1789.0,1861.0
 met,786263,0,2,Artist,,Thomas Rowlandson,wd:Q318584,wd:Q318584,met_qid,Q318584,British,1757.0,1827.0,1809.0,1809.0,Thomas Rowlandson,1757.0,1827.0,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,1757.0,1827.0
-met,786299,3,5,Person in Photograph,,Buzz Aldrin,wd:Q2252,wd:Q2252,met_qid,Q2252,American,,,1964.0,1974.0,Buzz Aldrin,1930.0,,United States,1930.0,
+met,786299,3,5,Person in Photograph,,Buzz Aldrin,wd:Q2252,wd:Q2252,met_qid,Q2252,American,1930.0,,1964.0,1974.0,Buzz Aldrin,1930.0,,United States,1930.0,
 met,786303,0,1,Publisher,,National Aeronautics and Space Administration (NASA),met:national aeronautics and space administration nasa||,met:national aeronautics and space administration nasa||,met_no_qid,,American,,,1964.0,1974.0,,,,,,
 met,787862,0,1,Artist,,Jacques Androuet Du Cerceau,wd:Q781934,wd:Q781934,met_qid,Q781934,French,1510.0,1585.0,1530.0,1585.0,Jacques I Androuet du Cerceau,,,France,1510.0,1585.0
 met,788180,1,4,Publisher,,S. W. Fores,wd:Q18206856,wd:Q18206856,met_qid,Q18206856,British,1761.0,1999.0,1794.0,1794.0,Samuel William Fores,1761.0,1838.0,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,1761.0,1999.0
@@ -1759,7 +1759,7 @@ met,813297,3,5,Publisher,,Fournier & Perrotin,met:fournier and perrotin||,met:fo
 met,813871,1,3,Artist,,Jakob Hoefnagel,wd:Q1389562,wd:Q1389562,met_qid,Q1389562,German,1575.0,1630.0,1622.0,1622.0,Jacob Hoefnagel,,,Habsburg Netherlands,1575.0,1630.0
 met,813871,2,3,Artist,,Jacques Callot,wd:Q460124,wd:Q460124,met_qid,Q460124,French,1592.0,1635.0,1622.0,1622.0,Jacques Callot,1592.0,1635.0,Duchy of Lorraine,1592.0,1635.0
 met,813875,1,3,Artist,,Jakob Hoefnagel,wd:Q1389562,wd:Q1389562,met_qid,Q1389562,German,1575.0,1630.0,1622.0,1622.0,Jacob Hoefnagel,,,Habsburg Netherlands,1575.0,1630.0
-met,81410,0,2,Designer,,Calvin Klein,wd:Q214800,wd:Q214800,met_qid,Q214800,American,,,1996.0,1997.0,Calvin Klein,1942.0,,United States,1942.0,
+met,81410,0,2,Designer,,Calvin Klein,wd:Q214800,wd:Q214800,met_qid,Q214800,American,1942.0,,1996.0,1997.0,Calvin Klein,1942.0,,United States,1942.0,
 met,814472,2,6,Engraver,,Piercy Roberts,wd:Q21289666,wd:Q21289666,met_qid,Q21289666,British,1795.0,1827.0,1825.0,1835.0,,,,,1795.0,1827.0
 met,814481,0,5,Artist,,Isaac Robert Cruikshank,wd:Q6077009,wd:Q6077009,met_qid,Q6077009,British,1789.0,1856.0,1822.0,1822.0,Isaac Robert Cruikshank,1789.0,1856.0,Kingdom of Great Britain; United Kingdom; United Kingdom of Great Britain and Ireland,1789.0,1856.0
 met,814991,2,3,Artist,,Canaletto (Giovanni Antonio Canal),wd:Q182664,wd:Q182664,met_qid,Q182664,Italian,1697.0,1768.0,1763.0,1763.0,Giovanni Antonio Canal,1697.0,1768.0,Republic of Venice,1697.0,1768.0
@@ -1843,9 +1843,9 @@ met,848091,0,1,Artist,,Emily Sargent,wd:Q29913557,wd:Q29913557,met_qid,Q29913557
 met,84864,0,1,Department Store,,Saks Fifth Avenue,met:saks fifth avenue|1924|,met:saks fifth avenue|1924|,met_no_qid,,American,1924.0,,1930.0,1940.0,,,,,1924.0,
 met,849103,0,3,Artist,,John Francis Rigaud,wd:Q3181529,wd:Q3181529,met_qid,Q3181529,British,1742.0,1810.0,1785.0,1785.0,John Francis Rigaud,1742.0,1810.0,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,1742.0,1810.0
 met,849401,2,3,Sitter,,Joseph Grimaldi,met:joseph grimaldi|1778|1837,met:joseph grimaldi|1778|1837,met_no_qid,,British,1778.0,1837.0,1815.0,1815.0,,,,,1778.0,1837.0
-met,849609,1,2,Publisher,,American Artists Group,met:american artists group|1900|2050,met:american artists group|1900|2050,met_no_qid,,American,1900.0,2050.0,1935.0,1945.0,,,,,1900.0,2050.0
+met,849609,1,2,Publisher,,American Artists Group,met:american artists group|1900|,met:american artists group|1900|,met_no_qid,,American,1900.0,,1935.0,1945.0,,,,,1900.0,
 met,849684,0,1,Artist,,Rudolph Ruzicka,wd:Q7377450,wd:Q7377450,met_qid,Q7377450,"American, born Czechoslovakia",1883.0,1978.0,1938.0,1938.0,Rudolph Ruzicka,1883.0,1978.0,United States,1883.0,1978.0
-met,849838,0,2,Publisher,,American Artists Group,met:american artists group|1900|2050,met:american artists group|1900|2050,met_no_qid,,American,1900.0,2050.0,1935.0,1945.0,,,,,1900.0,2050.0
+met,849838,0,2,Publisher,,American Artists Group,met:american artists group|1900|,met:american artists group|1900|,met_no_qid,,American,1900.0,,1935.0,1945.0,,,,,1900.0,
 met,849909,0,1,Publisher,,Currier & Ives,wd:Q1144898,wd:Q1144898,met_qid,Q1144898,American,1857.0,1907.0,1857.0,1871.0,,,,,1857.0,1907.0
 met,850640,3,4,Sitter,,Ulysses S. Grant,wd:Q34836,wd:Q34836,met_qid,Q34836,American,1822.0,1885.0,1872.0,1872.0,Ulysses S. Grant,1822.0,1885.0,United States,1822.0,1885.0
 met,851427,1,2,Lithographer,,Julius Bien,wd:Q111094,wd:Q111094,met_qid,Q111094,American,1826.0,1909.0,1885.0,1890.0,Julius Bien,1826.0,1909.0,German Empire; United States,1826.0,1909.0
@@ -1866,7 +1866,7 @@ met,856105,0,1,Artist,,Brigitte Voigt,met:brigitte voigt|1934|,met:brigitte voig
 met,856425,1,2,Designer,,Perry Ellis,met:perry ellis|1940|1986,met:perry ellis|1940|1986,met_no_qid,,American,1940.0,1986.0,1978.0,1979.0,,,,,1940.0,1986.0
 met,856574,1,2,Artist,,Giovanni Andrea Sirani,wd:Q709383,wd:Q709383,met_qid,Q709383,Italian,1610.0,1670.0,1625.0,1635.0,Giovanni Andrea Sirani,1610.0,1670.0,,1610.0,1670.0
 met,856599,0,2,Artist,,Federico Zuccaro (Zuccari),wd:Q345605,wd:Q345605,met_qid,Q345605,Italian,1540.0,1609.0,1605.0,1615.0,Federico Zuccari,,1609.0,Italy,1540.0,1609.0
-met,85960,0,2,Designer,,Cristobal Balenciaga,wd:Q381088,wd:Q381088,met_qid,Q381088,Spanish,,,1955.0,1965.0,Cristóbal Balenciaga,1895.0,1972.0,Spain,1895.0,1972.0
+met,85960,0,2,Designer,,Cristobal Balenciaga,wd:Q381088,wd:Q381088,met_qid,Q381088,Spanish,1895.0,1972.0,1955.0,1965.0,Cristóbal Balenciaga,1895.0,1972.0,Spain,1895.0,1972.0
 met,864837,6,15,Artist,,Julie Mehretu,wd:Q447568,wd:Q447568,met_qid,Q447568,"American, born Ethiopia",1970.0,,2021.0,2021.0,Julie Mehretu,1970.0,,United States,1970.0,
 met,864837,8,15,Artist,,Gabriel Orozco,wd:Q1242404,wd:Q1242404,met_qid,Q1242404,Mexican,1962.0,,2021.0,2021.0,Gabriel Orozco,1962.0,,Mexico,1962.0,
 met,868011,0,3,Artist and engraver,,Anthony Cardon,met:anthony cardon|1772|1813,met:anthony cardon|1772|1813,met_no_qid,,British,1772.0,1813.0,1791.0,1801.0,,,,,1772.0,1813.0
@@ -1937,12 +1937,12 @@ met,918148,2,4,Publisher,,Aumont,met:aumont||,met:aumont||,met_no_qid,,French,,,
 met,918274,0,1,Artist,,Auguste-Louis Lepère,wd:Q2871286,wd:Q2871286,met_qid,Q2871286,French,1849.0,1918.0,1905.0,1918.0,Auguste-Louis Lepère,1849.0,,France,1849.0,1918.0
 met,918437,0,2,Artist,,Antoine Le Nain,wd:Q586606,wd:Q586606,met_qid,Q586606,French,1600.0,1648.0,1753.0,1763.0,Antoine Le Nain,1588.0,1648.0,France,1600.0,1648.0
 met,918972,3,4,Sitter,,David Garrick,wd:Q222390,wd:Q222390,met_qid,Q222390,British,1717.0,1779.0,1779.0,1779.0,David Garrick,1717.0,1779.0,Kingdom of Great Britain,1717.0,1779.0
-met,919212,1,2,Publisher,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,2050.0,2011.0,2021.0,,,,,1957.0,2050.0
+met,919212,1,2,Publisher,,Universal Limited Art Editions,wd:Q98580161,wd:Q98580161,met_qid,Q98580161,American,1957.0,,2011.0,2021.0,,,,,1957.0,
 met,919890,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
 met,920369,10,48,Artist,,Christian Ernst Morgenstern,wd:Q188306,wd:Q188306,met_qid,Q188306,German,1805.0,1867.0,1871.0,1871.0,Christian Morgenstern,1805.0,1867.0,Hamburg,1805.0,1867.0
 met,920533,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
 met,920602,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
-met,92077,0,1,Manufacturer,,Abercrombie and Fitch Co.,wd:Q319344,wd:Q319344,met_qid,Q319344,American,1892.0,2050.0,1965.0,1969.0,,,,,1892.0,2050.0
+met,92077,0,1,Manufacturer,,Abercrombie and Fitch Co.,wd:Q319344,wd:Q319344,met_qid,Q319344,American,1892.0,,1965.0,1969.0,,,,,1892.0,
 met,921115,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
 met,921227,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
 met,921796,0,1,Artist,,George S. Pearson,met:george s pearson|1800|1950,met:george s pearson|1800|1950,met_no_qid,,American,1800.0,1950.0,1875.0,1905.0,,,,,1800.0,1950.0
@@ -1979,11 +1979,11 @@ met,93701,0,1,Designer,,Romeo Gigli,wd:Q330009,wd:Q330009,met_qid,Q330009,Italia
 met,9398,0,2,Maker,,Tiffany Glass and Decorating Company,met:tiffany glass and decorating company|1892|1902,met:tiffany glass and decorating company|1892|1902,met_no_qid,,American,1892.0,1902.0,1893.0,1896.0,,,,,1892.0,1902.0
 met,941481,1,2,Printmaker,,Jacob Matham,wd:Q577044,wd:Q577044,met_qid,Q577044,Netherlandish,1571.0,1631.0,1584.0,1594.0,Jacob Matham,,1631.0,Dutch Republic,1571.0,1631.0
 met,941497,1,4,Artist,,Hendrick Goltzius,wd:Q165367,wd:Q165367,met_qid,Q165367,Netherlandish,1558.0,1617.0,1720.0,1767.0,Hendrik Goltzius,1558.0,1617.0,Dutch Republic,1558.0,1617.0
-met,94288,0,2,Designer,,Judith Leiber,wd:Q6303531,wd:Q6303531,met_qid,Q6303531,American,,,1992.0,1992.0,Judith Leiber,1921.0,2018.0,Hungary; United States,1921.0,2018.0
-met,95266,1,3,Designer,,Marc Bohan,wd:Q3287825,wd:Q3287825,met_qid,Q3287825,French,,2023.0,1961.0,1962.0,Marc Bohan,1926.0,2023.0,France,1926.0,2023.0
+met,94288,0,2,Designer,,Judith Leiber,wd:Q6303531,wd:Q6303531,met_qid,Q6303531,American,1921.0,2018.0,1992.0,1992.0,Judith Leiber,1921.0,2018.0,Hungary; United States,1921.0,2018.0
+met,95266,1,3,Designer,,Marc Bohan,wd:Q3287825,wd:Q3287825,met_qid,Q3287825,French,1926.0,2023.0,1961.0,1962.0,Marc Bohan,1926.0,2023.0,France,1926.0,2023.0
 met,953167,0,2,Artist,,Raphael (Raffaello Sanzio or Santi),wd:Q5597,wd:Q5597,met_qid,Q5597,Italian,1483.0,1520.0,1849.0,1849.0,Raphael,1483.0,1520.0,Holy Roman Empire,1483.0,1520.0
 met,953651,1,3,Engraver,,John Faber the Younger,met:john faber the younger|1684|1756,met:john faber the younger|1684|1756,met_no_qid,,British,1684.0,1756.0,1733.0,1733.0,,,,,1684.0,1756.0
-met,96077,0,1,Designer,,Geoffrey Beene,wd:Q614389,wd:Q614389,met_qid,Q614389,American,,,1962.0,1968.0,Geoffrey Beene,1927.0,2004.0,United States,1927.0,2004.0
+met,96077,0,1,Designer,,Geoffrey Beene,wd:Q614389,wd:Q614389,met_qid,Q614389,American,1927.0,2004.0,1962.0,1968.0,Geoffrey Beene,1927.0,2004.0,United States,1927.0,2004.0
 met,96644,1,2,Design House,,Mainbocher,wd:Q3278330,wd:Q3278330,met_qid,Q3278330,French and American,1930.0,1976.0,1960.0,1965.0,,,,,1930.0,1976.0
 met,966992,0,1,Artist,,Charles Balthazar Julien Févret de Saint-Mémin,wd:Q2958470,wd:Q2958470,met_qid,Q2958470,French,1770.0,1852.0,1798.0,1812.0,Charles Balthazar Julien Févret de Saint-Mémin,1770.0,1852.0,France,1770.0,1852.0
 met,97097,0,1,Designer,,Emilio Pucci,met:emilio pucci|1914|1992,met:emilio pucci|1914|1992,met_no_qid,,Italian,1914.0,1992.0,1962.0,1962.0,,,,,1914.0,1992.0

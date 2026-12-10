@@ -29,7 +29,7 @@ wd:Q101002,Albert Kretschmer,Albert Kretschmer,Q101002,German,1825.0,1891.0,1,1,
 wd:Q101008700,Frans Carelse,Frans Carelse,Q101008700,Dutch,1631.0,1683.0,1,2,Frans Carelse,1620.0,,1620,1683; 1700,,0.0,confirmed_qid_date_conflict
 wd:Q1010603,Giorgio Ghisi,Giorgio Ghisi,Q1010603,Italian,1515.0,1582.0,1,148,Giorgio Ghisi,1520.0,1582.0,1520,1582,,0.0,confirmed_qid_date_conflict
 wd:Q1010700,Giovanni della Robbia,Giovanni della Robbia,Q1010700,Italian,1469.0,1530.0,1,12,Giovanni della Robbia,1469.0,1529.0,1469,1529,Italy,1.0,confirmed_qid
-wd:Q101241206,Gay Burke,Gay Burke,Q101241206,American,,,0,27,Gay Burke,1946.0,2017.0,1946,2017,,0.0,confirmed_qid
+wd:Q101241206,Gay Burke,Gay Burke,Q101241206,American,1946.0,2017.0,1,27,Gay Burke,1946.0,2017.0,1946,2017,,0.0,confirmed_qid
 wd:Q1012900,Wanda Gag,Wanda Gag,Q1012900,American,1893.0,1946.0,1,15,Wanda Gág,1893.0,1946.0,1893,1946,United States,1.0,confirmed_qid
 wd:Q101417492,Angelo Luswergh,Angelo Luswergh,Q101417492,Italian,1793.0,1858.0,1,1,Angelo Luswergh,1793.0,1858.0,1793,1858,,0.0,confirmed_qid
 wd:Q1015151,Burgon Group,Burgon Group,Q1015151,,,,0,2,,,,,,,,qid_not_in_wikidata_file
@@ -47,7 +47,7 @@ wd:Q1022300,C Painter,C Painter,Q1022300,,,,0,2,C Painter,-600.0,-600.0,-600,-60
 wd:Q102272,Jan van Eyck,Jan van Eyck,Q102272,Netherlandish,1390.0,1441.0,1,6,Jan van Eyck,1390.0,1441.0,1390,1441,Southern Netherlands,1.0,confirmed_qid
 wd:Q102281906,Mayer & Pierson,Mayer & Pierson,Q102281906,French,,,0,20,,,,,,,,qid_not_in_wikidata_file
 wd:Q102289,Buckminster Fuller,Buckminster Fuller,Q102289,American,1895.0,1983.0,1,1,,1895.0,1983.0,1895,1983,United States,1.0,confirmed_qid
-wd:Q102344,Clemens Kalischer,Clemens Kalischer,Q102344,American,1921.0,,1,3,Clemens Kalischer,1921.0,2018.0,1921,2018,Germany,1.0,confirmed_qid
+wd:Q102344,Clemens Kalischer,Clemens Kalischer,Q102344,American,1921.0,2018.0,1,3,Clemens Kalischer,1921.0,2018.0,1921,2018,Germany,1.0,confirmed_qid
 wd:Q102400115,"Paul Revere, III","Paul Revere, III",Q102400115,American,1760.0,1813.0,1,6,"Paul Revere, Jr.",1760.0,1813.0,1760,1813,,0.0,confirmed_qid
 wd:Q102513,Harriet Beecher Stowe,Harriet Beecher Stowe,Q102513,American,1811.0,1896.0,1,2,Harriet Beecher Stowe,1811.0,1896.0,1811,1896,United States,1.0,confirmed_qid
 wd:Q102579,Paul Konewka,Paul Konewka,Q102579,German,1841.0,1871.0,1,14,Paul Konewka,,1871.0,1840; 1841,1871,German Empire,1.0,confirmed_qid
@@ -55,7 +55,7 @@ wd:Q1026458,Katherine Stanhope Countess of Chesterfield,Katherine Stanhope Count
 wd:Q1026525,Caleb Blood Smith,Caleb Blood Smith,Q1026525,American,1808.0,1864.0,1,3,Caleb Blood Smith,1808.0,1864.0,1808,1864,United States,1.0,confirmed_qid
 wd:Q1026529,Caleb Cain Marcus,Caleb Cain Marcus,Q1026529,American,1978.0,,1,3,Caleb Cain Marcus,1978.0,,1978,,United States,1.0,confirmed_qid
 wd:Q102711,Dennis Hopper,Dennis Hopper,Q102711,American,1936.0,2010.0,1,3,Dennis Hopper,1936.0,2010.0,1936,2010,United States,1.0,confirmed_qid
-wd:Q10273021,Enrico Imoda,Enrico Imoda,Q10273021,Italian,,,0,16,Enrico Imoda,1871.0,1910.0,1871,1910,Kingdom of Italy,1.0,confirmed_qid
+wd:Q10273021,Enrico Imoda,Enrico Imoda,Q10273021,Italian,1871.0,1910.0,1,16,Enrico Imoda,1871.0,1910.0,1871,1910,Kingdom of Italy,1.0,confirmed_qid
 wd:Q1027723,Calvin Pollard,Calvin Pollard,Q1027723,American,1797.0,1850.0,1,1,Calvin Pollard,1797.0,1850.0,1797,1850,United States,1.0,confirmed_qid
 wd:Q1028469,Kornel Makuszynski,Kornel Makuszynski,Q1028469,Polish,1884.0,1953.0,1,1,,1884.0,1953.0,1884,1953,Poland,1.0,confirmed_qid
 wd:Q102851,Anicius Manlius Severinus Boethius,Anicius Manlius Severinus Boethius,Q102851,Italian,470.0,524.0,1,1,Boethius,480.0,524.0,480,524,Ostrogothic Kingdom,1.0,confirmed_qid_date_conflict
@@ -371,7 +371,7 @@ wd:Q1071465,"Charles Fitzroy, 2nd Duke of Grafton","Charles Fitzroy, 2nd Duke of
 wd:Q107194,George Grosz,George Grosz,Q107194,"American, born Germany",1893.0,1959.0,1,32,George Grosz,1893.0,1959.0,1893,1959,Germany; United States,2.0,confirmed_qid
 wd:Q1072194,Chickering & Sons,Chickering & Sons,Q1072194,American,1853.0,1983.0,1,6,,,,,,,,qid_not_in_wikidata_file
 wd:Q107231778,Wilhelm Frommer,Wilhelm Frommer,Q107231778,German,1618.0,1687.0,1,1,Wilhelm Frommer,,,,,Germany,1.0,confirmed_qid
-wd:Q107248619,Thebe Magugu,Thebe Magugu,Q107248619,South African,,,0,3,Thebe Magugu,1993.0,,1993,,South Africa,1.0,confirmed_qid
+wd:Q107248619,Thebe Magugu,Thebe Magugu,Q107248619,South African,1993.0,,1,3,Thebe Magugu,1993.0,,1993,,South Africa,1.0,confirmed_qid
 wd:Q1073101,Poppi (Francesco Morandini),Poppi (Francesco Morandini),Q1073101,Italian,1544.0,1597.0,1,3,Francesco Morandini,1544.0,1597.0,1544,1597,,0.0,confirmed_qid
 wd:Q1073208,Tom Molineaux,Tom Molineaux,Q1073208,American,1784.0,1818.0,1,3,Tom Molineaux,1784.0,1818.0,1784,1818,United States,1.0,confirmed_qid
 wd:Q10733112,An-My Lê,An-My Lê,Q10733112,"American, born Vietnam",1960.0,,1,5,An-My Lê,1960.0,,1960,,United States; Vietnam,2.0,confirmed_qid
@@ -624,7 +624,7 @@ wd:Q111947798,Wolfgang Hoffmann,Wolfgang Hoffmann,Q111947798,American,1900.0,196
 wd:Q1119589,Giulio Cesare Procaccini,Giulio Cesare Procaccini,Q1119589,Italian,1574.0,1625.0,1,4,Giulio Cesare Procaccini,1574.0,1625.0,1574,1625,Papal States,1.0,confirmed_qid
 wd:Q111978368,Alfred Gauvain,Alfred Gauvain,Q111978368,French,1801.0,1889.0,1,3,Alfred Gauvain,1801.0,1889.0,1801,1889,France,1.0,confirmed_qid
 wd:Q112030146,Tremaine Emory,Tremaine Emory,Q112030146,American,1981.0,,1,3,Tremaine Emory,,,,,,0.0,confirmed_qid
-wd:Q11203476,Getty Research Institute,Getty Research Institute,Q11203476,,1985.0,2099.0,1,2,,,,,,,,qid_not_in_wikidata_file
+wd:Q11203476,Getty Research Institute,Getty Research Institute,Q11203476,,1985.0,,1,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q112066309,Christopher John Rogers,Christopher John Rogers,Q112066309,American,1993.0,,1,5,Christopher John Rogers,1993.0,,1993,,United States,1.0,confirmed_qid
 wd:Q1120855,Louis Abel-Truchet,Louis Abel-Truchet,Q1120855,French,1857.0,1918.0,1,2,Louis Abel-Truchet,1857.0,1918.0,1857,1918,France,1.0,confirmed_qid
 wd:Q112162134,Pasikles Painter,Pasikles Painter,Q112162134,,,,0,1,Pasikles Painter,,,,,Classical Athens,1.0,confirmed_qid
@@ -733,7 +733,7 @@ wd:Q11456902,Tomioka Eisen,Tomioka Eisen,Q11456902,Japanese,1864.0,1905.0,1,6,To
 wd:Q1145811,Davide Ghirlandaio (David Bigordi),Davide Ghirlandaio (David Bigordi),Q1145811,Italian,1452.0,1525.0,1,4,Davide Ghirlandaio,1452.0,1525.0,1452,1525,,0.0,confirmed_qid
 wd:Q11460566,Ogawa Haritsu (Ritsuō),Ogawa Haritsu (Ritsuō),Q11460566,Japanese,1663.0,1747.0,1,29,Ogawa Haritsu,1663.0,1747.0,1663,1747,Japan,1.0,confirmed_qid
 wd:Q11463156,Oda Kaisen,Oda Kaisen,Q11463156,Japanese,1785.0,1862.0,1,1,Oda Kaisen,1785.0,1862.0,1785,1862,Japan,1.0,confirmed_qid
-wd:Q1146351,Allan Arbus,Allan Arbus,Q1146351,American,,,0,2,Allan Arbus,1918.0,2013.0,1918,2013,United States,1.0,confirmed_qid
+wd:Q1146351,Allan Arbus,Allan Arbus,Q1146351,American,1918.0,2013.0,1,2,Allan Arbus,1918.0,2013.0,1918,2013,United States,1.0,confirmed_qid
 wd:Q11465397,Odake Etsudō,Odake Etsudō,Q11465397,Japanese,1868.0,1931.0,1,1,Otake Etsudō,,1931.0,1868; 1869,1931,Japan,1.0,confirmed_qid
 wd:Q11467416,Yamaguchi Soken 山口素絢,Yamaguchi Soken 山口素絢,Q11467416,Japanese,1759.0,1818.0,1,4,Yamaguchi Soken,1759.0,1818.0,1759,1818,Japan,1.0,confirmed_qid
 wd:Q11468051,Yamazaki Toshinobu,Yamazaki Toshinobu,Q11468051,Japanese,1857.0,1886.0,1,4,Yamazaki Toshinobu,1857.0,1886.0,1857,1886,Japan,1.0,confirmed_qid
@@ -926,7 +926,7 @@ wd:Q117543,Vicente López y Portaña,Vicente López y Portaña,Q117543,Spanish,1
 wd:Q1175652,Melchior Bocksberger,Melchior Bocksberger,Q1175652,Austrian,1530.0,1587.0,1,1,Melchior Bocksberger,1530.0,1589.0,1530,1589,Germany,1.0,confirmed_qid
 wd:Q1176289,David Reed,David Reed,Q1176289,American,1946.0,,1,1,David Reed,1946.0,,1946,,United States,1.0,confirmed_qid
 wd:Q1176744,Michael Noël Natalis,Michael Noël Natalis,Q1176744,Dutch,1611.0,1668.0,1,5,Michel Natalis,1610.0,1668.0,1610,1668,Prince-Bishopric of Liège,1.0,confirmed_qid
-wd:Q1176851,David Thorne,David Thorne,Q1176851,American,,,0,1,David Thorne,1960.0,,1960,,United States,1.0,confirmed_qid
+wd:Q1176851,David Thorne,David Thorne,Q1176851,American,1960.0,,1,1,David Thorne,1960.0,,1960,,United States,1.0,confirmed_qid
 wd:Q1176989,David Vinckboons,David Vinckboons,Q1176989,Netherlandish,1576.0,1629.0,1,84,David Vinckboons,1576.0,1629.0,1576,1629,Habsburg Netherlands,1.0,confirmed_qid
 wd:Q1177479,Davida Allen,Davida Allen,Q1177479,Australian,1951.0,,1,1,Davida Allen,1951.0,,1951,,Australia,1.0,confirmed_qid
 wd:Q117789940,Pietro da Barga,Pietro da Barga,Q117789940,Italian,1574.0,1588.0,1,3,Pietro da Barga,,,,,Grand Duchy of Tuscany,1.0,confirmed_qid
@@ -935,7 +935,7 @@ wd:Q11803136,Thomas Whieldon,Thomas Whieldon,Q11803136,British,1719.0,1795.0,1,4
 wd:Q118142,"Museum of Contemporary Art, Chicago","Museum of Contemporary Art, Chicago",Q118142,,,,0,1,,,,,,,,qid_not_in_wikidata_file
 wd:Q11816,John Quincy Adams,John Quincy Adams,Q11816,American,1767.0,1848.0,1,13,John Quincy Adams,1767.0,1848.0,1767,1848,British America; United States,2.0,confirmed_qid
 wd:Q1182338,Lala Deen Dayal,Lala Deen Dayal,Q1182338,Indian,1844.0,1905.0,1,4,Lala Deen Dayal,1844.0,1905.0,1844,1905,British Raj,1.0,confirmed_qid
-wd:Q11835991,Jayne Marie Mansfield,Jayne Marie Mansfield,Q11835991,American,,,0,1,Jayne Marie Mansfield,1950.0,,1950,,United States,1.0,confirmed_qid
+wd:Q11835991,Jayne Marie Mansfield,Jayne Marie Mansfield,Q11835991,American,1950.0,,1,1,Jayne Marie Mansfield,1950.0,,1950,,United States,1.0,confirmed_qid
 wd:Q118490,Pavel Popovich,Pavel Popovich,Q118490,Russian,1930.0,2009.0,1,1,Pavel Popovich,1930.0,2009.0,1930,2009,Russia; Soviet Union; Ukraine,3.0,confirmed_qid
 wd:Q1185323,Konoe Sakihisa,Konoe Sakihisa; Konoe Sakihisa 近衛前久,Q1185323,Japanese,1536.0,1612.0,1,4,Konoe Sakihisa,1536.0,1612.0,1536,1612,Japan,1.0,confirmed_qid
 wd:Q11853480,Aune Siimes,Aune Siimes,Q11853480,Finnish,1909.0,1964.0,1,1,Aune Siimes,1909.0,1964.0,1909,1964,Finland,1.0,confirmed_qid
@@ -1224,7 +1224,7 @@ wd:Q1261424,Michael A. Vaccaro,Michael A. Vaccaro,Q1261424,American,1922.0,,1,3,
 wd:Q1261786,Yi Yuanji,Yi Yuanji,Q1261786,Chinese,966.0,1066.0,1,6,Yi Yuanji,1000.0,1064.0,1000,1064,Song dynasty,1.0,confirmed_qid_date_conflict
 wd:Q1261891,Ronald Bladen,Ronald Bladen,Q1261891,"American, born Canada",1918.0,1988.0,1,1,Ronald Bladen,1918.0,1988.0,1918,1988,United States,1.0,confirmed_qid
 wd:Q1261996,Jindrich Styrsky,Jindrich Styrsky,Q1261996,Czech,1899.0,1942.0,1,1,,1899.0,1942.0,1899,1942,Czechoslovakia,1.0,confirmed_qid
-wd:Q1262044,Hermann Emil Pohle,Hermann Emil Pohle,Q1262044,,,,0,1,Hermann Emil Pohle,1863.0,1914.0,1863,1914,German Empire,1.0,confirmed_qid
+wd:Q1262044,Hermann Emil Pohle,Hermann Emil Pohle,Q1262044,,1863.0,1914.0,1,1,Hermann Emil Pohle,1863.0,1914.0,1863,1914,German Empire,1.0,confirmed_qid
 wd:Q126219,Margaret Cavendish Bentinck,Margaret Cavendish Bentinck,Q126219,British,1715.0,1785.0,1,1,"Margaret Cavendish Bentinck, Duchess of Portland",1715.0,1785.0,1715,1785,Kingdom of Great Britain,1.0,confirmed_qid
 wd:Q12629627,David Bates,David Bates,Q12629627,American,1952.0,,1,5,David Bates,1952.0,,1952,,United States,1.0,confirmed_qid
 wd:Q1263118,Josep Llorens Artigas,Josep Llorens Artigas,Q1263118,Spanish,1892.0,1980.0,1,3,Josep Llorens i Artigas,1892.0,1980.0,1892,1980,Spain,1.0,confirmed_qid
@@ -1372,14 +1372,14 @@ wd:Q131405,Louis-Jacques-Mandé Daguerre,Louis-Jacques-Mandé Daguerre,Q131405,F
 wd:Q131412,"Mary, Queen of Scots","Mary, Queen of Scots",Q131412,Scottish,1542.0,1587.0,1,342,"Mary, Queen of Scots",1542.0,1587.0,1542,1587,Kingdom of Scotland,1.0,confirmed_qid
 wd:Q13142805,Nikolaus Episcopius,Nikolaus Episcopius,Q13142805,Swiss,1529.0,1564.0,1,1,Nicolaus Episcopius,1501.0,1564.0,1501,1564,Switzerland,1.0,confirmed_qid_date_conflict
 wd:Q131454,Library of Congress,Library of Congress,Q131454,,,,0,15,,,,,,,,qid_not_in_wikidata_file
-wd:Q1316248,Otto Rethel,Otto Rethel,Q1316248,,,,0,1,Otto Rethel,1822.0,1892.0,1822,1892,Kingdom of Prussia,1.0,confirmed_qid
+wd:Q1316248,Otto Rethel,Otto Rethel,Q1316248,,1882.0,1892.0,1,1,Otto Rethel,1822.0,1892.0,1822,1892,Kingdom of Prussia,1.0,confirmed_qid_date_conflict
 wd:Q131626,Smithsonian Institution,Smithsonian Institution,Q131626,,1846.0,,1,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q13164318,Cheng Shifa,Cheng Shifa,Q13164318,Chinese,1921.0,2007.0,1,5,Luo Fu,1921.0,2014.0,1921,2014,People's Republic of China,1.0,confirmed_qid_date_conflict
 wd:Q1316530,Humphry Repton,Humphry Repton,Q1316530,British,1752.0,1818.0,1,11,Humphry Repton,1752.0,1818.0,1752,1818,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q131691,"Arthur Wellesley, 1st Duke of Wellington","Arthur Wellesley, 1st Duke of Wellington",Q131691,British,1769.0,1852.0,1,50,"Arthur Wellesley, 1st Duke of Wellington",1769.0,1852.0,1769,1852,Kingdom of Ireland; Kingdom of Portugal; United Kingdom of Great Britain and Ireland,3.0,confirmed_qid
 wd:Q1318360,Jean-Michel Folon,Jean-Michel Folon,Q1318360,Belgian,1934.0,2005.0,1,19,Jean-Michel Folon,1934.0,2005.0,1934,2005,Belgium,1.0,confirmed_qid
 wd:Q1318940,Georges Noël,Georges Noël,Q1318940,French,1924.0,2010.0,1,1,Georges Noël,1924.0,2010.0,1924,2010,France,1.0,confirmed_qid
-wd:Q1320382,Erik Bruhn,Erik Bruhn,Q1320382,Danish,,,0,1,Erik Bruhn,1928.0,1986.0,1928,1986,Kingdom of Denmark,1.0,confirmed_qid
+wd:Q1320382,Erik Bruhn,Erik Bruhn,Q1320382,Danish,1928.0,1986.0,1,1,Erik Bruhn,1928.0,1986.0,1928,1986,Kingdom of Denmark,1.0,confirmed_qid
 wd:Q132078,Marcus Gheeraerts the Elder,Marcus Gheeraerts the Elder,Q132078,Flemish,1510.0,1600.0,1,11,Marcus Gheeraerts the Elder,,1590.0,1519; 1520,1590,Habsburg Netherlands,1.0,confirmed_qid_date_conflict
 wd:Q1320838,Nikolaus Gottfried Stuber,Nikolaus Gottfried Stuber,Q1320838,German,1688.0,1749.0,1,1,Nikolaus Gottfried Stuber,1688.0,1749.0,1688,1749,Germany,1.0,confirmed_qid
 wd:Q1321820,Haimon Painter,Haimon Painter,Q1321820,,,,0,20,Haimon Painter,-450.0,-500.0,-450,-500,Classical Athens,1.0,confirmed_qid
@@ -1398,7 +1398,7 @@ wd:Q1328673,Elfriede Stegemeyer,Elfriede Stegemeyer,Q1328673,German,1908.0,1988.
 wd:Q13290961,Hans Veit Friedrich Schnorr von Carolsfeld,Hans Veit Friedrich Schnorr von Carolsfeld,Q13290961,German,1764.0,1841.0,1,1,Veit Hanns Schnorr von Carolsfeld,1764.0,1841.0,1764,1841,Kingdom of Saxony,1.0,confirmed_qid
 wd:Q1329611,Eliot Weinberger,Eliot Weinberger,Q1329611,American,1949.0,,1,1,Eliot Weinberger,1949.0,,1949,,United States,1.0,confirmed_qid
 wd:Q1329823,Yun Shouping,Yun Shouping,Q1329823,Chinese,1633.0,1690.0,1,12,Yun Shouping,1633.0,1690.0,1633,1690,Ming dynasty; Qing dynasty,2.0,confirmed_qid
-wd:Q1329964,Elisabeth Hase,Elisabeth Hase,Q1329964,German,,,0,2,Elisabeth Hase,1905.0,1991.0,1905,1991,Germany,1.0,confirmed_qid
+wd:Q1329964,Elisabeth Hase,Elisabeth Hase,Q1329964,German,1905.0,1991.0,1,2,Elisabeth Hase,1905.0,1991.0,1905,1991,Germany,1.0,confirmed_qid
 wd:Q1330576,Hieronymus Hess,Hieronymus Hess,Q1330576,Swiss,1799.0,1850.0,1,2,Hieronymus Hess,1799.0,1850.0,1799,1850,Switzerland,1.0,confirmed_qid
 wd:Q1331545,Sakonides,Sakonides,Q1331545,,,,0,1,Sakonides,-600.0,,-600,,Classical Athens,1.0,confirmed_qid
 wd:Q1331639,Elkington & Co.,Elkington & Co.,Q1331639,British,1829.0,1963.0,2,190,,,,,,,,qid_not_in_wikidata_file
@@ -1440,7 +1440,7 @@ wd:Q1340213,Gary B. Trudeau,Gary B. Trudeau,Q1340213,American,1948.0,,1,1,Garry 
 wd:Q1341431,Louis Jacques Goussier,Louis Jacques Goussier,Q1341431,French,1722.0,1799.0,1,12,Louis-Jacques Goussier,1722.0,1799.0,1722,1799,France,1.0,confirmed_qid
 wd:Q1341719,François-Léon Benouville,François-Léon Benouville,Q1341719,French,1821.0,1859.0,1,1,François-Léon Benouville,1821.0,1859.0,1821,1859,France,1.0,confirmed_qid
 wd:Q1341721,Gustav Klutsis,Gustav Klutsis,Q1341721,Russian,1895.0,1938.0,1,1,Gustavs Klucis,1895.0,,1895,1938; 1944,Latvia; Russian Empire; Soviet Union,3.0,confirmed_qid
-wd:Q134180,Truman Capote,Truman Capote,Q134180,American,,,0,1,Truman Capote,1924.0,1984.0,1924,1984,United States,1.0,confirmed_qid
+wd:Q134180,Truman Capote,Truman Capote,Q134180,American,1924.0,1984.0,1,1,Truman Capote,1924.0,1984.0,1924,1984,United States,1.0,confirmed_qid
 wd:Q1341813,Feodor Stepanovich Rojankovsky,Feodor Stepanovich Rojankovsky,Q1341813,"American, born Russia",1891.0,1970.0,1,2,,1891.0,1970.0,1891,1970,Russian Empire; United States,2.0,confirmed_qid
 wd:Q1341923,Engelbert Kayser,Engelbert Kayser,Q1341923,German,1840.0,1911.0,1,1,Engelbert Kayser,1840.0,1911.0,1840,1911,Germany,1.0,confirmed_qid
 wd:Q1342328,Michiel Sweerts,Michiel Sweerts,Q1342328,Flemish,1618.0,1664.0,1,6,Michiel Sweerts,1618.0,1664.0,1618,1664,Spanish Netherlands,1.0,confirmed_qid
@@ -1562,7 +1562,7 @@ wd:Q1356309,Ernest Flagg,Ernest Flagg,Q1356309,American,1857.0,1947.0,1,26,Ernes
 wd:Q13563110,Josephine Pollard,Josephine Pollard,Q13563110,American,1834.0,1892.0,1,1,Josephine Pollard,1834.0,1892.0,1834,1892,United States,1.0,confirmed_qid
 wd:Q13563197,Harriet Prescott Spofford,Harriet Prescott Spofford,Q13563197,American,1835.0,1921.0,1,3,Harriet Elizabeth Prescott Spofford,1835.0,1921.0,1835,1921,United States,1.0,confirmed_qid
 wd:Q135640,Valéry Larbaud,Valéry Larbaud,Q135640,French,1881.0,1957.0,1,3,Valery Larbaud,1881.0,1957.0,1881,1957,France,1.0,confirmed_qid
-wd:Q1356490,Ernest Preyer,Ernest Preyer,Q1356490,,,,0,1,Ernest Julius Preyer,1842.0,1917.0,1842,1917,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
+wd:Q1356490,Ernest Preyer,Ernest Preyer,Q1356490,,1842.0,1917.0,1,1,Ernest Julius Preyer,1842.0,1917.0,1842,1917,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q135687,"Thomas ""Tad"" Lincoln","Thomas ""Tad"" Lincoln",Q135687,American,1853.0,1871.0,1,1,Tad Lincoln,1853.0,1871.0,1853,1871,United States,1.0,confirmed_qid
 wd:Q1356899,Alphonse-Louis Poitevin,Alphonse-Louis Poitevin,Q1356899,French,1819.0,1882.0,1,2,Alphonse Poitevin,1819.0,1882.0,1819,1882,France,1.0,confirmed_qid
 wd:Q1356978,Francesco Furini,Francesco Furini,Q1356978,Italian,1603.0,1646.0,1,6,Francesco Furini,1603.0,1646.0,1603,1646,Grand Duchy of Tuscany,1.0,confirmed_qid
@@ -1636,7 +1636,7 @@ wd:Q1370630,Pierre Huyghe,Pierre Huyghe,Q1370630,French,1962.0,,1,1,Pierre Huygh
 wd:Q1370859,Raffaello da Montelupo,Raffaello da Montelupo,Q1370859,Italian,1505.0,1566.0,1,2,Raffaello da Montelupo,1504.0,1566.0,1504,1566,Italy,1.0,confirmed_qid
 wd:Q1371063,Timothy H. O'Sullivan,Timothy H. O'Sullivan,Q1371063,"American, born Ireland",1840.0,1882.0,1,154,Timothy H. O'Sullivan,1840.0,1882.0,1840,1882,United States,1.0,confirmed_qid
 wd:Q1371095,Karl Joseph Aloys Agricola,Karl Joseph Aloys Agricola,Q1371095,Austrian,1779.0,1779.0,1,7,Karl Agricola,1779.0,1852.0,1779,1852,Austrian Empire; Grand Duchy of Baden,2.0,confirmed_qid_date_conflict
-wd:Q1371154,James Thomas Farrell,James Thomas Farrell,Q1371154,American,,,0,1,James Thomas Farrell,1904.0,1979.0,1904,1979,United States,1.0,confirmed_qid
+wd:Q1371154,James Thomas Farrell,James Thomas Farrell,Q1371154,American,1904.0,1979.0,1,1,James Thomas Farrell,1904.0,1979.0,1904,1979,United States,1.0,confirmed_qid
 wd:Q1371535,Etienne-Jean Forestier,Etienne-Jean Forestier,Q1371535,,1668.0,1768.0,1,2,Etienne Forestier,1712.0,1768.0,1712,1768,France,1.0,confirmed_qid_date_conflict
 wd:Q1372122,Peter Jacob Horemans,Peter Jacob Horemans,Q1372122,Flemish,1700.0,1776.0,1,1,Peter Jacob Horemans,1700.0,1776.0,1700,1776,Dutch Republic; Electorate of Bavaria,2.0,confirmed_qid
 wd:Q1372152,Eucharides Painter,Eucharides Painter,Q1372152,,,,0,9,Eucharides Painter,-600.0,-500.0,-600,-500,Classical Athens,1.0,confirmed_qid
@@ -1733,7 +1733,7 @@ wd:Q1392667,Patrick Henry Bruce,Patrick Henry Bruce,Q1392667,American,1881.0,193
 wd:Q1392676,Ivan Albright,Ivan Albright,Q1392676,American,1897.0,1983.0,1,17,Ivan Albright,1897.0,1983.0,1897,1983,United States,1.0,confirmed_qid
 wd:Q1392710,Robert Adams,Robert Adams,Q1392710,American,1937.0,,1,28,Robert Adams,1937.0,,1937,,United States,1.0,confirmed_qid
 wd:Q1392811,Joachim Sunyer y Miro,Joachim Sunyer y Miro,Q1392811,Spanish,1874.0,1956.0,1,2,Joaquim Sunyer,1874.0,1956.0,1874,1956,Spain,1.0,confirmed_qid
-wd:Q1393509,Jean-Charles de Castelbajac,Jean-Charles de Castelbajac,Q1393509,"French, born Morocco",,,0,9,Jean-Charles de Castelbajac,1949.0,,1949,,France,1.0,confirmed_qid
+wd:Q1393509,Jean-Charles de Castelbajac,Jean-Charles de Castelbajac,Q1393509,"French, born Morocco",1949.0,,1,9,Jean-Charles de Castelbajac,1949.0,,1949,,France,1.0,confirmed_qid
 wd:Q1394396,Okada Hankō,Okada Hankō,Q1394396,Japanese,1782.0,1846.0,1,7,Okada Hanko,1782.0,1846.0,1782,1846,Japan,1.0,confirmed_qid
 wd:Q1394505,Léon Spilliaert,Léon Spilliaert,Q1394505,Belgian,1881.0,1946.0,1,2,Léon Spilliaert,1881.0,1946.0,1881,1946,Belgium,1.0,confirmed_qid
 wd:Q139452,Jessie Wilcox Smith,Jessie Wilcox Smith,Q139452,American,1863.0,1935.0,1,4,Jessie Willcox Smith,1863.0,1935.0,1863,1935,United States,1.0,confirmed_qid
@@ -1742,7 +1742,7 @@ wd:Q1394567,Johannes Glauber,Johannes Glauber,Q1394567,Dutch,1646.0,1726.0,1,5,J
 wd:Q1394730,Marco Zanuso,Marco Zanuso,Q1394730,Italian,1916.0,2001.0,1,1,Marco Zanuso,1916.0,2001.0,1916,2001,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q1394894,"Pietro Novelli, called Il Monrealese","Pietro Novelli, called Il Monrealese",Q1394894,Italian,1603.0,1647.0,1,1,Pietro Novelli,1603.0,1647.0,1603,1647,,0.0,confirmed_qid
 wd:Q1395300,Johann Esaias Nilson,Johann Esaias Nilson,Q1395300,German,1721.0,1788.0,1,15,Johann Esaias Nilson,1721.0,1788.0,1721,1788,Germany,1.0,confirmed_qid
-wd:Q1395740,Lucien Clergue,Lucien Clergue,Q1395740,French,1934.0,,1,19,Lucien Clergue,1934.0,2014.0,1934,2014,France,1.0,confirmed_qid
+wd:Q1395740,Lucien Clergue,Lucien Clergue,Q1395740,French,1934.0,2014.0,1,19,Lucien Clergue,1934.0,2014.0,1934,2014,France,1.0,confirmed_qid
 wd:Q1396481,"Henrietta Ponsonby, Countess of Bessborough","Henrietta Ponsonby, Countess of Bessborough",Q1396481,British,1761.0,1821.0,1,2,"Henrietta Ponsonby, Countess of Bessborough",1761.0,1821.0,1761,1821,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q1397018,Patience Wright,Patience Wright,Q1397018,,1725.0,1786.0,1,1,Patience Wright,1725.0,1786.0,1725,1786,United States,1.0,confirmed_qid
 wd:Q1397369,Jan Steven van Calcar,Jan Steven van Calcar,Q1397369,Netherlandish,1499.0,1550.0,1,40,Jan van Calcar,,1546.0,1499; 1500,1546,Habsburg Netherlands,1.0,confirmed_qid_date_conflict
@@ -1790,7 +1790,7 @@ wd:Q1412474,Frederick Wellington Ruckstull,Frederick Wellington Ruckstull,Q14124
 wd:Q1412504,Peter von Bemmel,Peter von Bemmel,Q1412504,German,1685.0,1754.0,1,1,Peter von Bemmel,1686.0,,1686,1753; 1754,Germany,1.0,confirmed_qid
 wd:Q1413109,Theodore Blake Wirgman,Theodore Blake Wirgman,Q1413109,British,1848.0,1925.0,1,1,Theodore Blake Wirgman,1848.0,1925.0,1848,1925,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q1413495,Ozias Humphrey,Ozias Humphrey,Q1413495,British,1742.0,1810.0,1,3,Ozias Humphry,1742.0,1810.0,1742,1810,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q1413707,Joseph Scheurenberg,Joseph Scheurenberg,Q1413707,,,,0,1,Josef Scheurenberg,1846.0,1914.0,1846,1914,Germany,1.0,confirmed_qid
+wd:Q1413707,Joseph Scheurenberg,Joseph Scheurenberg,Q1413707,,1846.0,1914.0,1,1,Josef Scheurenberg,1846.0,1914.0,1846,1914,Germany,1.0,confirmed_qid
 wd:Q1414,Emperor Galba,Emperor Galba,Q1414,Roman,3.0,69.0,1,1,Galba,-2.0,69.0,-2,69,Ancient Rome,1.0,confirmed_qid_date_conflict
 wd:Q141478,David Levine,David Levine,Q141478,American,1926.0,2009.0,1,6,David Levine,1926.0,2009.0,1926,2009,United States,1.0,confirmed_qid
 wd:Q1415414,Friedrich Johann Gottlieb Lieder,Friedrich Johann Gottlieb Lieder,Q1415414,German,1780.0,1859.0,1,1,Friedrich Lieder,1780.0,1859.0,1780,1859,Germany,1.0,confirmed_qid
@@ -2222,7 +2222,7 @@ wd:Q1543513,Jules-Eugène Lenepveu,Jules-Eugène Lenepveu,Q1543513,French,1819.0
 wd:Q15435214,Jacob Kainen,Jacob Kainen,Q15435214,American,1909.0,2001.0,1,18,Jacob Kainen,1909.0,2001.0,1909,2001,United States,1.0,confirmed_qid
 wd:Q154358,Giuseppe Sanmartino,Giuseppe Sanmartino,Q154358,Italian,1720.0,1793.0,1,12,Giuseppe Sanmartino,1720.0,1793.0,1720,1793,,0.0,confirmed_qid
 wd:Q15435949,Margaret Israel,Margaret Israel,Q15435949,"American, born Cuba",1929.0,1987.0,1,2,Margaret Ponce Israel,1929.0,1987.0,1929,1987,Cuba,1.0,confirmed_qid
-wd:Q15436164,Hermine Moos,Hermine Moos,Q15436164,German,,,0,1,Hermine Moos,1888.0,1928.0,1888,1928,Germany,1.0,confirmed_qid
+wd:Q15436164,Hermine Moos,Hermine Moos,Q15436164,German,1888.0,1928.0,1,1,Hermine Moos,1888.0,1928.0,1888,1928,Germany,1.0,confirmed_qid
 wd:Q15436272,John Laporte,John Laporte,Q15436272,British,1761.0,1839.0,1,4,John Laporte,1761.0,1839.0,1761,1839,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q1543673,Jean Badovici,Jean Badovici,Q1543673,Romanian,1893.0,1956.0,1,4,Jean Badovici,1893.0,1956.0,1893,1956,France; Romania,2.0,confirmed_qid
 wd:Q15438101,Heinrich Boos,Heinrich Boos,Q15438101,Swiss,1851.0,1917.0,1,5,Heinrich Boos,1851.0,1917.0,1851,1917,Switzerland,1.0,confirmed_qid
@@ -2366,7 +2366,7 @@ wd:Q15623545,Henry Jamyn Brooks,Henry Jamyn Brooks,Q15623545,British,1865.0,1925
 wd:Q15626917,Marcus Nonnenmacher,Marcus Nonnenmacher,Q15626917,German,1653.0,1720.0,1,1,Marek Nonnenmacher,1653.0,1720.0,1653,1720,,0.0,confirmed_qid
 wd:Q156272,André Derain,André Derain,Q156272,French,1880.0,1954.0,1,31,André Derain,1880.0,1954.0,1880,1954,France,1.0,confirmed_qid
 wd:Q156280,Johann Georg Leopold Mozart,Johann Georg Leopold Mozart,Q156280,German,1719.0,1787.0,1,1,Leopold Mozart,1719.0,1787.0,1719,1787,Holy Roman Empire,1.0,confirmed_qid
-wd:Q15630716,Johann Matthäus Schmahl,Johann Matthäus Schmahl,Q15630716,German,,,0,1,Johann Matthäus Schmahl,1734.0,1793.0,1734,1793,,0.0,confirmed_qid
+wd:Q15630716,Johann Matthäus Schmahl,Johann Matthäus Schmahl,Q15630716,German,1734.0,1793.0,1,1,Johann Matthäus Schmahl,1734.0,1793.0,1734,1793,,0.0,confirmed_qid
 wd:Q1563132,Patrick Heron,Patrick Heron,Q1563132,British,1920.0,1999.0,1,3,Patrick Heron,1920.0,1999.0,1920,1999,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q15637671,Constantijn Daniel van Renesse,Constantijn Daniel van Renesse,Q15637671,,1626.0,1680.0,1,1,Constantijn à Renesse,1626.0,,1626,1670; 1680,Dutch Republic,1.0,confirmed_qid
 wd:Q156386,Henri Rousseau (le Douanier),Henri Rousseau (le Douanier),Q156386,French,1844.0,1910.0,1,2,Henri Rousseau,1844.0,1910.0,1844,1910,France,1.0,confirmed_qid
@@ -2396,13 +2396,13 @@ wd:Q1568588,Juicy Couture,Juicy Couture,Q1568588,American,1996.0,,1,4,,,,,,,,qid
 wd:Q1568757,Josiah Johnson Hawes,Josiah Johnson Hawes,Q1568757,American,1808.0,1901.0,1,243,Josiah Johnson Hawes,1808.0,1901.0,1808,1901,United States,1.0,confirmed_qid
 wd:Q156889,Suzanne Valadon,Suzanne Valadon,Q156889,French,1865.0,1938.0,1,10,Suzanne Valadon,1865.0,1938.0,1865,1938,France,1.0,confirmed_qid
 wd:Q156890,Ernst Barlach,Ernst Barlach,Q156890,German,1870.0,1938.0,1,39,Ernst Barlach,1870.0,1938.0,1870,1938,German Reich,1.0,confirmed_qid
-wd:Q156898,Alma Mahler,Alma Mahler,Q156898,American,,,0,1,Alma Mahler,1879.0,1964.0,1879,1964,Czechoslovakia,1.0,confirmed_qid
+wd:Q156898,Alma Mahler,Alma Mahler,Q156898,American,1879.0,1964.0,1,1,Alma Mahler,1879.0,1964.0,1879,1964,Czechoslovakia,1.0,confirmed_qid
 wd:Q156942,Charles Wheatstone,Charles Wheatstone; Sir Charles Wheatstone,Q156942,British,1802.0,1875.0,1,5,Charles Wheatstone,1802.0,1875.0,1802,1875,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q15697300,Aimé Dupont,Aimé Dupont,Q15697300,American,1842.0,1900.0,1,1,Aimé Dupont,1839.0,1900.0,1839,1900,Belgium; France,2.0,confirmed_qid_date_conflict
 wd:Q15700437,Agnes Castle,Agnes Castle,Q15700437,British,1822.0,1922.0,1,1,Agnes Castle,1860.0,1922.0,1860,1922,,0.0,confirmed_qid_date_conflict
 wd:Q1570304,Johann Grüninger,Johann Grüninger,Q1570304,German,1455.0,1533.0,1,13,Johannes Grüninger,1455.0,1531.0,1455,1531,Free Imperial City of Strasbourg,1.0,confirmed_qid
 wd:Q157052,Emperor Taishō,Emperor Taishō,Q157052,Japanese,1879.0,1926.0,1,1,Emperor Taishō,1879.0,1926.0,1879,1926,Japan,1.0,confirmed_qid
-wd:Q157054,Giorgio Armani,Giorgio Armani,Q157054,Italian,1974.0,2025.0,1,53,Giorgio Armani,1934.0,2025.0,1934,2025,Italy,1.0,confirmed_qid_date_conflict
+wd:Q157054,Giorgio Armani,Giorgio Armani,Q157054,Italian,1934.0,2025.0,2,53,Giorgio Armani,1934.0,2025.0,1934,2025,Italy,1.0,confirmed_qid
 wd:Q157089,"Margaret of Austria, Queen of Spain","Margaret of Austria, Queen of Spain",Q157089,"Spanish, born Austria",1584.0,1611.0,1,1,"Margaret of Austria, Queen of Spain",1584.0,1611.0,1584,1611,Kingdom of Portugal; Spain,2.0,confirmed_qid
 wd:Q15709386,Henri Lérambert,Henri Lérambert,Q15709386,French,1545.0,1609.0,1,1,Henri Lerambert,1550.0,1608.0,1550,1608,France,1.0,confirmed_qid_date_conflict
 wd:Q15710031,Leopold Blonder,Leopold Blonder,Q15710031,Austrian,1893.0,1932.0,1,1,Leopold Blonder,1893.0,1932.0,1893,1932,Austria; Austria–Hungary,2.0,confirmed_qid
@@ -2721,7 +2721,7 @@ wd:Q1606891,Henry Hudson Holly,Henry Hudson Holly,Q1606891,American,1837.0,1892.
 wd:Q16069267,Georges Fouquet,Georges Fouquet,Q16069267,French,1862.0,1957.0,1,2,Georges Fouquet,1862.0,1957.0,1862,1957,France,1.0,confirmed_qid
 wd:Q1606961,Henry Kirke Brown,Henry Kirke Brown,Q1606961,American,1814.0,1886.0,1,7,Henry Kirke Brown,1814.0,1886.0,1814,1886,United States,1.0,confirmed_qid
 wd:Q16069982,Vera Siemund,Vera Siemund,Q16069982,German,1971.0,,1,1,Vera Siemund,1971.0,,1971,,Germany,1.0,confirmed_qid
-wd:Q1607404,Henry Ward Beecher,Henry Ward Beecher,Q1607404,American,,,0,2,Henry Ward Beecher,1813.0,1887.0,1813,1887,United States,1.0,confirmed_qid
+wd:Q1607404,Henry Ward Beecher,Henry Ward Beecher,Q1607404,American,1813.0,1887.0,1,2,Henry Ward Beecher,1813.0,1887.0,1813,1887,United States,1.0,confirmed_qid
 wd:Q16077275,Wang Zhideng,Wang Zhideng,Q16077275,Chinese,1535.0,1612.0,1,5,Wang Zhideng,1535.0,1612.0,1535,1612,Ming dynasty,1.0,confirmed_qid
 wd:Q160780,Henri Michaux,Henri Michaux,Q160780,"French, born Belgium",1899.0,1984.0,1,2,Henri Michaux,1899.0,1984.0,1899,1984,Belgium; France,2.0,confirmed_qid
 wd:Q16080251,Jack Welpott,Jack Welpott,Q16080251,American,1923.0,2007.0,1,2,Jack Welpott,1923.0,2007.0,1923,2007,United States,1.0,confirmed_qid
@@ -2808,12 +2808,12 @@ wd:Q16194010,Calum Colvin,Calum Colvin,Q16194010,"British, Scottish",1961.0,,1,1
 wd:Q16195089,Nicolas Granger-Taylor,Nicolas Granger-Taylor,Q16195089,British,1963.0,,1,1,Nicolas Granger-Taylor,1963.0,,1963,,United Kingdom,1.0,confirmed_qid
 wd:Q16195234,Simon Norfolk,Simon Norfolk,Q16195234,"British, born Nigeria",1963.0,,1,2,Simon Norfolk,1963.0,,1963,,Nigeria,1.0,confirmed_qid
 wd:Q161955,André Breton,André Breton,Q161955,French,1896.0,1966.0,1,22,André Breton,1896.0,1966.0,1896,1966,France,1.0,confirmed_qid
-wd:Q16196424,Liz Deschenes,Liz Deschenes,Q16196424,American,,,0,2,Liz Deschenes,1966.0,,1966,,United States,1.0,confirmed_qid
+wd:Q16196424,Liz Deschenes,Liz Deschenes,Q16196424,American,1966.0,,1,2,Liz Deschenes,1966.0,,1966,,United States,1.0,confirmed_qid
 wd:Q16196648,Zéphirin Belliard,Zéphirin Belliard,Q16196648,French,1798.0,1861.0,1,1,Zéphirin Belliard,1798.0,1871.0,1798,1871,France,1.0,confirmed_qid_date_conflict
 wd:Q16197269,Frances Stark,Frances Stark,Q16197269,American,1967.0,,1,1,Frances Stark,1967.0,,1967,,United States,1.0,confirmed_qid
 wd:Q16197540,John Bradley,John Bradley,Q16197540,American,1790.0,1890.0,1,1,John Bradley,1805.0,1874.0,1805,1874,United States,1.0,confirmed_qid_date_conflict
 wd:Q16197627,Ludolf Büsinck,Ludolf Büsinck,Q16197627,German,1599.0,1669.0,1,4,Ludolph Büsinck,1599.0,1669.0,1599,1669,Germany,1.0,confirmed_qid
-wd:Q16197642,George Valentine Dureau,George Valentine Dureau,Q16197642,American,,,0,1,George Dureau,1930.0,2014.0,1930,2014,United States,1.0,confirmed_qid
+wd:Q16197642,George Valentine Dureau,George Valentine Dureau,Q16197642,American,1930.0,2014.0,1,1,George Dureau,1930.0,2014.0,1930,2014,United States,1.0,confirmed_qid
 wd:Q16198290,Justine Cooper,Justine Cooper,Q16198290,Australian,1968.0,,1,1,Justine Cooper,1968.0,,1968,,Australia,1.0,confirmed_qid
 wd:Q16198368,Luigi Boscolo,Luigi Boscolo,Q16198368,Italian,1824.0,1924.0,1,5,Luigi Boscolo,1823.0,1906.0,1823,1906,Kingdom of Italy,1.0,confirmed_qid_date_conflict
 wd:Q16198439,Robert Scott Burn,Robert Scott Burn,Q16198439,"British, Scottish",1825.0,1901.0,1,3,Robert Scott Burn,1825.0,1901.0,1825,1901,,0.0,confirmed_qid
@@ -2826,7 +2826,7 @@ wd:Q16203172,Antonio Prieto,Antonio Prieto,Q16203172,"American, born Spain",1913
 wd:Q16203783,Mary Benwell,Mary Benwell,Q16203783,British,1739.0,1811.0,1,1,Mary Benwell,1739.0,,1739,,Kingdom of Great Britain,1.0,confirmed_qid
 wd:Q16204032,Jean Damascene,Jean Damascene,Q16204032,French,1727.0,1781.0,1,1,Jean-Damascène Sallusti,1727.0,1781.0,1727,1781,,0.0,confirmed_qid
 wd:Q16204671,George Wilmot Bonner,George Wilmot Bonner,Q16204671,British,1796.0,1836.0,1,14,George Wilmot Bonner,1796.0,1836.0,1796,1836,,0.0,confirmed_qid
-wd:Q16204831,Julia Meltzer,Julia Meltzer,Q16204831,American,,,0,1,Julia Meltzer,1968.0,,1968,,United States,1.0,confirmed_qid
+wd:Q16204831,Julia Meltzer,Julia Meltzer,Q16204831,American,1968.0,,1,1,Julia Meltzer,1968.0,,1968,,United States,1.0,confirmed_qid
 wd:Q16205143,Vicky Tiel,Vicky Tiel,Q16205143,French,1943.0,,1,2,Vicky Tiel,,,,,,0.0,confirmed_qid
 wd:Q1620584,Minna Beckmann-Tube,Minna Beckmann-Tube,Q1620584,German,1881.0,1964.0,1,1,Minna Beckmann-Tube,1881.0,1964.0,1881,1964,Germany,1.0,confirmed_qid
 wd:Q16205911,George Bullock,George Bullock,Q16205911,British,1775.0,1818.0,1,1,George Bullock,1778.0,1818.0,1778,1818,,0.0,confirmed_qid_date_conflict
@@ -2841,7 +2841,7 @@ wd:Q16214142,Eileen Quinlan,Eileen Quinlan,Q16214142,American,1972.0,,1,1,Eileen
 wd:Q16214312,Robert Jefferson Bingham,Robert Jefferson Bingham,Q16214312,"British, active France",1825.0,1870.0,1,36,Robert Jefferson Bingham,1824.0,1870.0,1824,1870,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q16214801,Amy Cutler,Amy Cutler,Q16214801,American,1974.0,,1,4,Amy Cutler,1974.0,,1974,,United States,1.0,confirmed_qid
 wd:Q16215817,Joseph Hart,Joseph Hart,Q16215817,American,1976.0,,1,1,Joseph Hart,1976.0,,1976,,,0.0,confirmed_qid
-wd:Q16215919,Henri Joseph Sauvaire,Henri Joseph Sauvaire,Q16215919,French,,,0,1,Henri Sauvaire,1831.0,1896.0,1831,1896,France,1.0,confirmed_qid
+wd:Q16215919,Henri Joseph Sauvaire,Henri Joseph Sauvaire,Q16215919,French,1831.0,1896.0,1,1,Henri Sauvaire,1831.0,1896.0,1831,1896,France,1.0,confirmed_qid
 wd:Q16218601,Joris Laarman,Joris Laarman,Q16218601,Dutch,1979.0,,1,1,Joris Laarman,1979.0,,1979,,Kingdom of the Netherlands,1.0,confirmed_qid
 wd:Q16218736,Alex Prager,Alex Prager,Q16218736,American,1979.0,,1,1,Alex Prager,1979.0,,1979,,United States,1.0,confirmed_qid
 wd:Q16219241,Alfred Renoleau,Alfred Renoleau,Q16219241,French,1854.0,1930.0,1,3,Alfred Renoleau,1854.0,1930.0,1854,1930,France,1.0,confirmed_qid
@@ -3251,8 +3251,8 @@ wd:Q16945004,Charles-Edmond Daux,Charles-Edmond Daux,Q16945004,French,1855.0,193
 wd:Q1694511,Johann Heinrich Tischbein the Younger,Johann Heinrich Tischbein the Younger,Q1694511,German,1742.0,1808.0,1,1,Johann Heinrich Tischbein,1742.0,1808.0,1742,1808,Landgraviate of Hesse-Kassel,1.0,confirmed_qid
 wd:Q1694514,Johann Heinrich Troll,Johann Heinrich Troll,Q1694514,Swiss,1756.0,1824.0,1,1,Johann Heinrich Troll,1756.0,1824.0,1756,1824,Switzerland,1.0,confirmed_qid
 wd:Q169463,Cesare Fracanzano,Cesare Fracanzano,Q169463,Italian,1503.0,1553.0,1,1,Cesare Fracanzano,1605.0,1651.0,1605,1651,,0.0,confirmed_qid_date_conflict
-wd:Q16947611,Hilla Becher,Hilla Becher,Q16947611,German,,,0,25,Hilla Becher,1934.0,2015.0,1934,2015,Germany,1.0,confirmed_qid
-wd:Q16947617,Bernd Becher,Bernd Becher,Q16947617,German,,,0,25,Bernd Becher,1931.0,2007.0,1931,2007,Germany,1.0,confirmed_qid
+wd:Q16947611,Hilla Becher,Hilla Becher,Q16947611,German,1934.0,2015.0,1,25,Hilla Becher,1934.0,2015.0,1934,2015,Germany,1.0,confirmed_qid
+wd:Q16947617,Bernd Becher,Bernd Becher,Q16947617,German,1931.0,2007.0,1,25,Bernd Becher,1931.0,2007.0,1931,2007,Germany,1.0,confirmed_qid
 wd:Q16948007,Christian Dorflinger,Christian Dorflinger,Q16948007,French,1828.0,1915.0,1,5,,1828.0,1915.0,1828,1915,United States,1.0,confirmed_qid
 wd:Q1694801,Johann Jacob Eybelwieser,Johann Jacob Eybelwieser,Q1694801,Austrian,1667.0,1744.0,1,2,Johann Jacob Eybelwieser,1667.0,1744.0,1667,1744,Germany,1.0,confirmed_qid
 wd:Q1694831,Johann Jakob Schübler,Johan Jacob Schübler; Johann Jakob Schübler,Q1694831,German,1689.0,1741.0,2,17,Johann Jacob Schübler,1689.0,,1689,1741; 1742,Germany,1.0,confirmed_qid
@@ -3603,8 +3603,8 @@ wd:Q1781575,Peter Vilhelm Carl Kyhn,Peter Vilhelm Carl Kyhn,Q1781575,Danish,1819
 wd:Q1782031,Konrad Häbermeier,Konrad Häbermeier,Q1782031,German,1907.0,2007.0,1,1,Konrad Habermeier,1907.0,1992.0,1907,1992,Germany,1.0,confirmed_qid_date_conflict
 wd:Q178329,Theodoor Galle,Theodoor Galle,Q178329,Netherlandish,1571.0,1633.0,1,128,Theodoor Galle,1571.0,1633.0,1571,1633,Southern Netherlands,1.0,confirmed_qid
 wd:Q178379,Fuzuli,Fuzuli,Q178379,,1455.0,1581.0,1,1,Fuzuli,,1556.0,1480; 1494,1556,Aq Qoyunlu; Ottoman Empire; Safavid Iran,3.0,confirmed_qid_date_conflict
-wd:Q178516,Gucci,Gucci,Q178516,Italian,1921.0,2112.0,1,68,,,,,,,,qid_not_in_wikidata_file
-wd:Q178698,W. H. Auden,W. H. Auden,Q178698,"American, born England",,,0,2,W. H. Auden,1907.0,1973.0,1907,1973,United Kingdom; United States,2.0,confirmed_qid
+wd:Q178516,Gucci,Gucci,Q178516,Italian,1921.0,,1,68,,,,,,,,qid_not_in_wikidata_file
+wd:Q178698,W. H. Auden,W. H. Auden,Q178698,"American, born England",1907.0,1973.0,1,2,W. H. Auden,1907.0,1973.0,1907,1973,United Kingdom; United States,2.0,confirmed_qid
 wd:Q1790472,Robert Benchley,Robert Benchley,Q1790472,American,1889.0,1945.0,1,1,Robert Benchley,1889.0,1945.0,1889,1945,United States,1.0,confirmed_qid
 wd:Q179122,Alice B. Toklas,Alice B. Toklas,Q179122,American,1877.0,1967.0,1,1,Alice Babette Toklas,1877.0,1967.0,1877,1967,United States,1.0,confirmed_qid
 wd:Q179126,John Ruskin,John Ruskin,Q179126,British,1819.0,1900.0,1,21,John Ruskin,1819.0,1900.0,1819,1900,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -3682,7 +3682,7 @@ wd:Q18162706,Charles Wild,Charles Wild,Q18162706,British,1781.0,1835.0,1,6,Charl
 wd:Q18163208,John Dawson Watson,John Dawson Watson,Q18163208,British,1832.0,1892.0,1,36,John Dawson Watson,1832.0,1892.0,1832,1892,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q18164165,John Henry Le Keux,John Henry Le Keux,Q18164165,British,1812.0,1896.0,1,6,John Henry Le Keux,1812.0,1896.0,1812,1896,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q18164807,Frederick Fiebig,Frederick Fiebig,Q18164807,German,1840.0,1859.0,1,1,Frederick Fiebig,,,,,,0.0,confirmed_qid
-wd:Q18169099,Paolo Monti,Paolo Monti,Q18169099,Italian,,,0,1,Paolo Monti,1908.0,1982.0,1908,1982,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q18169099,Paolo Monti,Paolo Monti,Q18169099,Italian,1908.0,1982.0,1,1,Paolo Monti,1908.0,1982.0,1908,1982,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q18172422,Sudhir Patwardhan,Sudhir Patwardhan,Q18172422,Indian,1949.0,,1,1,Sudhir Patwardhan,1949.0,,1949,,India,1.0,confirmed_qid
 wd:Q181875,Sir Robert Peel,Sir Robert Peel,Q181875,British,1788.0,1850.0,1,19,Robert Peel,1788.0,1850.0,1788,1850,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q1818900,Leon Polk Smith,Leon Polk Smith,Q1818900,American,1906.0,1996.0,1,4,Leon Polk Smith,1906.0,1996.0,1906,1996,United States,1.0,confirmed_qid
@@ -3697,7 +3697,7 @@ wd:Q18197520,Ferogio (François Fortuné Antoine),Ferogio (François Fortuné An
 wd:Q18197540,René Dalize,René Dalize,Q18197540,French,1879.0,1917.0,1,1,René Dalize,1879.0,1917.0,1879,1917,France,1.0,confirmed_qid
 wd:Q18197809,Edmond-André Rocher,Edmond-André Rocher,Q18197809,French,1873.0,1948.0,1,1,Edmond Andre Rocher,1873.0,1948.0,1873,1948,France,1.0,confirmed_qid
 wd:Q18197810,Edmond-Adolphe Rudaux,Edmond-Adolphe Rudaux,Q18197810,French,1840.0,1914.0,1,4,Edmond Rudaux,1840.0,1908.0,1840,1908,France,1.0,confirmed_qid_date_conflict
-wd:Q181995,Adolphe (Antoine Joseph) Sax,Adolphe (Antoine Joseph) Sax,Q181995,"Belgian, active France",,,0,9,Adolphe Sax,1814.0,1894.0,1814,1894,Belgium; France; United Kingdom of the Netherlands,3.0,confirmed_qid
+wd:Q181995,Adolphe (Antoine Joseph) Sax,Adolphe (Antoine Joseph) Sax,Q181995,"Belgian, active France",1814.0,1894.0,1,9,Adolphe Sax,1814.0,1894.0,1814,1894,Belgium; France; United Kingdom of the Netherlands,3.0,confirmed_qid
 wd:Q181996,Sori Yanagi,Sori Yanagi,Q181996,Japanese,1915.0,2011.0,1,1,Sori Yanagi,1915.0,2011.0,1915,2011,Empire of Japan; Japan,2.0,confirmed_qid
 wd:Q182011,Antonio Stradivari,Antonio Stradivari,Q182011,Italian,1644.0,1737.0,1,3,Antonio Stradivari,1644.0,1737.0,1644,1737,,0.0,confirmed_qid
 wd:Q182014,Morris Hirshfield,Morris Hirshfield,Q182014,"American, born Poland",1872.0,1946.0,1,1,Morris Hirshfield,1872.0,1946.0,1872,1946,Poland; United States,2.0,confirmed_qid
@@ -3708,7 +3708,7 @@ wd:Q182046,Leon Battista Alberti,Leon Battista Alberti,Q182046,Italian,1404.0,14
 wd:Q18206701,Ericka Beckman,Ericka Beckman,Q18206701,American,1951.0,,1,1,Ericka Beckman,1951.0,,1951,,United States,1.0,confirmed_qid
 wd:Q18206856,S. W. Fores,Fores & Co.; Mssrs. Fores; S. W. Fores,Q18206856,British,1761.0,1999.0,1,372,Samuel William Fores,1761.0,1838.0,1761,1838,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid_date_conflict
 wd:Q18206992,Sears Gallagher,Sears Gallagher,Q18206992,American,1869.0,1955.0,1,205,Sears Gallagher,1869.0,1955.0,1869,1955,United States,1.0,confirmed_qid
-wd:Q18209916,Olivier Rousteing,Olivier Rousteing,Q18209916,French,,,0,2,Olivier Rousteing,1985.0,,1985,,France,1.0,confirmed_qid
+wd:Q18209916,Olivier Rousteing,Olivier Rousteing,Q18209916,French,1985.0,,1,2,Olivier Rousteing,1985.0,,1985,,France,1.0,confirmed_qid
 wd:Q18210625,Nicolaos Tzafouris,Nicolaos Tzafouris,Q18210625,Greek,1455.0,1501.0,1,1,Nikolaos Tzafouris,1468.0,1501.0,1468,1501,,0.0,confirmed_qid_date_conflict
 wd:Q18214019,Jules Aviat,Jules Aviat,Q18214019,French,1844.0,1931.0,1,2,Jules-Charles Aviat,1844.0,1931.0,1844,1931,France,1.0,confirmed_qid
 wd:Q18214032,William Baptiste Baird,William Baptiste Baird,Q18214032,American,1847.0,1917.0,1,1,,1847.0,,1847,1899; 1917,United States,1.0,confirmed_qid
@@ -3729,7 +3729,7 @@ wd:Q1826494,Simon Bosboom,Simon Bosboom,Q1826494,Dutch,1614.0,1662.0,1,2,Simon B
 wd:Q182664,Canaletto (Giovanni Antonio Canal),Canaletto (Giovanni Antonio Canal),Q182664,Italian,1697.0,1768.0,1,100,Giovanni Antonio Canal,1697.0,1768.0,1697,1768,Republic of Venice,1.0,confirmed_qid
 wd:Q182701,Jules Armand Stanislas Dufaure,Jules Armand Stanislas Dufaure,Q182701,French,1798.0,1881.0,1,1,Jules Armand Dufaure,1798.0,1881.0,1798,1881,France,1.0,confirmed_qid
 wd:Q182791,Jean-Baptiste Carpeaux,Jean-Baptiste Carpeaux,Q182791,French,1827.0,1875.0,1,31,Jean-Baptiste Carpeaux,1827.0,1875.0,1827,1875,France,1.0,confirmed_qid
-wd:Q182804,Isak Dinesen,Isak Dinesen,Q182804,Danish,,,0,2,Karen Blixen,1885.0,1962.0,1885,1962,Kingdom of Denmark,1.0,confirmed_qid
+wd:Q182804,Isak Dinesen,Isak Dinesen,Q182804,Danish,1885.0,1962.0,1,2,Karen Blixen,1885.0,1962.0,1885,1962,Kingdom of Denmark,1.0,confirmed_qid
 wd:Q182882,John James Audubon,John James Audubon,Q182882,"American, born Haiti",1785.0,1851.0,1,39,John James Audubon,1785.0,1851.0,1785,1851,France; United States,2.0,confirmed_qid
 wd:Q18292675,Raphael Sadeler II,Raphael Sadeler II,Q18292675,Flemish,1584.0,1632.0,1,97,Raphael Sadeler (II),1584.0,1632.0,1584,1632,Dutch Republic,1.0,confirmed_qid
 wd:Q183085,"Isabella II, Queen of Spain","Isabella II, Queen of Spain; Maria Isabella",Q183085,Spanish,1830.0,1904.0,1,3,Isabella II of Spain,1830.0,1904.0,1830,1904,Spain,1.0,confirmed_qid
@@ -3755,7 +3755,7 @@ wd:Q18346384,Charles S. Klabunde,Charles S. Klabunde,Q18346384,American,1935.0,,
 wd:Q18352667,Maria Monaci Gallenga,Maria Monaci Gallenga,Q18352667,Italian,1880.0,1944.0,1,33,Maria Monaci Gallenga,1880.0,1944.0,1880,1944,Kingdom of Italy,1.0,confirmed_qid
 wd:Q183528,Philip Johnson,Philip Johnson,Q183528,American,1906.0,2005.0,1,3,Philip Johnson,1906.0,,1906,2005; 2007,United States,1.0,confirmed_qid
 wd:Q18354420,Lisa Gralnick,Lisa Gralnick,Q18354420,American,1956.0,,1,1,Lisa Gralnick,1956.0,,1956,,United States,1.0,confirmed_qid
-wd:Q18355154,Sarah Anne Johnson,Sarah Anne Johnson,Q18355154,Canadian,,,0,2,Sarah Anne Johnson,1976.0,,1976,,Canada,1.0,confirmed_qid
+wd:Q18355154,Sarah Anne Johnson,Sarah Anne Johnson,Q18355154,Canadian,1976.0,,1,2,Sarah Anne Johnson,1976.0,,1976,,Canada,1.0,confirmed_qid
 wd:Q18356193,Scott Grieger,Scott Grieger,Q18356193,American,1946.0,,1,1,Scott Grieger,1946.0,,1946,,United States,1.0,confirmed_qid
 wd:Q18356496,Union Glass Company,Union Glass Company,Q18356496,American,,,0,3,,,,,,,,qid_not_in_wikidata_file
 wd:Q18356506,Union Porcelain Works,Union Porcelain Works,Q18356506,American,1863.0,1922.0,1,195,,,,,,,,qid_not_in_wikidata_file
@@ -3778,7 +3778,7 @@ wd:Q18421503,Edward Wallowitch,Edward Wallowitch,Q18421503,American,1932.0,1981.
 wd:Q18421557,Joseph V. Sterling,Joseph V. Sterling,Q18421557,American,1936.0,2010.0,1,1,,1936.0,2010.0,1936,2010,United States,1.0,confirmed_qid
 wd:Q18421803,Pim Van Os,Pim Van Os,Q18421803,Dutch,1910.0,1954.0,1,1,Pim van Os,1910.0,1954.0,1910,1954,Kingdom of the Netherlands,1.0,confirmed_qid
 wd:Q18421870,Gerard Petrus Fieret,Gerard Petrus Fieret,Q18421870,Dutch,1924.0,2009.0,1,2,Gerard Fieret,1924.0,2009.0,1924,2009,Kingdom of the Netherlands,1.0,confirmed_qid
-wd:Q18422135,Dave Heath,Dave Heath,Q18422135,American,,,0,16,Dave Heath,1931.0,2016.0,1931,2016,Canada; United States,2.0,confirmed_qid
+wd:Q18422135,Dave Heath,Dave Heath,Q18422135,American,1931.0,2016.0,1,16,Dave Heath,1931.0,2016.0,1931,2016,Canada; United States,2.0,confirmed_qid
 wd:Q18422148,Steve Fitch,Steve Fitch,Q18422148,American,1949.0,,1,2,Steve Fitch,1949.0,,1949,,United States,1.0,confirmed_qid
 wd:Q18434085,Jem Southam,Jem Southam,Q18434085,British,1950.0,,1,1,Jem Southam,1950.0,,1950,,United Kingdom,1.0,confirmed_qid
 wd:Q184366,Thomas Henry Huxley,Thomas Henry Huxley,Q184366,British,1825.0,1895.0,1,2,Thomas Henry Huxley,1825.0,1895.0,1825,1895,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -4078,7 +4078,7 @@ wd:Q18578102,Jean Charles Le Vasseur,Jean Charles Le Vasseur,Q18578102,French,17
 wd:Q18578103,Louis Simon Lempereur,Louis Simon Lempereur,Q18578103,French,1728.0,1807.0,1,16,Louis Simon Lempereur,1728.0,1807.0,1728,1807,France,1.0,confirmed_qid
 wd:Q18578386,Master of the Triptych of Louis XII,Master of the Triptych of Louis XII,Q18578386,,1480.0,1525.0,1,6,Master of the Louis XII Triptych,,,,,France,1.0,confirmed_qid
 wd:Q18583807,Pierre-Guillaume Metzmacher,Pierre-Guillaume Metzmacher,Q18583807,French,1815.0,1815.0,1,1,,1842.0,1916.0,1842,1916,France,1.0,confirmed_qid_date_conflict
-wd:Q1858445,Pierre Bismuth,Pierre Bismuth,Q1858445,French,,,0,1,Pierre Bismuth,1963.0,,1963,,France,1.0,confirmed_qid
+wd:Q1858445,Pierre Bismuth,Pierre Bismuth,Q1858445,French,1963.0,,1,1,Pierre Bismuth,1963.0,,1963,,France,1.0,confirmed_qid
 wd:Q185850,Christopher Richard Wynne Nevinson,Christopher Richard Wynne Nevinson,Q185850,British,1889.0,1946.0,1,121,C. R. W. Nevinson,1889.0,1946.0,1889,1946,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q1858775,Pompeo Leoni,Pompeo Leoni,Q1858775,Italian,1533.0,1608.0,1,3,Pompeo Leoni,,1608.0,1530; 1533,1608,Italy,1.0,confirmed_qid
 wd:Q18587838,Master of the Aeneid,Master of the Aeneid,Q18587838,,1525.0,1545.0,1,16,Master of the Aeneid,,,,,,0.0,confirmed_qid
@@ -4326,7 +4326,7 @@ wd:Q188411,Saint Bernard of Clairvaux,Saint Bernard of Clairvaux,Q188411,French,
 wd:Q1884150,Harold Haven Brown,Harold Haven Brown,Q1884150,American,1869.0,1932.0,1,1,Harold P. Brown,,1944.0,,1944,United States,1.0,confirmed_qid_date_conflict
 wd:Q1884602,Magnus Stephensen,Magnus Stephensen,Q1884602,Danish,1903.0,1984.0,1,9,Magnus Stephensen,1903.0,1984.0,1903,1984,Kingdom of Denmark,1.0,confirmed_qid
 wd:Q1885156,Jean de la Huerta,Jean de la Huerta,Q1885156,Spanish,1413.0,1462.0,1,1,Juan de la Huerta,1413.0,1462.0,1413,1462,Kingdom of Aragon,1.0,confirmed_qid
-wd:Q1885875,V. S. Pritchett,V. S. Pritchett,Q1885875,British,,,0,3,V. S. Pritchett,1900.0,1997.0,1900,1997,United Kingdom,1.0,confirmed_qid
+wd:Q1885875,V. S. Pritchett,V. S. Pritchett,Q1885875,British,1900.0,1997.0,1,3,V. S. Pritchett,1900.0,1997.0,1900,1997,United Kingdom,1.0,confirmed_qid
 wd:Q1887164,Painter of the Paris Gigantomachy,Painter of the Paris Gigantomachy,Q1887164,,,,0,14,Painter of the Paris Gigantomachy,-600.0,-500.0,-600,-500,,0.0,confirmed_qid
 wd:Q1887192,Eleusis Painter,Eleusis Painter,Q1887192,,,,0,1,Painter of Eleusis 767,-500.0,,-500,,,0.0,confirmed_qid
 wd:Q1887196,Painter of London B 76,Painter of London B 31; Painter of London B 76,Q1887196,,,,0,3,Painter of London B 76,-600.0,-600.0,-600,-600,Classical Athens,1.0,confirmed_qid
@@ -4470,7 +4470,7 @@ wd:Q19283644,Garth Evans,Garth Evans,Q19283644,British,1934.0,,1,1,Garth Evans,1
 wd:Q19284291,Gottfried Eichler the Younger,Gottfried Eichler the Younger,Q19284291,German,1715.0,1770.0,1,5,Gottfried Eichler the Younger,1715.0,1770.0,1715,1770,Germany,1.0,confirmed_qid
 wd:Q19284465,Guido Bach,Guido Bach,Q19284465,German,1828.0,1905.0,1,2,Guido Bach,1828.0,1905.0,1828,1905,Germany,1.0,confirmed_qid
 wd:Q19286454,James Pitcairn-Knowles,James Pitcairn-Knowles,Q19286454,British,1863.0,1954.0,1,1,James Pitcairn-Knowles,1863.0,1954.0,1863,1954,United Kingdom,1.0,confirmed_qid
-wd:Q19286506,Jared Bark,Jared Bark,Q19286506,American,,,0,3,Jared Bark,1944.0,,1944,,United States,1.0,confirmed_qid
+wd:Q19286506,Jared Bark,Jared Bark,Q19286506,American,1944.0,,1,3,Jared Bark,1944.0,,1944,,United States,1.0,confirmed_qid
 wd:Q19286855,Johann Nepomuk Maag,Johann Nepomuk Maag,Q19286855,German,1724.0,1800.0,1,1,Johann Nepomuk Maag,1724.0,1800.0,1724,1800,,0.0,confirmed_qid
 wd:Q19287770,Caspar Meglinger,Caspar Meglinger,Q19287770,Swiss,1595.0,1670.0,1,1,Kaspar Meglinger,1595.0,1670.0,1595,1670,Switzerland,1.0,confirmed_qid
 wd:Q1928779,Michael Ostendorfer,Michael Ostendorfer,Q1928779,German,1520.0,1549.0,1,11,Michael Ostendorfer,1490.0,1559.0,1490,1559,Germany,1.0,confirmed_qid_date_conflict
@@ -4507,7 +4507,7 @@ wd:Q1934948,John Hoskins,John Hoskins,Q1934948,British,1615.0,1665.0,1,4,John Ho
 wd:Q19351326,William Darton Jr.,William Darton Jr.,Q19351326,British,1781.0,1854.0,1,3,William Darton,,1854.0,1779; 1781; 1784,1854,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q19352738,Eugene Higgins,Eugene Higgins,Q19352738,American,1874.0,1958.0,1,21,Eugene Higgins,1874.0,1958.0,1874,1958,United States,1.0,confirmed_qid
 wd:Q19359621,Elizabeth Murray,Elizabeth Murray,Q19359621,British,1815.0,1882.0,1,1,Elizabeth Heaphy Murray,1815.0,1882.0,1815,1882,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q193608,Carl Sandburg,Carl Sandburg,Q193608,American,,,0,2,Carl Sandburg,1878.0,1967.0,1878,1967,United States,1.0,confirmed_qid
+wd:Q193608,Carl Sandburg,Carl Sandburg,Q193608,American,1878.0,1967.0,1,2,Carl Sandburg,1878.0,1967.0,1878,1967,United States,1.0,confirmed_qid
 wd:Q19360829,Georges Redon,Georges Redon,Q19360829,French,1869.0,1943.0,1,4,Georges Redon,1869.0,1943.0,1869,1943,France,1.0,confirmed_qid
 wd:Q19361269,Charles Beale,Charles Beale,Q19361269,British,1660.0,1714.0,1,2,Charles Beale,1660.0,1714.0,1660,1714,United Kingdom,1.0,confirmed_qid
 wd:Q19361378,Lai Afong,Lai Afong,Q19361378,Chinese,1839.0,1890.0,1,20,Lai Afong,1839.0,1890.0,1839,1890,Qing dynasty,1.0,confirmed_qid
@@ -4530,7 +4530,7 @@ wd:Q19423968,Walter Gould,Walter Gould,Q19423968,American,1893.0,1893.0,1,1,Walt
 wd:Q194363,Vaslav Nijinsky,Vaslav Nijinsky,Q194363,Russian,1890.0,1950.0,1,1,Vaslav Nijinsky,,1950.0,1889; 1890,1950,Poland; Russian Empire; Soviet Union,3.0,confirmed_qid
 wd:Q194402,Sir Joshua Reynolds,Sir Joshua Reynolds,Q194402,British,1723.0,1792.0,1,237,Joshua Reynolds,1723.0,1792.0,1723,1792,Kingdom of Great Britain,1.0,confirmed_qid
 wd:Q194638,Arnold Dolmetsch,Arnold Dolmetsch,Q194638,"French, active Britain",1858.0,1940.0,1,4,Arnold Dolmetsch,1858.0,1940.0,1858,1940,France; Switzerland; United Kingdom,3.0,confirmed_qid
-wd:Q19478939,Myrna Báez,Myrna Báez,Q19478939,Puerto Rican,1931.0,,1,1,Myrna Báez,1931.0,2018.0,1931,2018,United States,1.0,confirmed_qid
+wd:Q19478939,Myrna Báez,Myrna Báez,Q19478939,Puerto Rican,1931.0,2013.0,1,1,Myrna Báez,1931.0,2018.0,1931,2018,United States,1.0,confirmed_qid_date_conflict
 wd:Q1948044,Moritz Retzsch,Moritz Retzsch,Q1948044,German,1779.0,1857.0,1,14,Moritz Retzsch,1779.0,1857.0,1779,1857,Kingdom of Saxony,1.0,confirmed_qid
 wd:Q1948061,Franz Anton Erich Moritz Steinla,Franz Anton Erich Moritz Steinla,Q1948061,German,1791.0,1858.0,1,4,Moritz Steinla,1791.0,1858.0,1791,1858,Kingdom of Hanover; Prince-Bishopric of Hildesheim,2.0,confirmed_qid
 wd:Q1948189,Moriz Jung,Moriz Jung,Q1948189,Austrian,1885.0,1915.0,1,63,Moriz Jung,1885.0,1915.0,1885,1915,Austria–Hungary,1.0,confirmed_qid
@@ -4544,7 +4544,7 @@ wd:Q19509449,Arlene Shechet,Arlene Shechet,Q19509449,American,1951.0,,1,4,Arlene
 wd:Q19513791,Theodore Wust,Theodore Wust,Q19513791,American,1853.0,1915.0,1,1,Théodore Wüst,1843.0,1915.0,1843,1915,,0.0,confirmed_qid_date_conflict
 wd:Q19514114,Pierre Eskrich,Pierre Eskrich,Q19514114,,1530.0,1590.0,1,9,Pierre Eskrich,1520.0,1590.0,1520,1590,Holy Roman Empire; Republic of Geneva,2.0,confirmed_qid_date_conflict
 wd:Q19517943,Giovanni Battista Lenardi,Giovanni Battista Lenardi; Giovanni Battista Leonardi,Q19517943,Italian,1656.0,1704.0,2,5,Giovanni Battista Lenardi,1656.0,1704.0,1656,1704,,0.0,confirmed_qid
-wd:Q19519635,Louise Neaderland,Louise Neaderland,Q19519635,American,1950.0,2050.0,1,1,Louise Odes Neaderland,1932.0,2022.0,1932,2022,United States,1.0,confirmed_qid_date_conflict
+wd:Q19519635,Louise Neaderland,Louise Neaderland,Q19519635,American,1950.0,,1,1,Louise Odes Neaderland,1932.0,2022.0,1932,2022,United States,1.0,confirmed_qid_date_conflict
 wd:Q19520420,Mary T. Smith,Mary T. Smith,Q19520420,American,1905.0,1995.0,1,2,Mary Tillman Smith,,1995.0,1904; 1905,1995,United States,1.0,confirmed_qid
 wd:Q1953028,Livio Agresti da Forlì,Livio Agresti da Forlì,Q1953028,Italian,1550.0,1580.0,1,3,Livio Agresti,1505.0,1579.0,1505,1579,,0.0,confirmed_qid_date_conflict
 wd:Q19543172,"Master of the Béguins, French or Flemish, active 1650–60 (possibly Abraham Willemsens, Flemish, active by 1627, died 1672)","Master of the Béguins, French or Flemish, active 1650–60 (possibly Abraham Willemsens, Flemish, active by 1627, died 1672)",Q19543172,"French, Flemish",1627.0,1672.0,1,1,Master of the Béguins,,,,,France,1.0,confirmed_qid
@@ -4584,7 +4584,7 @@ wd:Q19587243,Tiffany Studios,Tiffany Glass Company; Tiffany Studios,Q19587243,Am
 wd:Q1959143,Frans Wouters,Frans Wouters,Q1959143,Flemish,1612.0,1659.0,1,2,Frans Wouters,1612.0,1659.0,1612,1659,Habsburg Netherlands,1.0,confirmed_qid
 wd:Q195921,Gregorio Fernández,Gregorio Fernández,Q195921,Spanish,1576.0,1635.0,1,1,Gregorio Fernández,1576.0,1636.0,1576,1636,Spain,1.0,confirmed_qid
 wd:Q19592495,Kathy Grove,Kathy Grove,Q19592495,American,1948.0,,1,3,Kathy Grove,1948.0,,1948,,United States,1.0,confirmed_qid
-wd:Q19594072,Charles-Edouard Frére,Charles-Edouard Frére,Q19594072,French,,,0,2,Charles Edouard Frère,1837.0,1894.0,1837,1894,France,1.0,confirmed_qid
+wd:Q19594072,Charles-Edouard Frére,Charles-Edouard Frére,Q19594072,French,1837.0,1894.0,1,2,Charles Edouard Frère,1837.0,1894.0,1837,1894,France,1.0,confirmed_qid
 wd:Q19594545,Jeannette Leroy,Jeannette Leroy,Q19594545,French,1928.0,2020.0,1,2,Jeannette Leroy,1928.0,2020.0,1928,2020,France,1.0,confirmed_qid
 wd:Q19594595,Albert Rosenthal,Albert Rosenthal,Q19594595,American,1863.0,1939.0,1,4,Albert Rosenthal,1863.0,1939.0,1863,1939,United States,1.0,confirmed_qid
 wd:Q19595180,Raymond Breinin,Raymond Breinin,Q19595180,"American, born former Russian Empire, now Belarus",1910.0,2000.0,1,2,Raymond Breinin,,2000.0,1909; 1910,2000,Russian Soviet Federative Socialist Republic; United States,2.0,confirmed_qid
@@ -4722,7 +4722,7 @@ wd:Q19802958,Pierre Adrien Le Beau,Pierre Adrien Le Beau,Q19802958,French,1748.0
 wd:Q19802974,Lawrence Edward Kupferman,Lawrence Edward Kupferman,Q19802974,American,1909.0,1982.0,1,18,Lawrence Kupferman,1909.0,1982.0,1909,1982,United States,1.0,confirmed_qid
 wd:Q198097,Bada Shanren (Zhu Da),Bada Shanren (Zhu Da),Q198097,Chinese,1626.0,1705.0,1,8,Bada Shanren,1626.0,1705.0,1626,1705,Ming dynasty; Qing dynasty,2.0,confirmed_qid
 wd:Q19813221,Pieter van Everdingen,Pieter van Everdingen,Q19813221,Dutch,1653.0,1739.0,1,1,Pieter van Everdingen,1663.0,1739.0,1663,1739,,0.0,confirmed_qid_date_conflict
-wd:Q19818706,Irving Mansfield,Irving Mansfield,Q19818706,American,,,0,1,Irving Mansfield,1908.0,1988.0,1908,1988,United States,1.0,confirmed_qid
+wd:Q19818706,Irving Mansfield,Irving Mansfield,Q19818706,American,1908.0,1988.0,1,1,Irving Mansfield,1908.0,1988.0,1908,1988,United States,1.0,confirmed_qid
 wd:Q1982374,Pietro da Rimini,Pietro da Rimini,Q1982374,Italian,1324.0,1333.0,1,1,Pietro da Rimini,1280.0,1350.0,1280,1350,,0.0,confirmed_qid_date_conflict
 wd:Q1982670,Cesare Dandini,Cesare Dandini,Q1982670,Italian,1596.0,1657.0,1,4,Cesare Dandini,1596.0,1657.0,1596,1657,Grand Duchy of Tuscany,1.0,confirmed_qid
 wd:Q19827915,Michel Vincent Brandoin,Michel Vincent Brandoin,Q19827915,British,1733.0,1733.0,1,1,Michel-Vincent Brandoin,1733.0,1790.0,1733,1790,Switzerland,1.0,confirmed_qid_date_conflict
@@ -5420,7 +5420,7 @@ wd:Q21168862,"Henry Bryan Hall, Jr.","Henry Bryan Hall, Jr.",Q21168862,"American
 wd:Q21169166,Hippolyte-Auguste Collard,Hippolyte-Auguste Collard,Q21169166,French,1811.0,1887.0,1,6,Auguste Hippolyte Collard,1812.0,,1812,1887; 1893; 1895; 1897,France,1.0,confirmed_qid
 wd:Q21170107,Alfred Bendiner,Alfred Bendiner,Q21170107,American,1899.0,1964.0,1,1,Alfred Bendiner,1899.0,1964.0,1899,1964,United States,1.0,confirmed_qid
 wd:Q2117132,Albert Eugene Gallatin,Albert Eugene Gallatin,Q2117132,American,1881.0,1952.0,1,2,Albert Eugene Gallatin,1881.0,1952.0,1881,1952,United States,1.0,confirmed_qid
-wd:Q211731,Timothy Leary,Timothy Leary,Q211731,American,,,0,1,Timothy Leary,1920.0,1996.0,1920,1996,United States,1.0,confirmed_qid
+wd:Q211731,Timothy Leary,Timothy Leary,Q211731,American,1920.0,1996.0,1,1,Timothy Leary,1920.0,1996.0,1920,1996,United States,1.0,confirmed_qid
 wd:Q21175939,Johann Ladenspelder,Johann Ladenspelder,Q21175939,German,1512.0,1580.0,1,1,Johann Ladenspelder,1512.0,1561.0,1512,1561,Germany,1.0,confirmed_qid_date_conflict
 wd:Q211763,William Holman Hunt,William Holman Hunt,Q211763,British,1827.0,1910.0,1,38,William Holman Hunt,1827.0,1910.0,1827,1910,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q2117649,Theodore Edward Hook,Theodore Edward Hook,Q2117649,British,1788.0,1841.0,1,2,Theodore Hook,1788.0,1841.0,1788,1841,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -5715,7 +5715,7 @@ wd:Q21476656,Frederick William Branston,Frederick William Branston,Q21476656,Bri
 wd:Q214778,Johannes Molzahn,Johannes Molzahn,Q214778,German,1892.0,1965.0,1,2,Johannes Molzahn,1892.0,1965.0,1892,1965,Germany,1.0,confirmed_qid
 wd:Q21479888,Bumpei Usui,Bumpei Usui,Q21479888,"American, born Japan",1898.0,1994.0,1,2,Bumpei Usui,1898.0,1994.0,1898,1994,Empire of Japan; Japan,2.0,confirmed_qid
 wd:Q21479900,Cheryl Laemmle,Cheryl Laemmle,Q21479900,American,1947.0,,1,1,Cheryl Laemmle,1947.0,,1947,,United States,1.0,confirmed_qid
-wd:Q214800,Calvin Klein,Calvin Klein,Q214800,American,,,0,78,Calvin Klein,1942.0,,1942,,United States,1.0,confirmed_qid
+wd:Q214800,Calvin Klein,Calvin Klein,Q214800,American,1942.0,,1,78,Calvin Klein,1942.0,,1942,,United States,1.0,confirmed_qid
 wd:Q21480064,George Nick,George Nick,Q21480064,American,1927.0,2025.0,1,1,,1927.0,,1927,,United States,1.0,confirmed_qid
 wd:Q21481277,John O'Brien Inman,John O'Brien Inman,Q21481277,American,1828.0,1896.0,1,2,John O'Brien Inman,1828.0,1896.0,1828,1896,United States,1.0,confirmed_qid
 wd:Q21481321,Zoltan Sepeshy,Zoltan Sepeshy,Q21481321,American,1898.0,1974.0,1,1,Zoltan Sepeshy,1898.0,1974.0,1898,1974,Hungary,1.0,confirmed_qid
@@ -6432,7 +6432,7 @@ wd:Q22251653,Gertrud Preiswerk,Gertrud Preiswerk,Q22251653,German,1902.0,1994.0,
 wd:Q22251681,Won-Gi Sul,Won-Gi Sul,Q22251681,Korean,1951.0,,1,1,Won-Gi Sul,1951.0,,1951,,,0.0,confirmed_qid
 wd:Q22251695,Patricia Cunningham,Patricia Cunningham,Q22251695,American,1907.0,1984.0,1,3,,1907.0,1984.0,1907,1984,United States,1.0,confirmed_qid
 wd:Q2225576,Bryan Hunt,Bryan Hunt,Q2225576,American,1947.0,,1,1,Bryan Hunt,1947.0,,1947,,United States,1.0,confirmed_qid
-wd:Q2225596,Sasha Stone,Sasha Stone,Q2225596,,,,0,1,Sasha Stone,1895.0,1940.0,1895,1940,Russian Empire; Soviet Union,2.0,confirmed_qid
+wd:Q2225596,Sasha Stone,Sasha Stone,Q2225596,,1895.0,1940.0,1,1,Sasha Stone,1895.0,1940.0,1895,1940,Russian Empire; Soviet Union,2.0,confirmed_qid
 wd:Q2226717,Alfred Rudolf Waud,Alfred Rudolf Waud,Q2226717,"American, born England",1828.0,1891.0,1,9,Alfred Waud,1828.0,1891.0,1828,1891,United States,1.0,confirmed_qid
 wd:Q22275161,Tulio Diaz,Tulio Diaz,Q22275161,Venezuelan,1958.0,,1,6,Tulio Diaz,1958.0,,1958,,Venezuela,1.0,confirmed_qid
 wd:Q22275172,Jerome Carlin,Jerome Carlin,Q22275172,American,1927.0,2014.0,1,1,,1927.0,2014.0,1927,2014,United States,1.0,confirmed_qid
@@ -6486,7 +6486,7 @@ wd:Q2248538,Sir William Temple,Sir William Temple,Q2248538,British,1628.0,1699.0
 wd:Q22486832,Max Benirschke,Max Benirschke,Q22486832,Austrian,1880.0,1980.0,1,1,Max Benirschke,1880.0,1961.0,1880,1961,Austria,1.0,confirmed_qid_date_conflict
 wd:Q2248916,Tang Yin,Tang Yin,Q2248916,Chinese,1470.0,1524.0,1,16,,1470.0,1524.0,1470,1524,Ming dynasty,1.0,confirmed_qid
 wd:Q2251965,Ambrosius Bosschaert the Elder,Ambrosius Bosschaert the Elder,Q2251965,Dutch,1573.0,1621.0,1,1,Ambrosius Bosschaert II,1609.0,1645.0,1609,1645,Dutch Republic,1.0,confirmed_qid_date_conflict
-wd:Q2252,Buzz Aldrin,Buzz Aldrin,Q2252,American,,,0,7,Buzz Aldrin,1930.0,,1930,,United States,1.0,confirmed_qid
+wd:Q2252,Buzz Aldrin,Buzz Aldrin,Q2252,American,1930.0,,1,7,Buzz Aldrin,1930.0,,1930,,United States,1.0,confirmed_qid
 wd:Q2252008,Charles Rochussen,Charles Rochussen,Q2252008,French,1824.0,1894.0,1,2,Charles Rochussen,1814.0,1894.0,1814,1894,Kingdom of the Netherlands,1.0,confirmed_qid_date_conflict
 wd:Q2252502,Francesco da Sangallo,Francesco da Sangallo,Q2252502,Italian,1494.0,1576.0,1,6,Francesco da Sangallo,1494.0,1576.0,1494,1576,Italy,1.0,confirmed_qid
 wd:Q225283,Annie Leibovitz,Annie Leibovitz,Q225283,American,1949.0,,1,1,Annie Leibovitz,1949.0,,1949,,United States,1.0,confirmed_qid
@@ -6670,7 +6670,7 @@ wd:Q229455,Cindy Sherman,Cindy Sherman,Q229455,American,1954.0,,1,7,Cindy Sherma
 wd:Q2294631,Onorio Marinari,Onorio Marinari,Q2294631,Italian,1627.0,1715.0,1,3,Onorio Marinari,1627.0,1715.0,1627,1715,Grand Duchy of Tuscany,1.0,confirmed_qid
 wd:Q22947158,Carlo Nolli,Carlo Nolli,Q22947158,Italian,1724.0,1775.0,1,4,Carlo Nolli,1724.0,1770.0,1724,1770,,0.0,confirmed_qid_date_conflict
 wd:Q22947377,Donia Nachshen,Donia Nachshen,Q22947377,British,1903.0,1963.0,1,2,Donia Nachshen,1903.0,1987.0,1903,1987,United Kingdom,1.0,confirmed_qid_date_conflict
-wd:Q229507,Jayne Mansfield,Jayne Mansfield,Q229507,American,,,0,1,Jayne Mansfield,1933.0,1967.0,1933,1967,United States,1.0,confirmed_qid
+wd:Q229507,Jayne Mansfield,Jayne Mansfield,Q229507,American,1933.0,1967.0,1,1,Jayne Mansfield,1933.0,1967.0,1933,1967,United States,1.0,confirmed_qid
 wd:Q22954601,Adolphe Piot,Adolphe Piot,Q22954601,French,1850.0,1911.0,1,2,Adolphe Piot,1831.0,1910.0,1831,1910,France,1.0,confirmed_qid_date_conflict
 wd:Q2295535,Scarsellino (Ippolito Scarsella),Scarsellino (Ippolito Scarsella),Q2295535,Italian,1545.0,1620.0,1,1,Scarsellino,,1620.0,1550; 1551,1620,Italy,1.0,confirmed_qid
 wd:Q229556,Patricia Hearst,Patricia Hearst,Q229556,American,1954.0,,1,2,Patty Hearst,1954.0,,1954,,United States,1.0,confirmed_qid
@@ -6684,7 +6684,7 @@ wd:Q2297336,"Louis-Joseph de Lorraine, Duc de Guise","Louis-Joseph de Lorraine, 
 wd:Q2297965,Gerrit van Battem,Gerrit van Battem,Q2297965,Dutch,1636.0,1684.0,1,1,Gerrit Battem,1636.0,1684.0,1636,1684,Dutch Republic,1.0,confirmed_qid
 wd:Q22982012,Samuel Read,Samuel Read,Q22982012,British,1817.0,1883.0,1,2,Samuel Read,1815.0,1883.0,1815,1883,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q22994233,Eugène Dété,Eugène Dété,Q22994233,French,1848.0,1922.0,1,4,Eugène Dété,1848.0,1922.0,1848,1922,France,1.0,confirmed_qid
-wd:Q2299928,Tula Arms Factory,Tula Arms Factory,Q2299928,Russian,1712.0,2100.0,1,2,,,,,,,,qid_not_in_wikidata_file
+wd:Q2299928,Tula Arms Factory,Tula Arms Factory,Q2299928,Russian,1712.0,,1,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q23,George Washington,George Washington,Q23,American,1732.0,1799.0,1,220,George Washington,1732.0,1799.0,1732,1799,Kingdom of Great Britain; United States,2.0,confirmed_qid
 wd:Q23000537,Theodor von der Beek,Theodor von der Beek,Q23000537,German,1838.0,1921.0,1,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q23000682,Matthias Oesterreich,Matthias Oesterreich,Q23000682,German,1716.0,1778.0,1,31,Matthias Oesterreich,1716.0,1778.0,1716,1778,Germany,1.0,confirmed_qid
@@ -6753,7 +6753,7 @@ wd:Q231708,Edith Nesbit,Edith Nesbit,Q231708,British,1858.0,1924.0,1,3,Edith Nes
 wd:Q2317903,Massimo Vignelli,Massimo Vignelli,Q2317903,"American, born Italy",1931.0,2014.0,1,16,Massimo Vignelli,1931.0,2014.0,1931,2014,Italy; Kingdom of Italy; United States,3.0,confirmed_qid
 wd:Q231861,Berenice Abbott,Berenice Abbott,Q231861,American,1898.0,1991.0,1,463,Berenice Abbott,1898.0,1991.0,1898,1991,United States,1.0,confirmed_qid
 wd:Q231886,Aphra Behn,Aphra Behn,Q231886,British,1635.0,1689.0,1,1,Aphra Behn,1640.0,1689.0,1640,1689,Kingdom of England,1.0,confirmed_qid_date_conflict
-wd:Q2319886,Bonnie Parker,Bonnie Parker,Q2319886,American,,,0,1,,1910.0,1934.0,1910,1934,United States,1.0,confirmed_qid
+wd:Q2319886,Bonnie Parker,Bonnie Parker,Q2319886,American,1910.0,1934.0,1,1,,1910.0,1934.0,1910,1934,United States,1.0,confirmed_qid
 wd:Q23199053,Mariano Bovi,Mariano Bovi,Q23199053,Italian,1757.0,1813.0,1,9,Marino Bovi,1757.0,1813.0,1757,1813,,0.0,confirmed_qid
 wd:Q2320449,Gilles-Lambert Godecharle,Gilles-Lambert Godecharle,Q2320449,,1750.0,1835.0,1,1,Gilles-Lambert Godecharle,1750.0,1835.0,1750,1835,Belgium,1.0,confirmed_qid
 wd:Q232340,Edie Sedgwick,Edie Sedgwick,Q232340,American,1943.0,1971.0,1,1,Edie Sedgwick,1943.0,1971.0,1943,1971,United States,1.0,confirmed_qid
@@ -6778,7 +6778,7 @@ wd:Q2331827,Stanley Tigerman,Stanley Tigerman,Q2331827,American,1930.0,2019.0,1,
 wd:Q233207,Leonora Carrington,Leonora Carrington,Q233207,"Mexican, born England",1917.0,2011.0,1,7,Leonora Carrington,1917.0,2011.0,1917,2011,Mexico; United Kingdom,2.0,confirmed_qid
 wd:Q233265,Robert Browning,Robert Browning,Q233265,British,1812.0,1889.0,1,11,Robert Browning,1812.0,1889.0,1812,1889,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q2332695,Charles Ricketts,Charles Ricketts,Q2332695,British,1866.0,1931.0,1,25,Charles Ricketts,1866.0,1931.0,1866,1931,Switzerland,1.0,confirmed_qid
-wd:Q2335415,Cyril Connolly,Cyril Connolly,Q2335415,British,,,0,6,Cyril Connolly,1903.0,1974.0,1903,1974,United Kingdom,1.0,confirmed_qid
+wd:Q2335415,Cyril Connolly,Cyril Connolly,Q2335415,British,1903.0,1974.0,1,6,Cyril Connolly,1903.0,1974.0,1903,1974,United Kingdom,1.0,confirmed_qid
 wd:Q233644,Frances Folsom Cleveland Preston,Frances Folsom Cleveland Preston,Q233644,American,1864.0,1947.0,1,1,Frances Cleveland,1864.0,1947.0,1864,1947,United States,1.0,confirmed_qid
 wd:Q233648,Lady Bird Johnson,Lady Bird Johnson,Q233648,American,1912.0,2007.0,1,1,Lady Bird Johnson,1912.0,2007.0,1912,2007,United States,1.0,confirmed_qid
 wd:Q23380,Jean Auguste Dominique Ingres,Jean Auguste Dominique Ingres,Q23380,French,1780.0,1867.0,1,72,Jean-Auguste-Dominique Ingres,1780.0,1867.0,1780,1867,France,1.0,confirmed_qid
@@ -6817,7 +6817,7 @@ wd:Q2345205,Bernardo Castello,Bernardo Castello,Q2345205,Italian,1557.0,1629.0,1
 wd:Q2345434,Masuo Ikeda,Masuo Ikeda,Q2345434,Japanese,1934.0,1997.0,1,7,Masuo Ikeda,1934.0,1997.0,1934,1997,Empire of Japan; Japan,2.0,confirmed_qid
 wd:Q234570,Harriet Martineau,Harriet Martineau,Q234570,British,1802.0,1876.0,1,6,Harriet Martineau,1802.0,1876.0,1802,1876,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q234604,Betty Friedan,Betty Friedan,Q234604,American,1921.0,2006.0,1,7,Betty Friedan,1921.0,2006.0,1921,2006,United States,1.0,confirmed_qid
-wd:Q234608,Diane Arbus,Diane Arbus,Q234608,American,,,0,245,Diane Arbus,1923.0,1971.0,1923,1971,United States,1.0,confirmed_qid
+wd:Q234608,Diane Arbus,Diane Arbus,Q234608,American,1923.0,1971.0,1,245,Diane Arbus,1923.0,1971.0,1923,1971,United States,1.0,confirmed_qid
 wd:Q2346122,Hashiguchi Goyō,Hashiguchi Goyō,Q2346122,Japanese,1881.0,1921.0,1,5,Goyō Hashiguchi,1880.0,1921.0,1880,1921,Japan,1.0,confirmed_qid
 wd:Q2346257,Giacomo Brogi,Giacomo Brogi,Q2346257,Italian,1822.0,1881.0,1,1,Giacomo Brogi,1822.0,1881.0,1822,1881,Kingdom of Italy,1.0,confirmed_qid
 wd:Q234721,Djuna Barnes,Djuna Barnes,Q234721,American,1892.0,1982.0,1,1,Djuna Barnes,1892.0,1982.0,1892,1982,United States,1.0,confirmed_qid
@@ -7042,7 +7042,7 @@ wd:Q2418007,Theodor Mintrop,Theodor Mintrop,Q2418007,German,1814.0,1870.0,1,2,Th
 wd:Q241806,"Margaret Pole, Countess of Salisbury","Margaret Pole, Countess of Salisbury",Q241806,British,1473.0,1541.0,1,1,"Margaret Pole, Countess of Salisbury",1473.0,1541.0,1473,1541,Kingdom of England,1.0,confirmed_qid
 wd:Q2418563,Jacob Neeffs,Jacob Neeffs; Jacobus Neefs,Q2418563,Flemish,1610.0,1670.0,1,13,Jacob Neefs,1610.0,1660.0,1610,1660,Southern Netherlands,1.0,confirmed_qid_date_conflict
 wd:Q2418689,Theodore Spicer-Simson,Theodore Spicer-Simson,Q2418689,British,1871.0,1959.0,1,2,Theodore Spicer-Simson,1871.0,1959.0,1871,1959,United Kingdom; United States,2.0,confirmed_qid
-wd:Q241903,Jacqueline Susann,Jacqueline Susann,Q241903,American,,,0,1,Jacqueline Susann,1918.0,1974.0,1918,1974,United States,1.0,confirmed_qid
+wd:Q241903,Jacqueline Susann,Jacqueline Susann,Q241903,American,1918.0,1974.0,1,1,Jacqueline Susann,1918.0,1974.0,1918,1974,United States,1.0,confirmed_qid
 wd:Q2419460,Lucas de Heere,Lucas de Heere,Q2419460,Netherlandish,1534.0,1584.0,1,2,Lucas de Heere,1534.0,1584.0,1534,1584,Spanish Netherlands,1.0,confirmed_qid
 wd:Q2419717,Raymond Mason,Raymond Mason,Q2419717,British,1922.0,2010.0,1,10,Raymond Mason,1922.0,2010.0,1922,2010,France; United Kingdom,2.0,confirmed_qid
 wd:Q2419774,Doug Aitken,Doug Aitken,Q2419774,American,1968.0,,1,2,Doug Aitken,1968.0,,1968,,United States,1.0,confirmed_qid
@@ -7191,7 +7191,7 @@ wd:Q24937935,Pig Painter,Pig Painter,Q24937935,,,,0,5,Pig Painter,,,,,,0.0,confi
 wd:Q24946032,Johann Twenger,Johann Twenger,Q24946032,German,1543.0,1603.0,1,1,Johann Twenger,1543.0,1603.0,1543,1603,Holy Roman Empire,1.0,confirmed_qid
 wd:Q24950781,Ernest Nister,Ernest Nister,Q24950781,German,1842.0,1909.0,1,21,Ernest Nister,1842.0,1909.0,1842,1909,,0.0,confirmed_qid
 wd:Q24954428,Nicolas Gribelin (the Younger?),Nicolas Gribelin (the Younger?),Q24954428,French,1637.0,1719.0,1,1,Nicolas Gribelin,1637.0,1719.0,1637,1719,France,1.0,confirmed_qid
-wd:Q24966599,Adolf Benca,Adolf Benca,Q24966599,American,1959.0,,1,1,Adolf Benca,1959.0,,1959,,United States,1.0,confirmed_qid
+wd:Q24966599,Adolf Benca,Adolf Benca,Q24966599,American,1959.0,2013.0,1,1,Adolf Benca,1959.0,,1959,,United States,1.0,confirmed_qid
 wd:Q24971336,Giovanni Antonio Tagliente,Giovanni Antonio Tagliente,Q24971336,Italian,1465.0,1528.0,1,55,Giovanni Antonio Tagliente,1450.0,1528.0,1450,1528,,0.0,confirmed_qid_date_conflict
 wd:Q24994160,Francisco Copello,Francisco Copello,Q24994160,Chilean,1938.0,2006.0,1,1,Francisco Copello,1938.0,2006.0,1938,2006,Chile,1.0,confirmed_qid
 wd:Q2500195,Urban Janke,Urban Janke,Q2500195,Austrian,1887.0,1914.0,1,17,Urban Janke,1887.0,1915.0,1887,1915,,0.0,confirmed_qid
@@ -7550,7 +7550,7 @@ wd:Q2633293,Pierre Du Ryer,Pierre Du Ryer,Q2633293,French,1606.0,1658.0,1,1,Pier
 wd:Q2634269,Vivienne Tam,Vivienne Tam,Q2634269,American,1957.0,,1,7,Vivienne Tam,1957.0,,1957,,United States,1.0,confirmed_qid
 wd:Q2634884,Theodorus van Hoytema,Theodorus van Hoytema,Q2634884,Dutch,1863.0,1917.0,1,12,Theo van Hoytema,1863.0,1917.0,1863,1917,Kingdom of the Netherlands,1.0,confirmed_qid
 wd:Q263569,Joseph Anton Koch,Joseph Anton Koch,Q263569,Austrian,1768.0,1839.0,1,8,Joseph Anton Koch,1768.0,1839.0,1768,1839,Germany,1.0,confirmed_qid
-wd:Q2635799,Tazio Secchiaroli,Tazio Secchiaroli,Q2635799,Italian,,,0,1,Tazio Secchiaroli,1925.0,1998.0,1925,1998,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q2635799,Tazio Secchiaroli,Tazio Secchiaroli,Q2635799,Italian,1925.0,1998.0,1,1,Tazio Secchiaroli,1925.0,1998.0,1925,1998,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q2636085,Al Hansen,Al Hansen,Q2636085,American,1927.0,1995.0,1,1,Al Hansen,1927.0,1995.0,1927,1995,United States,1.0,confirmed_qid
 wd:Q2636828,Alan Shields,Alan Shields,Q2636828,American,1944.0,2005.0,1,5,,1944.0,2005.0,1944,2005,United States,1.0,confirmed_qid
 wd:Q263693,Charles-Edouard Delort,Charles-Edouard Delort,Q263693,French,1841.0,1895.0,1,3,Charles Édouard Delort,1841.0,1895.0,1841,1895,France,1.0,confirmed_qid
@@ -7612,7 +7612,7 @@ wd:Q2660980,Bernhard Jobin,Bernhard Jobin,Q2660980,Swiss,1535.0,1597.0,1,98,Bern
 wd:Q2661005,Haim Gouri,Haim Gouri,Q2661005,Israeli,1923.0,2018.0,1,1,Haim Gouri,1923.0,2018.0,1923,2018,Israel; Mandatory Palestine,2.0,confirmed_qid
 wd:Q2661041,Ike no Taiga,Ike no Taiga; Ike no Taiga 池大雅,Q2661041,Japanese,1723.0,1776.0,1,29,Ike no Taiga,1723.0,1776.0,1723,1776,Japan,1.0,confirmed_qid
 wd:Q2661131,James Stuart,James Stuart,Q2661131,British,1713.0,1788.0,1,4,James Stuart,1713.0,1788.0,1713,1788,Kingdom of Great Britain; United Kingdom,2.0,confirmed_qid
-wd:Q2662098,Ibrahim El-Salahi,Ibrahim El-Salahi,Q2662098,Sudanese,,,0,1,Ibrahim El-Salahi,1930.0,,1930,,Sudan,1.0,confirmed_qid
+wd:Q2662098,Ibrahim El-Salahi,Ibrahim El-Salahi,Q2662098,Sudanese,1930.0,,1,1,Ibrahim El-Salahi,1930.0,,1930,,Sudan,1.0,confirmed_qid
 wd:Q2662652,John Downman,John Downman,Q2662652,"British, Welsh",1749.0,1824.0,1,19,John Downman,1749.0,1824.0,1749,1824,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q266337,Jean Desmarets de Saint-Sorlin,Jean Desmarets de Saint-Sorlin,Q266337,French,1595.0,1676.0,1,97,Jean Desmarets,1595.0,1676.0,1595,1676,France,1.0,confirmed_qid
 wd:Q2665475,Jing Hao,Jing Hao,Q2665475,Chinese,900.0,960.0,1,1,Jing Hao,855.0,915.0,855,915,Later Liang dynasty; Tang dynasty,2.0,confirmed_qid_date_conflict
@@ -7734,7 +7734,7 @@ wd:Q2714765,Geertruydt Roghman,Geertruydt Roghman,Q2714765,Dutch,1625.0,1657.0,1
 wd:Q271484,Marguerite Gérard,Marguerite Gérard,Q271484,French,1761.0,1837.0,1,5,Marguerite Gérard,1761.0,1837.0,1761,1837,France,1.0,confirmed_qid
 wd:Q2715131,Niccolò dell' Arca,Niccolò dell' Arca,Q2715131,Italian,1435.0,1494.0,1,1,Niccolò dell'Arca,1435.0,1494.0,1435,1494,Italy,1.0,confirmed_qid
 wd:Q271543,Effie Millais,Effie Millais,Q271543,British,1828.0,1897.0,1,2,Effie Gray,1828.0,1897.0,1828,1897,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q271551,Shulamith Firestone,Shulamith Firestone,Q271551,"American, born Canada",,,0,4,Shulamith Firestone,1945.0,2012.0,1945,2012,Canada,1.0,confirmed_qid
+wd:Q271551,Shulamith Firestone,Shulamith Firestone,Q271551,"American, born Canada",1945.0,2012.0,1,4,Shulamith Firestone,1945.0,2012.0,1945,2012,Canada,1.0,confirmed_qid
 wd:Q271651,Michel Eugène Chevreul,Michel Eugène Chevreul,Q271651,French,1786.0,1889.0,1,2,Michel Eugène Chevreul,1786.0,1889.0,1786,1889,France,1.0,confirmed_qid
 wd:Q2716659,Marcello Venusti,Marcello Venusti,Q2716659,Italian,1507.0,1579.0,1,3,Marcello Venusti,1513.0,1579.0,1513,1579,,0.0,confirmed_qid_date_conflict
 wd:Q271676,Charles Le Brun,Charles Le Brun; Charles Lebrun,Q271676,French,1619.0,1690.0,1,98,Charles Le Brun,1619.0,1690.0,1619,1690,France,1.0,confirmed_qid
@@ -7756,7 +7756,7 @@ wd:Q2723190,Edward Hicks,Edward Hicks,Q2723190,American,1780.0,1849.0,1,2,Edward
 wd:Q272438,Diane von Furstenberg,Diane von Furstenberg,Q272438,American,1946.0,,1,5,Diane von Fürstenberg,1946.0,,1946,,Belgium; United States,2.0,confirmed_qid
 wd:Q272441,Alejandra Pizarnik,Alejandra Pizarnik,Q272441,Argentine,1936.0,1972.0,1,1,Alejandra Pizarnik,1936.0,1972.0,1936,1972,Argentina,1.0,confirmed_qid
 wd:Q27244579,Gabriel Harrison,Gabriel Harrison,Q27244579,American,1818.0,1902.0,1,9,Gabriel Harrison,1818.0,1902.0,1818,1902,United States,1.0,confirmed_qid
-wd:Q272504,Marcus Garvey,Marcus Garvey,Q272504,Jamaican,,,0,1,Marcus Garvey,1887.0,1940.0,1887,1940,Colony of Jamaica,1.0,confirmed_qid
+wd:Q272504,Marcus Garvey,Marcus Garvey,Q272504,Jamaican,1887.0,1940.0,1,1,Marcus Garvey,1887.0,1940.0,1887,1940,Colony of Jamaica,1.0,confirmed_qid
 wd:Q2725591,Jan Muller,Jan Muller,Q2725591,Netherlandish,1571.0,1628.0,1,77,Jan Harmensz. Muller,1571.0,1628.0,1571,1628,Dutch Republic,1.0,confirmed_qid
 wd:Q272566,Aubrey Vincent Beardsley,Aubrey Vincent Beardsley,Q272566,British,1872.0,1898.0,1,82,Aubrey Beardsley,1872.0,1898.0,1872,1898,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q272572,Fanny Cerrito,Fanny Cerrito,Q272572,Italian,1817.0,1909.0,1,1,Fanny Cerrito,1817.0,1909.0,1817,1909,Kingdom of Italy,1.0,confirmed_qid
@@ -7820,7 +7820,7 @@ wd:Q2745340,Henri L. Bouchard,Henri L. Bouchard,Q2745340,French,1875.0,1960.0,1,
 wd:Q2746002,Sōami,Sōami,Q2746002,Japanese,1485.0,1525.0,1,4,Sōami,,1525.0,1455; 1485,1525,Japan,1.0,confirmed_qid
 wd:Q274604,Susan Meiselas,Susan Meiselas,Q274604,American,1948.0,,1,61,Susan Meiselas,1948.0,,1948,,United States,1.0,confirmed_qid
 wd:Q2746134,Jean Henri Naderman,Jean Henri Naderman,Q2746134,German,1734.0,1799.0,1,1,Jean Henri Naderman,1734.0,1799.0,1734,1799,France,1.0,confirmed_qid
-wd:Q274620,Hattie Carnegie,Hattie Carnegie,Q274620,"American, born Austria",1889.0,,1,19,Hattie Carnegie,1886.0,1956.0,1886,1956,United States,1.0,confirmed_qid_date_conflict
+wd:Q274620,Hattie Carnegie,Hattie Carnegie,Q274620,"American, born Austria",1889.0,1956.0,1,19,Hattie Carnegie,1886.0,1956.0,1886,1956,United States,1.0,confirmed_qid_date_conflict
 wd:Q274627,Anna Jameson,Anna Jameson,Q274627,British,1794.0,1860.0,1,2,Anna Brownell Jameson,1794.0,1860.0,1794,1860,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q27468340,Pietro Ermini,Pietro Ermini,Q27468340,Italian,1774.0,1850.0,1,6,Pietro Ermini,1774.0,1850.0,1774,1850,,0.0,confirmed_qid
 wd:Q2746927,Sacheverell Sitwell,Sacheverell Sitwell,Q2746927,British,1897.0,1988.0,1,1,Sacheverell Sitwell,1897.0,1988.0,1897,1988,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -7830,7 +7830,7 @@ wd:Q2747930,Giuseppe Mazzuoli,Giuseppe Mazzuoli,Q2747930,Italian,1644.0,1725.0,1
 wd:Q274890,Hermine David,Hermine David,Q274890,French,1886.0,1970.0,1,3,Hermine David,1886.0,1970.0,1886,1970,France,1.0,confirmed_qid
 wd:Q274901,Carolus-Duran (Charles-Auguste-Emile Durant),Carolus-Duran (Charles-Auguste-Emile Durant),Q274901,French,1837.0,1917.0,1,5,Carolus-Duran,1837.0,1917.0,1837,1917,France,1.0,confirmed_qid
 wd:Q2749018,Auguste Mestral,Auguste Mestral,Q2749018,French,1812.0,1884.0,1,5,Auguste Mestral,1812.0,1884.0,1812,1884,France,1.0,confirmed_qid
-wd:Q2749082,Lord & Taylor,Lord & Taylor,Q2749082,American,1826.0,2050.0,1,54,,,,,,,,qid_not_in_wikidata_file
+wd:Q2749082,Lord & Taylor,Lord & Taylor,Q2749082,American,1826.0,,1,54,,,,,,,,qid_not_in_wikidata_file
 wd:Q274909,Emile Bayard,Emile Bayard,Q274909,French,1837.0,1891.0,1,5,Émile Bayard,1837.0,1891.0,1837,1891,France,1.0,confirmed_qid
 wd:Q27493842,Santi Pacini,Santi Pacini,Q27493842,Italian,1735.0,1790.0,1,4,Sante Pacini,1735.0,1800.0,1735,1800,Grand Duchy of Tuscany,1.0,confirmed_qid_date_conflict
 wd:Q27493848,Giovanni Antonio Faldoni,Giovanni Antonio Faldoni,Q27493848,Italian,1690.0,1770.0,1,39,Giovanni Antonio Faldoni,1689.0,1770.0,1689,1770,Republic of Venice,1.0,confirmed_qid
@@ -8252,7 +8252,7 @@ wd:Q287934,Spinello Aretino (Spinello di Luca Spinelli),Spinello Aretino (Spinel
 wd:Q28793807,Dominik Kindermann,Dominik Kindermann,Q28793807,Austrian,1739.0,1817.0,1,1,Dominik Kindermann,1739.0,1817.0,1739,1817,,0.0,confirmed_qid
 wd:Q28794028,Armand Coussens,Armand Coussens,Q28794028,French,1881.0,1935.0,1,7,Armand Coussens,1881.0,1935.0,1881,1935,France,1.0,confirmed_qid
 wd:Q2880018,Baiōken Eishun,Baiōken Eishun,Q2880018,Japanese,1710.0,1730.0,1,1,Baiōken Eishun,1750.0,1760.0,1750,1760,Japan,1.0,confirmed_qid_date_conflict
-wd:Q288029,Oscar de la Renta,Oscar de la Renta,Q288029,"American, born Dominican Republic",,2014.0,0,75,Óscar de la Renta,1932.0,2014.0,1932,2014,Dominican Republic; Spain; United States,3.0,confirmed_qid
+wd:Q288029,Oscar de la Renta,Oscar de la Renta,Q288029,"American, born Dominican Republic",1932.0,2014.0,1,75,Óscar de la Renta,1932.0,2014.0,1932,2014,Dominican Republic; Spain; United States,3.0,confirmed_qid
 wd:Q28803468,Amédée Joyau,Amédée Joyau,Q28803468,French,1871.0,1913.0,1,1,Amédée Joyau,1872.0,1913.0,1872,1913,France,1.0,confirmed_qid
 wd:Q28805575,Ebenezer Coker,Ebenezer Coker,Q28805575,,1683.0,1783.0,1,2,Ebenezer Coker,,1783.0,,1783,,0.0,confirmed_qid
 wd:Q2880651,Baldassare Aloisi Galanini,Baldassare Aloisi Galanini,Q2880651,Italian,1577.0,1638.0,1,2,Baldassare Aloisi,1577.0,1638.0,1577,1638,,0.0,confirmed_qid
@@ -8293,7 +8293,7 @@ wd:Q2886111,Bartolomeo di Tommaso,Bartolomeo di Tommaso,Q2886111,Italian,1425.0,
 wd:Q28863158,José Spreafico,José Spreafico,Q28863158,,1833.0,1880.0,1,3,José Spreafico,,,1831; 1833,1878; 1880,Spain,1.0,confirmed_qid
 wd:Q28865177,Elizabeth Colomba,Elizabeth Colomba,Q28865177,French,1976.0,,1,1,Elizabeth Colomba,1976.0,,1976,,France,1.0,confirmed_qid
 wd:Q28869312,James Denmark,James Denmark,Q28869312,American,1936.0,,1,1,James Denmark,1936.0,,1936,,United States,1.0,confirmed_qid
-wd:Q28870403,Luigi Frullini,Luigi Frullini,Q28870403,Italian,,,0,1,Luigi Frullini,1839.0,1897.0,1839,1897,Kingdom of Italy,1.0,confirmed_qid
+wd:Q28870403,Luigi Frullini,Luigi Frullini,Q28870403,Italian,1839.0,1897.0,1,1,Luigi Frullini,1839.0,1897.0,1839,1897,Kingdom of Italy,1.0,confirmed_qid
 wd:Q28871305,Hayward Louis Oubré Jr.,Hayward Louis Oubré Jr.,Q28871305,American,1916.0,2006.0,1,4,Hayward Oubre,1916.0,2006.0,1916,2006,United States,1.0,confirmed_qid
 wd:Q28871762,Elsa Rady,Elsa Rady,Q28871762,American,1943.0,2011.0,1,2,Elsa Rady,1943.0,2011.0,1943,2011,United States,1.0,confirmed_qid
 wd:Q28873481,Hugo Allard,Hugo Allard,Q28873481,Dutch,1620.0,1684.0,1,2,Huyck Allart,,1684.0,1620; 1625; 1627,1684,,0.0,confirmed_qid
@@ -8624,7 +8624,7 @@ wd:Q2986883,François André Michaux,François André Michaux,Q2986883,French,17
 wd:Q298703,e. e. cummings,e. e. cummings,Q298703,American,1894.0,1962.0,1,75,E. E. Cummings,1894.0,1962.0,1894,1962,United States,1.0,confirmed_qid
 wd:Q29876903,Hin Bredendieck,Hin Bredendieck,Q29876903,"American, born Germany",1904.0,1985.0,1,1,Hin Bredendieck,1904.0,1995.0,1904,1995,Germany,1.0,confirmed_qid_date_conflict
 wd:Q29876996,Julia Ann Fitch,Julia Ann Fitch,Q29876996,American,1792.0,1818.0,1,1,,1793.0,1818.0,1793,1818,United States,1.0,confirmed_qid
-wd:Q2988131,John Alexander McClernand,John Alexander McClernand,Q2988131,American,,,0,2,John Alexander McClernand,1812.0,1900.0,1812,1900,United States,1.0,confirmed_qid
+wd:Q2988131,John Alexander McClernand,John Alexander McClernand,Q2988131,American,1812.0,1900.0,1,2,John Alexander McClernand,1812.0,1900.0,1812,1900,United States,1.0,confirmed_qid
 wd:Q29891528,Pierre Jacques Gaultier,Pierre Jacques Gaultier,Q29891528,French,1700.0,1800.0,1,2,Pierre Jacques Gaultier,,,,,France,1.0,confirmed_qid
 wd:Q298920,Charles M. Schulz,Charles M. Schulz,Q298920,American,1922.0,2000.0,1,1,Charles M. Schulz,1922.0,2000.0,1922,2000,United States,1.0,confirmed_qid
 wd:Q2990693,Peter Blume,Peter Blume,Q2990693,"American, born former Russian Empire, now Belarus",1906.0,1992.0,1,11,Peter Blume,1906.0,1992.0,1906,1992,United States,1.0,confirmed_qid
@@ -9011,7 +9011,7 @@ wd:Q3093916,Gabriel Perrelle,Gabriel Perelle; Gabriel Perrelle,Q3093916,French,1
 wd:Q3093930,Gabriel Revel,Gabriel Revel,Q3093930,French,1642.0,1712.0,1,1,Gabriel Revel,1643.0,1712.0,1643,1712,France,1.0,confirmed_qid
 wd:Q3094033,Gabriel de Saint-Aubin,Gabriel de Saint-Aubin,Q3094033,French,1724.0,1780.0,1,44,Gabriel de Saint-Aubin,1724.0,1780.0,1724,1780,France,1.0,confirmed_qid
 wd:Q3094266,Gaetano Bianchi,Gaetano Bianchi,Q3094266,Italian,1708.0,1745.0,1,2,Gaetano Bianchi,1819.0,1892.0,1819,1892,Kingdom of Italy,1.0,confirmed_qid_date_conflict
-wd:Q3095193,Gant Perrin,Gant Perrin,Q3095193,French,1850.0,2099.0,1,1,,,,,,,,qid_not_in_wikidata_file
+wd:Q3095193,Gant Perrin,Gant Perrin,Q3095193,French,1850.0,,1,1,,,,,,,,qid_not_in_wikidata_file
 wd:Q3095226,Gao Cen,Gao Cen,Q3095226,Chinese,1643.0,1682.0,1,1,Gao Cen,1621.0,1691.0,1621,1691,Ming dynasty; Qing dynasty,2.0,confirmed_qid_date_conflict
 wd:Q3095236,Gao Kegong,Gao Kegong,Q3095236,Chinese,1248.0,1310.0,1,2,Gao Kegong,1248.0,1310.0,1248,1310,Yuan dynasty,1.0,confirmed_qid
 wd:Q309618,Giorgio Morandi,Giorgio Morandi,Q309618,Italian,1890.0,1964.0,1,22,Giorgio Morandi,1890.0,1964.0,1890,1964,Italy; Kingdom of Italy,2.0,confirmed_qid
@@ -9030,7 +9030,7 @@ wd:Q3100107,Hipolyte Lecomte,Hipolyte Lecomte,Q3100107,French,1781.0,1857.0,1,5,
 wd:Q3100174,Wu Wei,Wu Wei,Q3100174,Chinese,1459.0,1508.0,1,1,Wu Wei,1459.0,1508.0,1459,1508,Ming dynasty,1.0,confirmed_qid
 wd:Q310025,Théodore Rousseau,Théodore Rousseau,Q310025,French,1812.0,1867.0,1,25,Théodore Rousseau,1812.0,1867.0,1812,1867,France,1.0,confirmed_qid
 wd:Q3100658,Geneviève Halévy,Geneviève Halévy,Q3100658,French,1849.0,1926.0,1,1,Geneviève Halévy,1849.0,1926.0,1849,1926,France,1.0,confirmed_qid
-wd:Q310111,Christopher Isherwood,Christopher Isherwood,Q310111,"British, American (naturalized)",,,0,3,Christopher Isherwood,1904.0,1986.0,1904,1986,United Kingdom; United States,2.0,confirmed_qid
+wd:Q310111,Christopher Isherwood,Christopher Isherwood,Q310111,"British, American (naturalized)",1904.0,1986.0,1,3,Christopher Isherwood,1904.0,1986.0,1904,1986,United Kingdom; United States,2.0,confirmed_qid
 wd:Q3101395,George Arnald,George Arnald,Q3101395,British,1763.0,1841.0,1,1,George Arnald,1763.0,1841.0,1763,1841,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q3101498,George Esten Cooke,George Esten Cooke,Q3101498,American,1793.0,1849.0,1,1,George Cooke,1793.0,1849.0,1793,1849,United States,1.0,confirmed_qid
 wd:Q3101586,George French Angas,George French Angas,Q3101586,British,1822.0,1886.0,1,3,George French Angas,1822.0,1886.0,1822,1886,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -9470,7 +9470,7 @@ wd:Q31687908,Jean Joseph Chamant,Jean Joseph Chamant,Q31687908,French,1699.0,176
 wd:Q316906,Philippe Starck,Philippe Starck,Q316906,French,1949.0,,1,9,Philippe Starck,1949.0,,1949,,France,1.0,confirmed_qid
 wd:Q3169184,Jean-Pierre Defrance,Jean-Pierre Defrance,Q3169184,,1694.0,1768.0,1,4,Jean-Pierre Defrance,1694.0,1768.0,1694,1768,France,1.0,confirmed_qid
 wd:Q3169774,Jean Pierre Sudré,Jean Pierre Sudré,Q3169774,French,1783.0,1866.0,1,1,Jean-Pierre Sudré,1783.0,1866.0,1783,1866,France,1.0,confirmed_qid
-wd:Q316997,Anderson Cooper,Anderson Cooper,Q316997,American,,,0,1,Anderson Cooper,1967.0,,1967,,United States,1.0,confirmed_qid
+wd:Q316997,Anderson Cooper,Anderson Cooper,Q316997,American,1967.0,,1,1,Anderson Cooper,1967.0,,1967,,United States,1.0,confirmed_qid
 wd:Q3170050,Jean Thomas Thibault,Jean Thomas Thibault,Q3170050,French,1757.0,1826.0,1,4,Jean-Thomas Thibault,1757.0,1826.0,1757,1826,France,1.0,confirmed_qid
 wd:Q3170062,Jean Urbain Guérin,Jean Urbain Guérin,Q3170062,French,1761.0,1836.0,1,24,Jean-Urbain Guérin,1761.0,1836.0,1761,1836,France,1.0,confirmed_qid
 wd:Q3170330,Jean-Alfred-Gérard Seguin,Jean-Alfred-Gérard Seguin,Q3170330,French,1805.0,1875.0,1,5,Jean Alfred Gérard-Séguin,,,1804; 1805,1872; 1875,France,1.0,confirmed_qid
@@ -9642,10 +9642,10 @@ wd:Q3192793,Kano Tanshin (Morimasa),Kano Tanshin (Morimasa),Q3192793,Japanese,16
 wd:Q3192796,Kano Yasunobu,Kano Yasunobu,Q3192796,Japanese,1614.0,1685.0,1,4,Kanō Yasunobu,1614.0,1685.0,1614,1685,Japan,1.0,confirmed_qid
 wd:Q3192797,Kano Tsunenobu,Kano Tsunenobu,Q3192797,Japanese,1636.0,1713.0,1,12,Kanō Tsunenobu,1636.0,1713.0,1636,1713,Japan,1.0,confirmed_qid
 wd:Q319331,Josiah Wedgwood,Josiah Wedgwood; Wedgwood,Q319331,British,1730.0,1795.0,1,122,Josiah Wedgwood,1730.0,1795.0,1730,1795,Kingdom of Great Britain,1.0,confirmed_qid
-wd:Q319344,Abercrombie and Fitch Co.,Abercrombie and Fitch Co.,Q319344,American,1892.0,2050.0,1,29,,,,,,,,qid_not_in_wikidata_file
+wd:Q319344,Abercrombie and Fitch Co.,Abercrombie and Fitch Co.,Q319344,American,1892.0,,1,29,,,,,,,,qid_not_in_wikidata_file
 wd:Q319350,Enzo Mari,Enzo Mari,Q319350,Italian,1932.0,2020.0,1,8,Enzo Mari,1932.0,2020.0,1932,2020,Italy,1.0,confirmed_qid
 wd:Q3193919,Tamako Kataoka,Tamako Kataoka,Q3193919,Japanese,1905.0,2008.0,1,1,Tamako Kataoka,1905.0,2008.0,1905,2008,Empire of Japan; Japan,2.0,confirmed_qid
-wd:Q3194117,Kati Horna,Kati Horna,Q3194117,Hungarian,,,0,2,Kati Horna,1912.0,2000.0,1912,2000,Hungary; Mexico,2.0,confirmed_qid
+wd:Q3194117,Kati Horna,Kati Horna,Q3194117,Hungarian,1912.0,2000.0,1,2,Kati Horna,1912.0,2000.0,1912,2000,Hungary; Mexico,2.0,confirmed_qid
 wd:Q3194229,Katsukawa Shun'ei 勝川春英,Katsukawa Shun'ei; Katsukawa Shun'ei 勝川春英,Q3194229,Japanese,1762.0,1819.0,1,86,Katsukawa Shun'ei,1762.0,1819.0,1762,1819,Japan,1.0,confirmed_qid
 wd:Q3194330,Kawai Gyokudō,Kawai Gyokudō,Q3194330,Japanese,1873.0,1957.0,1,1,Kawai Gyokudō,1873.0,1957.0,1873,1957,Empire of Japan; Japan,2.0,confirmed_qid
 wd:Q3194966,Kem Weber,Kem Weber,Q3194966,"American, born Germany",1889.0,1963.0,1,5,Kem Weber,1889.0,1963.0,1889,1963,Germany,1.0,confirmed_qid
@@ -9753,7 +9753,7 @@ wd:Q323632,Francois Philippe Charpentier,Francois Philippe Charpentier,Q323632,F
 wd:Q323650,Louis Benjamin Francoeur,Louis Benjamin Francoeur,Q323650,French,1773.0,1849.0,1,1,Louis-Benjamin Francoeur,1773.0,1849.0,1773,1849,France,1.0,confirmed_qid
 wd:Q3237291,Lewis Foreman Day,Lewis Foreman Day,Q3237291,British,1845.0,1910.0,1,1,Lewis Foreman Day,1845.0,1910.0,1845,1910,,0.0,confirmed_qid
 wd:Q3237555,Li Liufang,Li Liufang,Q3237555,Chinese,1575.0,1629.0,1,2,Li Liufang,1575.0,1629.0,1575,1629,Ming dynasty,1.0,confirmed_qid
-wd:Q3237793,Liberty & Co.,Liberty & Co.,Q3237793,British,1875.0,2050.0,1,63,,,,,,,,qid_not_in_wikidata_file
+wd:Q3237793,Liberty & Co.,Liberty & Co.,Q3237793,British,1875.0,,1,63,,,,,,,,qid_not_in_wikidata_file
 wd:Q323785,Thomas Rickman,Thomas Rickman,Q323785,British,1776.0,1841.0,1,4,Thomas Rickman,1776.0,1841.0,1776,1841,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q323843,Cornelis Galle II,Cornelis Galle II,Q323843,Flemish,1615.0,1678.0,1,25,Cornelis Galle the Younger,1615.0,1678.0,1615,1678,Southern Netherlands,1.0,confirmed_qid
 wd:Q323854,John Rogers Herbert,John Rogers Herbert,Q323854,British,1810.0,1890.0,1,3,John Rogers Herbert,1810.0,1890.0,1810,1890,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -9795,7 +9795,7 @@ wd:Q325325,Bertram Goodhue,Bertram Goodhue,Q325325,American,1869.0,1924.0,1,6,Be
 wd:Q325338,Louis-Hector Leroux,Louis-Hector Leroux,Q325338,French,1829.0,1900.0,1,1,Louis Hector Leroux,1829.0,1900.0,1829,1900,France,1.0,confirmed_qid
 wd:Q325339,Leonhard Beck,Leonhard Beck,Q325339,German,1480.0,1542.0,1,10,Leonhard Beck,,1542.0,1475; 1480,1542,Germany,1.0,confirmed_qid
 wd:Q325354,René Boyvin,René Boyvin,Q325354,French,1525.0,1598.0,1,161,René Boyvin,1525.0,,1525,1580; 1598,France,1.0,confirmed_qid
-wd:Q325377,Malcolm McLaren,Malcolm McLaren,Q325377,British,,,0,167,Malcolm McLaren,1946.0,2010.0,1946,2010,United Kingdom,1.0,confirmed_qid
+wd:Q325377,Malcolm McLaren,Malcolm McLaren,Q325377,British,1946.0,2010.0,1,167,Malcolm McLaren,1946.0,2010.0,1946,2010,United Kingdom,1.0,confirmed_qid
 wd:Q325438,Noël-Marie-Paymal Lerebours,Noël-Marie-Paymal Lerebours,Q325438,French,1807.0,1873.0,1,3,Noël Paymal Lerebours,1807.0,1873.0,1807,1873,France,1.0,confirmed_qid
 wd:Q325503,Raúl Anguiano,Raúl Anguiano,Q325503,Mexican,1915.0,2006.0,1,16,Raúl Anguiano,1915.0,2006.0,1915,2006,Mexico,1.0,confirmed_qid
 wd:Q325568,Dennis Miller Bunker,Dennis Miller Bunker,Q325568,American,1861.0,1890.0,1,1,Dennis Miller Bunker,1861.0,1890.0,1861,1890,United States,1.0,confirmed_qid
@@ -9877,7 +9877,7 @@ wd:Q3266370,Luigi Ademollo,Luigi Ademollo,Q3266370,Italian,1764.0,1849.0,1,1,Lui
 wd:Q3266727,Luis Jiménez,Luis Jiménez,Q3266727,American,1940.0,2006.0,1,1,Luis Jiménez,1940.0,2006.0,1940,2006,United States,1.0,confirmed_qid
 wd:Q3267623,Luo Zhichuan,Luo Zhichuan,Q3267623,Chinese,1290.0,1340.0,1,1,Luo Zhichuan,1350.0,,1350,,China,1.0,confirmed_qid_date_conflict
 wd:Q3269422,Léon-Emmanuel-Joseph-Simon de Laborde,Léon-Emmanuel-Joseph-Simon de Laborde,Q3269422,French,1807.0,1869.0,1,1,Léon de Laborde,1807.0,1869.0,1807,1869,France,1.0,confirmed_qid
-wd:Q3269582,Lynne Cohen,Lynne Cohen,Q3269582,Canadian,1944.0,,1,1,Lynne Cohen,1944.0,2014.0,1944,2014,Canada; United States,2.0,confirmed_qid
+wd:Q3269582,Lynne Cohen,Lynne Cohen,Q3269582,Canadian,1944.0,2014.0,1,1,Lynne Cohen,1944.0,2014.0,1944,2014,Canada; United States,2.0,confirmed_qid
 wd:Q3270462,François Joseph Léo Drouyn,François Joseph Léo Drouyn,Q3270462,French,1816.0,1896.0,1,1,Léo Drouyn,1816.0,1896.0,1816,1896,France,1.0,confirmed_qid
 wd:Q327049,Douglas William Jerrold,Douglas William Jerrold,Q327049,British,1803.0,1857.0,1,3,Douglas William Jerrold,1803.0,1857.0,1803,1857,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q3270706,Léon Barillot,Léon Barillot,Q3270706,French,1844.0,1929.0,1,2,Léon Barillot,1844.0,1929.0,1844,1929,France,1.0,confirmed_qid
@@ -9936,9 +9936,9 @@ wd:Q3286189,Arthur Devis,Arthur Devis,Q3286189,British,1712.0,1787.0,1,1,Arthur 
 wd:Q328645,Robert Bechtle,Robert Alan Bechtle; Robert Bechtle,Q328645,American,1932.0,2020.0,1,3,Robert Bechtle,1932.0,2020.0,1932,2020,United States,1.0,confirmed_qid
 wd:Q328688,Bernhard von Breydenbach,Bernhard von Breydenbach,Q328688,German,1440.0,1497.0,1,2,Bernhard von Breydenbach,1440.0,1497.0,1440,1497,,0.0,confirmed_qid
 wd:Q3287039,Vincennes Manufactory,Vincennes Manufactory,Q3287039,French,1740.0,1756.0,1,44,,,,,,,,qid_not_in_wikidata_file
-wd:Q3287048,Savonnerie Manufactory,Savonnerie Manufactory,Q3287048,,1626.0,2050.0,1,23,,,,,,,,qid_not_in_wikidata_file
+wd:Q3287048,Savonnerie Manufactory,Savonnerie Manufactory,Q3287048,,1626.0,,1,23,,,,,,,,qid_not_in_wikidata_file
 wd:Q328705,William Henry Bartlett,William Henry Bartlett,Q328705,British,1809.0,1854.0,1,54,William Henry Bartlett,1809.0,1854.0,1809,1854,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
-wd:Q3287825,Marc Bohan,Marc Bohan,Q3287825,French,,2023.0,0,128,Marc Bohan,1926.0,2023.0,1926,2023,France,1.0,confirmed_qid
+wd:Q3287825,Marc Bohan,Marc Bohan,Q3287825,French,1926.0,2023.0,1,128,Marc Bohan,1926.0,2023.0,1926,2023,France,1.0,confirmed_qid
 wd:Q3287924,Marc Dautry,Marc Dautry,Q3287924,French,1930.0,2008.0,1,1,Marc Dautry,1930.0,2008.0,1930,2008,France,1.0,confirmed_qid
 wd:Q328796,Nasir Khusrau,Nasir Khusrau,Q328796,,1003.0,1066.0,1,1,Nasir Khusraw,1004.0,1088.0,1004,1088,Ghaznavid Empire; Seljuk Empire,2.0,confirmed_qid_date_conflict
 wd:Q3288556,Marc'Antonio Chiarini,Marc'Antonio Chiarini,Q3288556,Italian,1652.0,1730.0,1,3,Marcantonio Chiarini,1652.0,1730.0,1652,1730,,0.0,confirmed_qid
@@ -10498,7 +10498,7 @@ wd:Q349417,Adam Friedrich von Löwenfinck,Adam Friedrich von Löwenfinck,Q349417
 wd:Q34943,Claudius Ptolemaeus,Claudius Ptolemaeus,Q34943,Greek,95.0,175.0,1,2,Ptolemy,100.0,170.0,100,170,Ancient Rome,1.0,confirmed_qid_date_conflict
 wd:Q349522,Martino Longhi Il Vecchio,Martino Longhi Il Vecchio,Q349522,Italian,1534.0,1591.0,1,2,Martino Longhi the Elder,1534.0,1591.0,1534,1591,Papal States,1.0,confirmed_qid
 wd:Q3495525,Vladimir Kompanek,Vladimir Kompanek,Q3495525,Czechoslovakian,1927.0,2011.0,1,1,Vladimír Kompánek,1927.0,2011.0,1927,2011,Czechoslovakia; Slovakia,2.0,confirmed_qid
-wd:Q3495664,Jeremiah Gurney,Jeremiah Gurney,Q3495664,American,1812.0,,1,14,Jeremiah Gurney,1812.0,1895.0,1812,1895,United States,1.0,confirmed_qid
+wd:Q3495664,Jeremiah Gurney,Jeremiah Gurney,Q3495664,American,1812.0,1895.0,1,14,Jeremiah Gurney,1812.0,1895.0,1812,1895,United States,1.0,confirmed_qid
 wd:Q3495973,William Notman,William Notman,Q3495973,"Canadian, born Scotland",1826.0,1891.0,1,12,William Notman,1826.0,1891.0,1826,1891,Canada; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q3496023,John K. Hillers,John K. Hillers,Q3496023,"American, born Germany",1843.0,1925.0,1,7,John Karl Hillers,1843.0,1925.0,1843,1925,United States,1.0,confirmed_qid
 wd:Q3496041,Thomas Keith,Thomas Keith,Q3496041,"British, Scottish",1827.0,1895.0,1,1,Thomas Keith,1827.0,1895.0,1827,1895,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -10576,11 +10576,11 @@ wd:Q3526504,Théodore Valerio,Théodore Valerio,Q3526504,French,1819.0,1879.0,1,
 wd:Q3526615,Théophile Chauvel,Theophile-Narcisse Chauval; Théophile Chauvel,Q3526615,French,1831.0,1909.0,1,6,Théophile-Narcisse Chauvel,1831.0,1909.0,1831,1909,France,1.0,confirmed_qid
 wd:Q3526691,Jules-Théophile Schuler,Jules-Théophile Schuler,Q3526691,French,1821.0,1878.0,1,1,Théophile Schuler,1821.0,1878.0,1821,1878,France; German Empire,2.0,confirmed_qid
 wd:Q352725,Richard Brinsley Sheridan,Richard Brinsley Sheridan,Q352725,Irish,1751.0,1816.0,1,54,Richard Brinsley Sheridan,1751.0,1816.0,1751,1816,Kingdom of Ireland,1.0,confirmed_qid
-wd:Q3527967,Ti-Grace Atkinson,Ti-Grace Atkinson,Q3527967,American,,,0,11,Ti-Grace Atkinson,1938.0,,1938,,United States,1.0,confirmed_qid
+wd:Q3527967,Ti-Grace Atkinson,Ti-Grace Atkinson,Q3527967,American,1938.0,,1,11,Ti-Grace Atkinson,1938.0,,1938,,United States,1.0,confirmed_qid
 wd:Q352864,Pieter Lastman,Pieter Lastman,Q352864,Dutch,1583.0,1633.0,1,4,Pieter Lastman,1583.0,1633.0,1583,1633,Dutch Republic,1.0,confirmed_qid
 wd:Q352870,Joe Rosenthal,Joe Rosenthal,Q352870,American,1911.0,2006.0,1,1,Joe Rosenthal,1911.0,2006.0,1911,2006,United States,1.0,confirmed_qid
 wd:Q352937,Pieter de Jode II,Pieter de Jode II,Q352937,Flemish,1606.0,1674.0,1,76,Pieter de Jode II,1606.0,,1606,1674; 1694,Habsburg Netherlands,1.0,confirmed_qid
-wd:Q352963,James Agee,James Agee,Q352963,American,,,0,26,James Agee,1909.0,1955.0,1909,1955,United States,1.0,confirmed_qid
+wd:Q352963,James Agee,James Agee,Q352963,American,1909.0,1955.0,1,26,James Agee,1909.0,1955.0,1909,1955,United States,1.0,confirmed_qid
 wd:Q353008,Alexei Kondratievich Savrasov,Alexei Kondratievich Savrasov,Q353008,Russian,1830.0,1897.0,1,1,Alexei Savrasov,1830.0,1897.0,1830,1897,Russian Empire,1.0,confirmed_qid
 wd:Q3530268,Todd Oldham,Todd Oldham,Q3530268,American,1961.0,,1,61,Todd Oldham,1961.0,,1961,,United States,1.0,confirmed_qid
 wd:Q3530288,Todd Webb,Todd Webb,Q3530288,American,1905.0,2000.0,1,5,Todd Webb,1905.0,2000.0,1905,2000,United States,1.0,confirmed_qid
@@ -10699,7 +10699,7 @@ wd:Q3579854,François-Edouard Zier,François-Edouard Zier,Q3579854,French,1856.0
 wd:Q3579869,Edouard-Joseph Goerg,Edouard-Joseph Goerg,Q3579869,French,1893.0,1969.0,1,2,Édouard Goerg,1893.0,1969.0,1893,1969,France,1.0,confirmed_qid
 wd:Q3579937,Edouard Lièvre,Edouard Lièvre,Q3579937,French,1829.0,1886.0,1,2,Édouard Lièvre,1828.0,1886.0,1828,1886,France,1.0,confirmed_qid
 wd:Q3579977,Edouard-Alexandre Odier,Edouard-Alexandre Odier,Q3579977,French,1800.0,1887.0,1,2,Édouard Alexandre Odier,1800.0,1887.0,1800,1887,France,1.0,confirmed_qid
-wd:Q3580020,Edouard Roditi,Edouard Roditi,Q3580020,French,,,0,1,Edouard Roditi,1910.0,1992.0,1910,1992,France,1.0,confirmed_qid
+wd:Q3580020,Edouard Roditi,Edouard Roditi,Q3580020,French,1910.0,1992.0,1,1,Edouard Roditi,1910.0,1992.0,1910,1992,France,1.0,confirmed_qid
 wd:Q3580048,Edouard Traviès,Edouard Traviès,Q3580048,French,1809.0,1865.0,1,2,Édouard Traviès,1809.0,1876.0,1809,1876,France,1.0,confirmed_qid_date_conflict
 wd:Q35803143,Lala Rukh,Lala Rukh,Q35803143,Pakistani,1948.0,2017.0,1,9,Lala Rukh,1948.0,2017.0,1948,2017,Pakistan,1.0,confirmed_qid
 wd:Q358147,Francesco Albani,Francesco Albani,Q358147,Italian,1578.0,1660.0,1,89,Francesco Albani,1578.0,1660.0,1578,1660,Papal States,1.0,confirmed_qid
@@ -10770,7 +10770,7 @@ wd:Q3610506,Antonio Frasconi,Antonio Frasconi,Q3610506,Uruguayan-American,1919.0
 wd:Q3611041,Philippe Caffieri,Philippe Caffieri,Q3611041,Italian,1634.0,1716.0,1,5,Philippe Caffieri,1634.0,1716.0,1634,1716,Kingdom of France,1.0,confirmed_qid
 wd:Q361106,Charles Addams,Charles Addams,Q361106,American,1912.0,1988.0,1,11,Charles Addams,1912.0,1988.0,1912,1988,United States,1.0,confirmed_qid
 wd:Q3611295,L. Alcopley,L. Alcopley,Q3611295,"American, born Germany",1910.0,1992.0,1,1,Alfred L. Copley,1910.0,1992.0,1910,1992,United States,1.0,confirmed_qid
-wd:Q3611358,Alfredo Camisa,Alfredo Camisa,Q3611358,Italian,,,0,4,Alfredo Camisa,1927.0,2007.0,1927,2007,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q3611358,Alfredo Camisa,Alfredo Camisa,Q3611358,Italian,1927.0,2007.0,1,4,Alfredo Camisa,1927.0,2007.0,1927,2007,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q3611689,Alice Christiana Gertrude Meynell,Alice Christiana Gertrude Meynell,Q3611689,British,1847.0,1922.0,1,2,Alice Meynell,1847.0,1922.0,1847,1922,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q361174,Tōshūsai Sharaku,Tōshūsai Sharaku,Q361174,Japanese,1794.0,1795.0,1,44,Sharaku,,1801.0,,1801,Japan,1.0,confirmed_qid_date_conflict
 wd:Q3613865,Ambrosius Francken I,Ambrosius Francken I,Q3613865,Flemish,1544.0,1618.0,1,43,Ambrosius Francken I,1540.0,1618.0,1540,1618,Southern Netherlands,1.0,confirmed_qid_date_conflict
@@ -10845,9 +10845,9 @@ wd:Q365544,Adolph Tidemand,Adolph Tidemand,Q365544,Norwegian,1814.0,1876.0,1,1,A
 wd:Q3655863,Vladimir Mikhailovich Konashevich,Vladimir Mikhailovich Konashevich,Q3655863,Russian,1888.0,1963.0,1,2,Vladimir Konashevich,1888.0,1963.0,1888,1963,Russian Empire; Soviet Union,2.0,confirmed_qid
 wd:Q3656063,"James Basire, the elder","James Basire, the elder",Q3656063,British,1730.0,1802.0,1,42,James Basire,1730.0,1802.0,1730,1802,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q365637,Robert Polidori,Robert Polidori,Q365637,French and Canadian,1951.0,,1,5,Robert Polidori,1951.0,,1951,,Canada,1.0,confirmed_qid
-wd:Q365650,Allan Pinkerton,Allan Pinkerton,Q365650,"American, born Scotland",,,0,2,Allan Pinkerton,1819.0,1884.0,1819,1884,United Kingdom of Great Britain and Ireland; United States,2.0,confirmed_qid
+wd:Q365650,Allan Pinkerton,Allan Pinkerton,Q365650,"American, born Scotland",1819.0,1884.0,1,2,Allan Pinkerton,1819.0,1884.0,1819,1884,United Kingdom of Great Britain and Ireland; United States,2.0,confirmed_qid
 wd:Q365656,Adolphe Appian,Adolphe Appian,Q365656,French,1818.0,1898.0,1,17,Adolphe Appian,1818.0,1898.0,1818,1898,France,1.0,confirmed_qid
-wd:Q3656806,Capezio Inc.,Capezio Inc.,Q3656806,American,1887.0,2050.0,1,22,,,,,,,,qid_not_in_wikidata_file
+wd:Q3656806,Capezio Inc.,Capezio Inc.,Q3656806,American,1887.0,,1,22,,,,,,,,qid_not_in_wikidata_file
 wd:Q365682,Gordon Parks,Gordon Parks,Q365682,American,1912.0,2006.0,1,1,Gordon Parks,1912.0,2006.0,1912,2006,United States,1.0,confirmed_qid
 wd:Q365683,Adolphe Braun,Adolphe Braun,Q365683,French,1811.0,1877.0,1,40,Adolphe Braun,1812.0,1877.0,1812,1877,France,1.0,confirmed_qid
 wd:Q365691,Olafur Eliasson,Olafur Eliasson,Q365691,Danish-Icelandic,1967.0,,1,4,Ólafur Elíasson,1967.0,,1967,,Germany; Iceland; Kingdom of Denmark,3.0,confirmed_qid
@@ -10855,7 +10855,7 @@ wd:Q365704,Adolphe Dallemagne,Adolphe Dallemagne,Q365704,French,1811.0,1882.0,1,
 wd:Q3657264,Dominicus Custos,Dominicus Custos,Q3657264,German,1550.0,1612.0,1,37,Dominicus Custos,1560.0,,1560,1612; 1615,Southern Netherlands,1.0,confirmed_qid_date_conflict
 wd:Q3658533,Charles Cornelisz. de Hooch,Charles Cornelisz. de Hooch,Q3658533,Dutch,1600.0,1638.0,1,2,Charles Cornelisz. de Hooch,1577.0,1638.0,1577,1638,Dutch Republic,1.0,confirmed_qid_date_conflict
 wd:Q365874,Adolphe-Léon Willette,Adolphe-Léon Willette,Q365874,French,1857.0,1926.0,1,13,,1857.0,1926.0,1857,1926,France,1.0,confirmed_qid
-wd:Q365911,Adolf de Meyer,Adolf de Meyer,Q365911,"American, born France",,,0,94,Adolph de Meyer,1868.0,1946.0,1868,1946,France; Germany,2.0,confirmed_qid
+wd:Q365911,Adolf de Meyer,Adolf de Meyer,Q365911,"American, born France",1868.0,1946.0,1,94,Adolph de Meyer,1868.0,1946.0,1868,1946,France; Germany,2.0,confirmed_qid
 wd:Q3659440,Carlo Giuliano,Carlo Giuliano,Q3659440,Italian,1831.0,1895.0,1,7,Carlo Giuliano,1831.0,1895.0,1831,1895,Kingdom of Italy,1.0,confirmed_qid
 wd:Q365955,Hallgrimur Helgason,Hallgrimur Helgason,Q365955,Icelandic,,,0,1,Hallgrímur Helgason,1959.0,,1959,,Iceland,1.0,confirmed_qid
 wd:Q3659757,Carlo Raimondi,Carlo Raimondi,Q3659757,Italian,1809.0,1883.0,1,53,Carlo Raimondi,1809.0,1883.0,1809,1883,Kingdom of Italy,1.0,confirmed_qid
@@ -11159,7 +11159,7 @@ wd:Q3785739,Tato,Tato,Q3785739,Italian,1896.0,1974.0,1,1,Tato,1896.0,1974.0,1896
 wd:Q37861312,Charles-Frédéric Henriet,Charles-Frédéric Henriet,Q37861312,French,1826.0,1918.0,1,1,Frédéric Henriet,1826.0,1918.0,1826,1918,France,1.0,confirmed_qid
 wd:Q37870060,Adolphe Gusman,Adolphe Gusman,Q37870060,French,1821.0,1905.0,1,9,Adolphe Gusman,1821.0,1905.0,1821,1905,France,1.0,confirmed_qid
 wd:Q3787393,Hubertus Quellinus,Hubertus Quellinus,Q3787393,Dutch,1619.0,1688.0,1,2,Hubertus Quellinus,1619.0,1687.0,1619,1687,Southern Netherlands,1.0,confirmed_qid
-wd:Q378757,Carlo Mollino,Carlo Mollino,Q378757,Italian,,,0,4,Carlo Mollino,1905.0,1973.0,1905,1973,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q378757,Carlo Mollino,Carlo Mollino,Q378757,Italian,1905.0,1973.0,1,4,Carlo Mollino,1905.0,1973.0,1905,1973,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q378783,Alonso Cano,Alonso Cano,Q378783,Spanish,1601.0,1667.0,1,11,Alonso Cano,1601.0,1667.0,1601,1667,Spain,1.0,confirmed_qid
 wd:Q378800,Jean Clouet,Jean Clouet,Q378800,French,1516.0,1541.0,1,2,Jean Clouet,1480.0,1541.0,1480,1541,France,1.0,confirmed_qid_date_conflict
 wd:Q37884391,Pierre Mariette,Pierre Mariette,Q37884391,French,1596.0,1657.0,1,215,Pierre Mariette I,,1657.0,1569; 1595; 1596,1657,France,1.0,confirmed_qid
@@ -11248,7 +11248,7 @@ wd:Q3810163,José (Josep) Granyer,José (Josep) Granyer,Q3810163,Spanish,1899.0,
 wd:Q3810216,Joseph Heintz the Younger,Joseph Heintz the Younger,Q3810216,German,1600.0,1678.0,1,2,Joseph Heintz the Younger,1600.0,1678.0,1600,1678,Germany,1.0,confirmed_qid
 wd:Q3810276,Joseph Szabo,Joseph Szabo,Q3810276,American,1944.0,,1,1,Joseph Szabo,1944.0,,1944,,United States,1.0,confirmed_qid
 wd:Q381031,Sidney Nolan,Sidney Nolan,Q381031,Australian,1917.0,1992.0,1,1,Sidney Nolan,1917.0,1992.0,1917,1992,Australia,1.0,confirmed_qid
-wd:Q381088,Cristobal Balenciaga,Cristobal Balenciaga,Q381088,Spanish,,,0,457,Cristóbal Balenciaga,1895.0,1972.0,1895,1972,Spain,1.0,confirmed_qid
+wd:Q381088,Cristobal Balenciaga,Cristobal Balenciaga,Q381088,Spanish,1895.0,1972.0,1,457,Cristóbal Balenciaga,1895.0,1972.0,1895,1972,Spain,1.0,confirmed_qid
 wd:Q38112254,Raoul Hague,Raoul Hague,Q38112254,"American, born Turkey",1904.0,1993.0,1,1,,,1993.0,1904; 1905,1993,United States,1.0,confirmed_qid
 wd:Q381128,Benjamin Vulliamy,Benjamin Vulliamy,Q381128,British,1747.0,1811.0,1,2,Benjamin Vulliamy,1747.0,1811.0,1747,1811,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q38120604,Jeremias Wachsmuth,Jeremias Wachsmuth,Q38120604,German,1712.0,1771.0,1,84,Jeremias Wachsmuth,,,1711; 1712,1771; 1779,Germany,1.0,confirmed_qid
@@ -11293,7 +11293,7 @@ wd:Q382206,Affecter,Affecter,Q382206,,,,0,6,Affecter,-550.0,,-550,,,0.0,confirme
 wd:Q3822204,Sebastián de Herrera-Barnuevo,Sebastián de Herrera-Barnuevo,Q3822204,Spanish,1619.0,1671.0,1,3,Sebastián Herrera Barnuevo,1619.0,1671.0,1619,1671,Spain,1.0,confirmed_qid
 wd:Q3822910,Wenceslao Ayguals de Izco,Wenceslao Ayguals de Izco,Q3822910,Spanish,1801.0,1873.0,1,1,Wenceslao Ayguals de Izco,1801.0,1873.0,1801,1873,Spain,1.0,confirmed_qid
 wd:Q38229136,Jacob Louys,Jacob Louys,Q38229136,Dutch,1595.0,1673.0,1,6,Jacob Lois,1595.0,,1595,1644; 1655,,0.0,confirmed_qid
-wd:Q382329,Jacques-Henri Lartigue,Jacques-Henri Lartigue,Q382329,French,,,0,5,Jacques-Henri Lartigue,1894.0,1986.0,1894,1986,France,1.0,confirmed_qid
+wd:Q382329,Jacques-Henri Lartigue,Jacques-Henri Lartigue,Q382329,French,1894.0,1986.0,1,5,Jacques-Henri Lartigue,1894.0,1986.0,1894,1986,France,1.0,confirmed_qid
 wd:Q3824,Etienne Barthélemy Garnier,Etienne Barthélemy Garnier,Q3824,French,1759.0,1849.0,1,1,Etienne-Barthélémy Garnier,1759.0,1849.0,1759,1849,France,1.0,confirmed_qid
 wd:Q3824268,Master of Pedret,Master of Pedret,Q3824268,Spanish,1100.0,1199.0,1,1,Master of Pedret,1050.0,1199.0,1050,1199,,0.0,confirmed_qid_date_conflict
 wd:Q38253671,Jean-Baptiste-Raphael-Urbain Massard,Jean-Baptiste-Raphael-Urbain Massard,Q38253671,French,1775.0,1843.0,1,2,Jean-Baptiste-Raphaël-Urbain Massard,1775.0,1843.0,1775,1843,France,1.0,confirmed_qid
@@ -11347,7 +11347,7 @@ wd:Q384703,Musō Soseki,Musō Soseki; Musō Soseki 夢窓疎石,Q384703,Japanese
 wd:Q3847222,Maria Cosway,Maria Cosway,Q3847222,British,1759.0,1838.0,1,23,Maria Louisa Catherine Cecilia Cosway,1760.0,1838.0,1760,1838,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q3847408,Maria Maddalena Morelli,Maria Maddalena Morelli,Q3847408,Italian,1727.0,1800.0,1,2,Maria Maddalena Morelli,1727.0,1800.0,1727,1800,Grand Duchy of Tuscany,1.0,confirmed_qid
 wd:Q3848497,Mario De Biasi,Mario De Biasi,Q3848497,Italian,1923.0,2013.0,1,11,Mario De Biasi,1923.0,2013.0,1923,2013,Italy; Kingdom of Italy,2.0,confirmed_qid
-wd:Q3848603,Mario Gabinio,Mario Gabinio,Q3848603,Italian,,,0,1,Mario Gabinio,1871.0,1938.0,1871,1938,Kingdom of Italy,1.0,confirmed_qid
+wd:Q3848603,Mario Gabinio,Mario Gabinio,Q3848603,Italian,1871.0,1938.0,1,1,Mario Gabinio,1871.0,1938.0,1871,1938,Kingdom of Italy,1.0,confirmed_qid
 wd:Q3850027,Sir Martin Archer Shee,Sir Martin Archer Shee,Q3850027,Irish,1769.0,1850.0,1,6,Martin Archer Shee,1769.0,1850.0,1769,1850,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q3850232,Martino Bassi,Martino Bassi,Q3850232,Italian,1550.0,1600.0,1,2,Martino Bassi,1542.0,1591.0,1542,1591,Italy,1.0,confirmed_qid_date_conflict
 wd:Q3850246,Martino Ferrabosco,Martino Ferrabosco,Q3850246,Italian,17.0,17.0,1,2,Martino Ferrabosco,,1623.0,,1623,,0.0,confirmed_qid_date_conflict
@@ -11703,7 +11703,7 @@ wd:Q42313855,Louis Pauquet,Louis Pauquet,Q42313855,French,1759.0,1824.0,1,9,Loui
 wd:Q42313862,Francesco Putinati,Francesco Putinati,Q42313862,Italian,1770.0,1848.0,1,1,Francesco Puttinati,1775.0,1848.0,1775,1848,Austrian Empire,1.0,confirmed_qid_date_conflict
 wd:Q4231486,Placido Costanzi,Placido Costanzi,Q4231486,Italian,1702.0,1759.0,1,3,Placido Costanzi,1702.0,1759.0,1702,1759,,0.0,confirmed_qid
 wd:Q42315098,William Earle Williams,William Earle Williams,Q42315098,American,1950.0,,1,2,,1950.0,,1950,,United States,1.0,confirmed_qid
-wd:Q42315105,Ken Heyman,Ken Heyman,Q42315105,American,1930.0,,1,4,Ken Heyman,1930.0,2019.0,1930,2019,United States,1.0,confirmed_qid
+wd:Q42315105,Ken Heyman,Ken Heyman,Q42315105,American,1930.0,2019.0,1,4,Ken Heyman,1930.0,2019.0,1930,2019,United States,1.0,confirmed_qid
 wd:Q42315127,Rollie McKenna,Rollie McKenna,Q42315127,American,1918.0,2003.0,1,2,Rollie McKenna,1918.0,2003.0,1918,2003,United States,1.0,confirmed_qid
 wd:Q42315139,Dorothea Kehaya,Dorothea Kehaya,Q42315139,American,1925.0,2020.0,1,3,,1925.0,2020.0,1925,2020,United States,1.0,confirmed_qid
 wd:Q42315142,Tanya Marcuse,Tanya Marcuse,Q42315142,American,1964.0,,1,7,,1964.0,,1964,,United States,1.0,confirmed_qid
@@ -11711,7 +11711,7 @@ wd:Q42315143,Susan Unterberg,Susan Unterberg,Q42315143,American,1941.0,,1,5,Susa
 wd:Q42315175,N. Jay Jaffee,N. Jay Jaffee,Q42315175,American,1921.0,1999.0,1,4,,1921.0,1999.0,1921,1999,United States,1.0,confirmed_qid
 wd:Q42315181,Benn Mitchell,Benn Mitchell,Q42315181,American,1926.0,,1,2,Benn Mitchell,1926.0,,1926,,United States,1.0,confirmed_qid
 wd:Q42315195,J. S. Cartier,J. S. Cartier,Q42315195,American,1932.0,,1,1,J. S. Cartier,1932.0,,1932,,United States,1.0,confirmed_qid
-wd:Q42315234,Sandra Weiner,Sandra Weiner,Q42315234,American,1921.0,,1,1,Sandra Weiner,1921.0,2014.0,1921,2014,United States,1.0,confirmed_qid
+wd:Q42315234,Sandra Weiner,Sandra Weiner,Q42315234,American,1921.0,2014.0,1,1,Sandra Weiner,1921.0,2014.0,1921,2014,United States,1.0,confirmed_qid
 wd:Q42315253,Walter Silver,Walter Silver,Q42315253,American,1921.0,,1,2,,1923.0,1998.0,1923,1998,United States,1.0,confirmed_qid
 wd:Q42315270,Thurman Rotan,Thurman Rotan,Q42315270,American,1903.0,1991.0,1,4,Thurman Rotan,1903.0,1991.0,1903,1991,United States,1.0,confirmed_qid
 wd:Q42320058,Dr. Mike Robinson,Dr. Mike Robinson,Q42320058,Canadian,1961.0,,1,4,Mike Robinson,1961.0,,1961,,,0.0,confirmed_qid
@@ -12055,7 +12055,7 @@ wd:Q4392744,Stanislas Rejchan,Stanislas Rejchan,Q4392744,French,1858.0,1919.0,1,
 wd:Q439339,Mu'an Xingtao (Mokuan Shōtō),Mu'an Xingtao (Mokuan Shōtō),Q439339,Chinese,1611.0,1684.0,1,7,Mu'an,1611.0,1684.0,1611,1684,Ming dynasty; Qing dynasty,2.0,confirmed_qid
 wd:Q439439,Johann König,Johann König,Q439439,German,1586.0,1642.0,1,1,Johann König,1586.0,1642.0,1586,1642,Germany,1.0,confirmed_qid
 wd:Q4394452,Ethel Reed,Ethel Reed,Q4394452,American,1874.0,1900.0,1,22,Ethel Reed,,1912.0,1874; 1876,1912,United States,1.0,confirmed_qid_date_conflict
-wd:Q4394856,Emil Rittershausen,Emil Rittershausen,Q4394856,German,,,0,1,Emil Rittershausen,1852.0,1927.0,1852,1927,,0.0,confirmed_qid
+wd:Q4394856,Emil Rittershausen,Emil Rittershausen,Q4394856,German,1852.0,1927.0,1,1,Emil Rittershausen,1852.0,1927.0,1852,1927,,0.0,confirmed_qid
 wd:Q4394991,Matthew Ritchie,Matthew Ritchie,Q4394991,British,1964.0,,1,2,Matthew Ritchie,1964.0,,1964,,United Kingdom,1.0,confirmed_qid
 wd:Q4395029,Jules Richomme,Jules Richomme,Q4395029,French,1818.0,1903.0,1,1,Jules Richomme,1818.0,1903.0,1818,1903,France,1.0,confirmed_qid
 wd:Q4395132,Boardman Robinson,Boardman Robinson,Q4395132,"American, born Canada",1876.0,1952.0,1,17,Boardman Robinson,1876.0,1952.0,1876,1952,Canada,1.0,confirmed_qid
@@ -12294,7 +12294,7 @@ wd:Q454912,"Francisco de Herrera, the Elder","Francisco de Herrera, the Elder",Q
 wd:Q454927,Kenzo Takada,Kenzo Takada,Q454927,Japanese,1939.0,2020.0,1,13,Kenzō Takada,1939.0,2020.0,1939,2020,France; Japan,2.0,confirmed_qid
 wd:Q454945,Charles Willson Peale,Charles Willson Peale,Q454945,American,1741.0,1827.0,1,71,Charles Willson Peale,1741.0,1827.0,1741,1827,United States,1.0,confirmed_qid
 wd:Q45500628,Zhao Kexiong,Zhao Kexiong,Q45500628,Chinese,1100.0,1150.0,1,1,Zhao Kexiong,,,,,Song dynasty,1.0,confirmed_qid
-wd:Q455070,Lothar Baumgarten,Lothar Baumgarten,Q455070,German,1944.0,,1,18,Lothar Baumgarten,1944.0,2018.0,1944,2018,Germany; United States,2.0,confirmed_qid
+wd:Q455070,Lothar Baumgarten,Lothar Baumgarten,Q455070,German,1944.0,2018.0,1,18,Lothar Baumgarten,1944.0,2018.0,1944,2018,Germany; United States,2.0,confirmed_qid
 wd:Q455115,Otto Piene,Otto Piene,Q455115,German,1928.0,2014.0,1,3,Otto Piene,1928.0,2014.0,1928,2014,Germany,1.0,confirmed_qid
 wd:Q45512023,Li Yu,Li Yu,Q45512023,,1611.0,1680.0,1,1,Li Yu,,712.0,,712,Tang dynasty,1.0,confirmed_qid_date_conflict
 wd:Q455133,George Catlin,George Catlin,Q455133,,1796.0,1872.0,1,14,,1796.0,1872.0,1796,1872,United States,1.0,confirmed_qid
@@ -12343,7 +12343,7 @@ wd:Q45744817,Tsuruzawa Tanzan,Tsuruzawa Tanzan,Q45744817,Japanese,1655.0,1729.0,
 wd:Q45745635,高本秀宗 Takamoto Hidemune,高本秀宗 Takamoto Hidemune,Q45745635,Japanese,1819.0,1887.0,1,1,Takamoto Hidemune,1819.0,1887.0,1819,1887,Japan,1.0,confirmed_qid
 wd:Q457881,Sir John Tenniel,Sir John Tenniel,Q457881,British,1820.0,1914.0,1,46,John Tenniel,1820.0,1914.0,1820,1914,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q458004,Sir James Edward Smith,Sir James Edward Smith,Q458004,British,1759.0,1828.0,1,1,James Edward Smith,1759.0,1828.0,1759,1828,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q45804275,Virgil Burnett,Virgil Burnett,Q45804275,American,1928.0,,1,1,Virgil Burnett,1928.0,2012.0,1928,2012,United States,1.0,confirmed_qid
+wd:Q45804275,Virgil Burnett,Virgil Burnett,Q45804275,American,1928.0,2013.0,1,1,Virgil Burnett,1928.0,2012.0,1928,2012,United States,1.0,confirmed_qid
 wd:Q458288,Alexandre-Gabriel Decamps,Alexandre-Gabriel Decamps,Q458288,French,1803.0,1860.0,1,45,Alexandre-Gabriel Decamps,1803.0,1860.0,1803,1860,France,1.0,confirmed_qid
 wd:Q458372,John Greenleaf Whittier,John Greenleaf Whittier,Q458372,American,1807.0,1892.0,1,13,John Greenleaf Whittier,1807.0,1892.0,1807,1892,United States,1.0,confirmed_qid
 wd:Q458401,Ingram Bywater,Ingram Bywater,Q458401,British,1840.0,1914.0,1,1,Ingram Bywater,1840.0,1914.0,1840,1914,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -12453,7 +12453,7 @@ wd:Q465304,Otto Scholderer,Otto Scholderer,Q465304,German,1834.0,1902.0,1,1,Otto
 wd:Q465314,Christian Bernhard Rode,Christian Bernhard Rode,Q465314,German,1725.0,1797.0,1,5,Bernhard Rode,1725.0,1797.0,1725,1797,Kingdom of Prussia,1.0,confirmed_qid
 wd:Q465342,Wifredo Lam,Wifredo Lam,Q465342,Cuban,1902.0,1982.0,1,7,Wifredo Lam,1902.0,1982.0,1902,1982,Cuba; France,2.0,confirmed_qid
 wd:Q465377,Wilhelm Schirmer,Wilhelm Schirmer,Q465377,German,1802.0,1866.0,1,2,Wilhelm Schirmer,1802.0,1866.0,1802,1866,Kingdom of Prussia,1.0,confirmed_qid
-wd:Q465447,André Courrèges,André Courrèges,Q465447,French,1923.0,,1,72,André Courrèges,1923.0,2016.0,1923,2016,France,1.0,confirmed_qid
+wd:Q465447,André Courrèges,André Courrèges,Q465447,French,1923.0,2016.0,1,72,André Courrèges,1923.0,2016.0,1923,2016,France,1.0,confirmed_qid
 wd:Q465618,Jeanne Rij-Rousseau,Jeanne Rij-Rousseau,Q465618,French,1870.0,1956.0,1,1,Jeanne Rij-Rousseau,1870.0,1956.0,1870,1956,France,1.0,confirmed_qid
 wd:Q465681,Comtesse de Segur,Comtesse de Segur,Q465681,French,1799.0,1874.0,1,1,"Sophie Rostopchine, Comtesse de Ségur",1799.0,1874.0,1799,1874,France,1.0,confirmed_qid
 wd:Q465777,Vija Celmins,Vija Celmins,Q465777,"American, born Latvia",1938.0,,1,19,Vija Celmins,1938.0,,1938,,Latvia; United States,2.0,confirmed_qid
@@ -12469,7 +12469,7 @@ wd:Q4662538,Aaron Willard Jr.,Aaron Willard; Aaron Willard Jr.,Q4662538,American
 wd:Q466258,Walter Pach,Walter Pach,Q466258,American,1883.0,1958.0,1,41,Walter Pach,1883.0,1958.0,1883,1958,United States,1.0,confirmed_qid
 wd:Q4663562,Mary Abastenia St. Leger Eberle,Mary Abastenia St. Leger Eberle,Q4663562,American,1878.0,1942.0,1,3,Abastenia St. Leger Eberle,1878.0,1942.0,1878,1942,United States,1.0,confirmed_qid
 wd:Q46642451,Ruth Thorne-Thomsen,Ruth Thorne-Thomsen,Q46642451,American,1943.0,,1,1,Ruth Thorne-Thomsen,1943.0,2025.0,1943,2025,United States,1.0,confirmed_qid
-wd:Q4664475,Abby Leigh,Abby Leigh,Q4664475,American,1950.0,2050.0,1,3,Abby Leigh,1948.0,,1948,,United States,1.0,confirmed_qid
+wd:Q4664475,Abby Leigh,Abby Leigh,Q4664475,American,1950.0,,1,3,Abby Leigh,1948.0,,1948,,United States,1.0,confirmed_qid
 wd:Q466471,Marco Benefial,Marco Benefial,Q466471,Italian,1684.0,1764.0,1,2,Marco Benefial,1684.0,1764.0,1684,1764,,0.0,confirmed_qid
 wd:Q4664743,Abdel Hadi El-Gazzar,Abdel Hadi El-Gazzar,Q4664743,Egyptian,1925.0,1966.0,1,1,Abdel Hadi Al Gazzar,1925.0,1966.0,1925,1966,Egypt,1.0,confirmed_qid
 wd:Q466588,Henry Moore,Henry Moore,Q466588,British,1831.0,1895.0,1,4,Henry Moore,1831.0,1895.0,1831,1895,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -12480,7 +12480,7 @@ wd:Q4666539,Abel Bowen,Abel Bowen,Q4666539,American,1790.0,1850.0,1,1,Abel Bowen
 wd:Q4666660,Abelardo Morell,Abelardo Morell,Q4666660,"American, born Cuba",1948.0,,1,6,Abelardo Morell,1948.0,,1948,,Cuba; United States,2.0,confirmed_qid
 wd:Q466677,Cecilia Beaux,Cecilia Beaux,Q466677,American,1855.0,1942.0,1,8,Cecilia Beaux,1855.0,1942.0,1855,1942,United States,1.0,confirmed_qid
 wd:Q4668775,Abraham Bogardus,Abraham Bogardus,Q4668775,American,1822.0,1908.0,1,3,Abraham Bogardus,1822.0,1908.0,1822,1908,United States,1.0,confirmed_qid
-wd:Q4669134,Abraham Prescott,Abraham Prescott,Q4669134,American,,,0,3,Abraham Prescott,1789.0,1858.0,1789,1858,United States,1.0,confirmed_qid
+wd:Q4669134,Abraham Prescott,Abraham Prescott,Q4669134,American,1789.0,1858.0,1,3,Abraham Prescott,1789.0,1858.0,1789,1858,United States,1.0,confirmed_qid
 wd:Q4669144,Abraham Raimbach,Abraham Raimbach,Q4669144,British,1776.0,1843.0,1,2,Abraham Raimbach,1776.0,1843.0,1776,1843,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q4669189,Abraham Solomon,Abraham Solomon,Q4669189,British,1823.0,1862.0,1,6,Abraham Solomon,1823.0,1862.0,1823,1862,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q466921,Charles Sprague Pearce,Charles Sprague Pearce,Q466921,American,1851.0,1914.0,1,2,Charles Sprague Pearce,1851.0,1914.0,1851,1914,United States,1.0,confirmed_qid
@@ -12621,7 +12621,7 @@ wd:Q4719989,Alexander Runciman,Alexander Runciman,Q4719989,"British, Scottish",1
 wd:Q4720208,Alexander Theroux,Alexander Theroux,Q4720208,American,1939.0,,1,2,Alexander Theroux,1939.0,,1939,,United States,1.0,confirmed_qid
 wd:Q472071,Max Beerbohm,Max Beerbohm,Q472071,British,1872.0,1956.0,1,17,Max Beerbohm,1872.0,1956.0,1872,1956,United Kingdom,1.0,confirmed_qid
 wd:Q472095,Warren de la Rue,Warren de la Rue,Q472095,British,1815.0,1889.0,1,1,Warren De la Rue,1815.0,1889.0,1815,1889,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q47219564,Monroe Wheeler,Monroe Wheeler,Q47219564,American,1899.0,1988.0,1,1,Monroe Wheeler,1899.0,1988.0,1899,1988,United States,1.0,confirmed_qid
+wd:Q47219564,Monroe Wheeler,Monroe Wheeler,Q47219564,American,1899.0,1988.0,1,3,Monroe Wheeler,1899.0,1988.0,1899,1988,United States,1.0,confirmed_qid
 wd:Q4722043,Alfonso Iannelli,Alfonso Iannelli,Q4722043,American,1888.0,1965.0,1,6,Alfonso Iannelli,1888.0,1965.0,1888,1965,United States,1.0,confirmed_qid
 wd:Q4722175,Alfred-Louis Brunet-Debaines,Alfred-Louis Brunet-Debaines,Q4722175,French,1845.0,1939.0,1,15,Alfred-Louis Brunet-Debaines,1845.0,1939.0,1845,1939,France,1.0,confirmed_qid
 wd:Q4722191,Alfred A. Hart,Alfred A. Hart,Q4722191,American,1816.0,1908.0,1,8,Alfred A. Hart,1816.0,1908.0,1816,1908,United States,1.0,confirmed_qid
@@ -12637,7 +12637,7 @@ wd:Q4723356,Alfred Robert Freebairn,Alfred Robert Freebairn,Q4723356,British,179
 wd:Q4723898,Alfredo De Palchi,Alfredo De Palchi,Q4723898,Italian,1926.0,,1,1,Alfredo de Palchi,1926.0,2020.0,1926,2020,United States,1.0,confirmed_qid
 wd:Q472394,Georg Flegel,Georg Flegel,Q472394,German,1566.0,1638.0,1,2,Georg Flegel,1566.0,1638.0,1566,1638,Germany,1.0,confirmed_qid
 wd:Q4724,Le Corbusier,Le Corbusier,Q4724,"French, born Switzerland",1887.0,1965.0,1,4,Le Corbusier,1887.0,1965.0,1887,1965,France; Switzerland,2.0,confirmed_qid
-wd:Q4724238,Algimantas Kezys,Algimantas Kezys,Q4724238,Lithuanian,1928.0,,1,1,Algimantas Kezys,1928.0,2015.0,1928,2015,Lithuania,1.0,confirmed_qid
+wd:Q4724238,Algimantas Kezys,Algimantas Kezys,Q4724238,Lithuanian,1928.0,2015.0,1,1,Algimantas Kezys,1928.0,2015.0,1928,2015,Lithuania,1.0,confirmed_qid
 wd:Q4724703,Ali Banisadr,Ali Banisadr,Q4724703,Iranian-American,1976.0,,1,2,Ali Banisadr,1976.0,,1976,,Iran,1.0,confirmed_qid
 wd:Q472522,Balthasar van der Ast,Balthasar van der Ast,Q472522,Dutch,1593.0,1657.0,1,2,Balthasar van der Ast,1593.0,1657.0,1593,1657,Dutch Republic,1.0,confirmed_qid
 wd:Q472562,Jacob Marrel,Jacob Marrel,Q472562,German,1613.0,1681.0,1,1,Jacob Marrel,1614.0,1681.0,1614,1681,Holy Roman Empire,1.0,confirmed_qid
@@ -12818,7 +12818,7 @@ wd:Q4794995,Arnold Chang,Arnold Chang,Q4794995,American,1954.0,,1,1,Arnold Chang
 wd:Q4795053,Arnold Friedman,Arnold Friedman,Q4795053,American,1879.0,1946.0,1,3,Arnold Friedman,1879.0,1946.0,1879,1946,United States,1.0,confirmed_qid
 wd:Q4795226,Arnold Rönnebeck,Arnold Rönnebeck,Q4795226,American,1885.0,1947.0,1,3,Arnold Ronnebeck,1885.0,1947.0,1885,1947,United States,1.0,confirmed_qid
 wd:Q4795235,Arnold Eagle,Arnold Eagle,Q4795235,"American, born Hungary",1909.0,1992.0,1,3,Arnold S. Eagle,1909.0,1992.0,1909,1992,United States,1.0,confirmed_qid
-wd:Q4795241,Arnold Scaasi,Arnold Scaasi,Q4795241,"American, born Canada",,,0,44,Arnold Scaasi,1930.0,2015.0,1930,2015,Canada,1.0,confirmed_qid
+wd:Q4795241,Arnold Scaasi,Arnold Scaasi,Q4795241,"American, born Canada",1931.0,2015.0,1,44,Arnold Scaasi,1930.0,2015.0,1930,2015,Canada,1.0,confirmed_qid
 wd:Q4795322,Arnold Zimmerman,Arnold Zimmerman,Q4795322,American,1954.0,2021.0,1,8,Arnold Zimmerman,1954.0,2021.0,1954,2021,United States,1.0,confirmed_qid
 wd:Q4795325,Arnold de Jode,Arnold de Jode,Q4795325,Flemish,1638.0,1667.0,1,2,Arnold de Jode,,,1636; 1638,1666; 1667,Dutch Republic,1.0,confirmed_qid
 wd:Q4796619,Arsène Herbinier,Arsène Herbinier,Q4796619,French,1869.0,1955.0,1,1,Arsène Herbinier,1869.0,1947.0,1869,1947,France,1.0,confirmed_qid_date_conflict
@@ -12935,7 +12935,7 @@ wd:Q4890151,Benoît Audran II,Benoît Audran II,Q4890151,French,1698.0,1772.0,1,
 wd:Q4890263,Benson John Lossing,Benson John Lossing,Q4890263,American,1813.0,1891.0,1,6,Benson John Lossing,1813.0,1891.0,1813,1891,United States,1.0,confirmed_qid
 wd:Q48905128,Hu Peiheng,Hu Peiheng,Q48905128,Chinese,1892.0,1965.0,1,1,Peiheng Hu,1892.0,1965.0,1892,1965,People's Republic of China,1.0,confirmed_qid
 wd:Q4890595,Benton Murdoch Spruance,Benton Murdoch Spruance,Q4890595,American,1904.0,1967.0,1,6,Benton Murdoch Spruance,1904.0,1967.0,1904,1967,United States,1.0,confirmed_qid
-wd:Q4891021,David Rieff,David Rieff,Q4891021,American,,,0,1,David Rieff,1952.0,,1952,,United States,1.0,confirmed_qid
+wd:Q4891021,David Rieff,David Rieff,Q4891021,American,1952.0,,1,1,David Rieff,1952.0,,1952,,United States,1.0,confirmed_qid
 wd:Q4891726,Antonio Casanova y Estorach,Antonio Casanova y Estorach,Q4891726,Spanish,1847.0,1896.0,1,2,Antonio Salvador Casanova y Estorach,1847.0,1896.0,1847,1896,Spain,1.0,confirmed_qid
 wd:Q4892915,Bernard Baron,Bernard Baron,Q4892915,French,1696.0,1762.0,1,22,Bernard Baron,1696.0,1762.0,1696,1762,France,1.0,confirmed_qid
 wd:Q4892939,Bernard Bolingbroke Woodward,Bernard Bolingbroke Woodward,Q4892939,British,1816.0,1869.0,1,1,Bernard Bolingbroke Woodward,1816.0,1869.0,1816,1869,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -12961,7 +12961,7 @@ wd:Q4901800,Lambert van Noort,Lambert van Noort,Q4901800,Netherlandish,1520.0,15
 wd:Q4902427,Biagio Rebecca,Biagio Rebecca,Q4902427,British,1735.0,1808.0,1,2,Biagio Rebecca,1735.0,1808.0,1735,1808,,0.0,confirmed_qid
 wd:Q4906954,Daniel Gardner,Daniel Gardner,Q4906954,British,1750.0,1805.0,1,3,Daniel Gardner,1750.0,1805.0,1750,1805,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q49073382,Kashosai Shunsen,Kashosai Shunsen,Q49073382,Japanese,1830.0,1830.0,1,1,Kashösai Shunsen,1762.0,1830.0,1762,1830,Japan,1.0,confirmed_qid_date_conflict
-wd:Q49074,Kurt Vonnegut Jr.,Kurt Vonnegut Jr.,Q49074,American,,,0,1,Kurt Vonnegut,1922.0,2007.0,1922,2007,United States,1.0,confirmed_qid
+wd:Q49074,Kurt Vonnegut Jr.,Kurt Vonnegut Jr.,Q49074,American,1922.0,2007.0,1,1,Kurt Vonnegut,1922.0,2007.0,1922,2007,United States,1.0,confirmed_qid
 wd:Q4908126,Bill Berkson,Bill Berkson,Q4908126,American,1939.0,2016.0,1,1,Bill Berkson,1939.0,2016.0,1939,2016,United States,1.0,confirmed_qid
 wd:Q4908172,Bill Blass Ltd.,Bill Blass Ltd.,Q4908172,American,1970.0,,1,74,,,,,,,,qid_not_in_wikidata_file
 wd:Q4908686,Bill Dane,Bill Dane,Q4908686,American,1938.0,,1,21,Bill Dane,1938.0,,1938,,United States,1.0,confirmed_qid
@@ -13176,7 +13176,7 @@ wd:Q5072748,Zhao Shao'ang,Zhao Shao'ang,Q5072748,Chinese,1905.0,1998.0,1,6,Chao 
 wd:Q507279,Alessandro Turchi,Alessandro Turchi,Q507279,Italian,1578.0,1649.0,1,2,Alessandro Turchi,1578.0,1649.0,1578,1649,Republic of Venice,1.0,confirmed_qid
 wd:Q5074714,Charles Alexandre Debacq,Charles Alexandre Debacq,Q5074714,French,1804.0,1850.0,1,3,Charles-Alexandre Debacq,1804.0,,1804,1850; 1853,France,1.0,confirmed_qid
 wd:Q5074741,Charles-Honoré Lannuier,Charles-Honoré Lannuier,Q5074741,American,1779.0,1819.0,1,16,Charles-Honoré Lannuier,1779.0,1819.0,1779,1819,France,1.0,confirmed_qid
-wd:Q5074746,Charles Joseph Sax,Charles Joseph Sax,Q5074746,Belgian,,,0,5,Charles-Joseph Sax,1790.0,1865.0,1790,1865,Belgium,1.0,confirmed_qid
+wd:Q5074746,Charles Joseph Sax,Charles Joseph Sax,Q5074746,Belgian,1790.0,1865.0,1,5,Charles-Joseph Sax,1790.0,1865.0,1790,1865,Belgium,1.0,confirmed_qid
 wd:Q5074952,Charles Abraham Chasselat,Charles Abraham Chasselat,Q5074952,French,1782.0,1843.0,1,10,Charles Abraham Chasselat,1782.0,1843.0,1782,1843,France,1.0,confirmed_qid
 wd:Q5075086,Charles Allen Munn,Charles Allen Munn,Q5075086,American,1859.0,1924.0,1,1,Charles Allen Munn,1859.0,1924.0,1859,1924,United States,1.0,confirmed_qid
 wd:Q5075231,Charles Atlas,Charles Atlas,Q5075231,American,1949.0,,1,1,Charles Atlas,1949.0,,1949,,United States,1.0,confirmed_qid
@@ -13230,7 +13230,7 @@ wd:Q5080054,Charles Landseer,Charles Landseer,Q5080054,British,1799.0,1879.0,1,4
 wd:Q5080077,Charles Lanman,Charles Lanman,Q5080077,American,1819.0,1895.0,1,2,Charles Lanman,1819.0,1895.0,1819,1895,United States,1.0,confirmed_qid
 wd:Q5080122,Charles LeDray,Charles LeDray,Q5080122,American,1960.0,,1,2,,1960.0,,1960,,United States,1.0,confirmed_qid
 wd:Q5080139,Charles Leander Weed,Charles Leander Weed,Q5080139,American,1824.0,1903.0,1,2,Charles Leander Weed,1824.0,1903.0,1824,1903,United States,1.0,confirmed_qid
-wd:Q5080323,Charles Loloma,Charles Loloma,Q5080323,,,,0,2,,1921.0,1991.0,1921,1991,United States,1.0,confirmed_qid
+wd:Q5080323,Charles Loloma,Charles Loloma,Q5080323,,1921.0,1991.0,1,2,,1921.0,1991.0,1921,1991,United States,1.0,confirmed_qid
 wd:Q5080338,Charles Loring Elliott,Charles Loring Elliott,Q5080338,,1812.0,1868.0,1,11,Charles Loring Elliott,1812.0,1868.0,1812,1868,United States,1.0,confirmed_qid
 wd:Q5080446,Charles M. Conlon,Charles M. Conlon,Q5080446,American,1868.0,1945.0,1,89,Charles M. Conlon,1868.0,1945.0,1868,1945,United States,1.0,confirmed_qid
 wd:Q5080469,Charles M. Kurtz,Charles M. Kurtz,Q5080469,American,1885.0,1909.0,1,2,Charles M. Kurtz,1855.0,1909.0,1855,1909,United States,1.0,confirmed_qid_date_conflict
@@ -13335,7 +13335,7 @@ wd:Q5126937,Clarice Mayne,Clarice Mayne,Q5126937,British,1886.0,1966.0,1,1,Clari
 wd:Q512727,Sir Nicolas Dorigny,Sir Nicolas Dorigny,Q512727,French,1655.0,1746.0,1,35,Nicolas Dorigny,1658.0,1746.0,1658,1746,France,1.0,confirmed_qid_date_conflict
 wd:Q512817,Pieter Fransz. de Grebber,Pieter Fransz. de Grebber,Q512817,Dutch,1600.0,1652.0,1,1,Pieter de Grebber,1600.0,1652.0,1600,1652,Dutch Republic,1.0,confirmed_qid
 wd:Q51282423,Michael Armitage,Michael Armitage,Q51282423,Kenyan,1984.0,,1,1,Michael Armitage,1984.0,,1984,,Kenya,1.0,confirmed_qid
-wd:Q51282754,Joseph Varin,Joseph Varin,Q51282754,French,,,0,2,Joseph Varin,1740.0,1800.0,1740,1800,Kingdom of France,1.0,confirmed_qid
+wd:Q51282754,Joseph Varin,Joseph Varin,Q51282754,French,1740.0,1800.0,1,2,Joseph Varin,1740.0,1800.0,1740,1800,Kingdom of France,1.0,confirmed_qid
 wd:Q51286173,Valerio Spada,Valerio Spada,Q51286173,Italian,1613.0,1688.0,1,7,Valerio Spada,1613.0,1688.0,1613,1688,,0.0,confirmed_qid
 wd:Q512863,Juan de Flandes,Juan de Flandes,Q512863,Netherlandish,1496.0,1519.0,1,3,Juan de Flandes,1450.0,1519.0,1450,1519,Spain,1.0,confirmed_qid_date_conflict
 wd:Q5128638,Claud Lovat Fraser,Claud Lovat Fraser,Q5128638,British,1890.0,1921.0,1,7,Claud Lovat Fraser,1890.0,1921.0,1890,1921,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
@@ -13372,7 +13372,7 @@ wd:Q5147759,P. & D. Colnaghi & Co.,"Colnaghi & Son; Colnaghi, London; Colnaghi, 
 wd:Q51481049,Wyatt Kahn,Wyatt Kahn,Q51481049,American,1983.0,,1,2,Wyatt Kahn,1983.0,,1983,,United States,1.0,confirmed_qid
 wd:Q51483403,Jan van de Velde IV,Jan van de Velde IV,Q51483403,Dutch,1610.0,1686.0,1,19,Jan van de Velde,1610.0,1686.0,1610,1686,Netherlands,1.0,confirmed_qid
 wd:Q514846,Elihu Yale,Elihu Yale,Q514846,British,1649.0,1721.0,1,1,Elihu Yale,1649.0,1721.0,1649,1721,Kingdom of Great Britain,1.0,confirmed_qid
-wd:Q514931,Alexina Duchamp,Alexina Duchamp,Q514931,American,,,0,1,Alexina Duchamp,1906.0,1995.0,1906,1995,United States,1.0,confirmed_qid
+wd:Q514931,Alexina Duchamp,Alexina Duchamp,Q514931,American,1906.0,1995.0,1,1,Alexina Duchamp,1906.0,1995.0,1906,1995,United States,1.0,confirmed_qid
 wd:Q514998,Richard Aldington,Richard Aldington,Q514998,British,1882.0,1962.0,1,1,Richard Aldington,1892.0,1962.0,1892,1962,United Kingdom,1.0,confirmed_qid_date_conflict
 wd:Q51527555,Teofilo Gallaccini,Teofilo Gallaccini,Q51527555,Italian,1564.0,1641.0,1,2,Teofilo Gallaccini,1564.0,1641.0,1564,1641,Duchy of Florence,1.0,confirmed_qid
 wd:Q51533971,Paul Frederick Berdanier,Paul Frederick Berdanier,Q51533971,American,1879.0,1961.0,1,1,Paul Frederick Berdanier,1879.0,1961.0,1879,1961,United States,1.0,confirmed_qid
@@ -13817,7 +13817,7 @@ wd:Q5290131,Domenico Tibaldi,Domenico Tibaldi,Q5290131,Italian,1541.0,1583.0,1,3
 wd:Q5291103,Dominique Barrière,Dominique Barrière,Q5291103,French,1610.0,1678.0,1,16,Dominique Barrière,1618.0,1678.0,1618,1678,France,1.0,confirmed_qid_date_conflict
 wd:Q5291162,Dominique Peccatte,Dominique Peccatte,Q5291162,French,1810.0,1874.0,1,1,Dominique Peccatte,1810.0,1874.0,1810,1874,France,1.0,confirmed_qid
 wd:Q52917942,James Scott,James Scott,Q52917942,British,1809.0,1899.0,1,7,James Scott,1809.0,1889.0,1809,1889,,0.0,confirmed_qid_date_conflict
-wd:Q529203,Emanuel Ungaro,Emanuel Ungaro,Q529203,French,,,0,57,Emanuel Ungaro,1933.0,2019.0,1933,2019,France,1.0,confirmed_qid
+wd:Q529203,Emanuel Ungaro,Emanuel Ungaro,Q529203,French,1933.0,2019.0,1,57,Emanuel Ungaro,1933.0,2019.0,1933,2019,France,1.0,confirmed_qid
 wd:Q52925,"Charles XV, King of Sweden and Norway","Charles XV, King of Sweden and Norway",Q52925,Swedish,1826.0,1872.0,1,1,Carl XV of Sweden,1826.0,1872.0,1826,1872,Sweden,1.0,confirmed_qid
 wd:Q5292533,Don Donaghy,Don Donaghy,Q5292533,American,1936.0,2008.0,1,1,Don Donaghy,1936.0,2008.0,1936,2008,United States,1.0,confirmed_qid
 wd:Q5292635,Don Freeman,Don Freeman,Q5292635,American,1908.0,1978.0,1,15,Don Freeman,1908.0,1978.0,1908,1978,United States,1.0,confirmed_qid
@@ -13829,7 +13829,7 @@ wd:Q529366,Piet Zwart,Piet Zwart,Q529366,Dutch,1885.0,1977.0,1,5,Piet Zwart,1885
 wd:Q5293660,Don Voisine,Don Voisine,Q5293660,American,1952.0,,1,1,,1952.0,,1952,,United States,1.0,confirmed_qid
 wd:Q52937,"Kristina, Queen of Sweden","Christina, Queen of Sweden; Kristina, Queen of Sweden",Q52937,Swedish,1626.0,1689.0,1,19,Christina of Sweden,1626.0,1689.0,1626,1689,Sweden,1.0,confirmed_qid
 wd:Q5293865,Donal Hord,Donal Hord,Q5293865,American,1902.0,1966.0,1,2,Donal Hord,1902.0,1966.0,1902,1966,United States,1.0,confirmed_qid
-wd:Q5294072,Donald Brooks,Donald Brooks,Q5294072,American,,,0,22,Donald Brooks,1928.0,2005.0,1928,2005,United States,1.0,confirmed_qid
+wd:Q5294072,Donald Brooks,Donald Brooks,Q5294072,American,1928.0,2005.0,1,22,Donald Brooks,1928.0,2005.0,1928,2005,United States,1.0,confirmed_qid
 wd:Q5294237,Donald De Lue,Donald De Lue,Q5294237,American,1897.0,1988.0,1,2,Donald De Lue,1897.0,1988.0,1897,1988,United States,1.0,confirmed_qid
 wd:Q5294242,Donald Deskey,Donald Deskey,Q5294242,American,1894.0,1989.0,1,12,Donald Deskey,1894.0,1989.0,1894,1989,United States,1.0,confirmed_qid
 wd:Q5294439,Donald Grant Mitchell,Donald Grant Mitchell,Q5294439,American,1822.0,1908.0,1,1,Donald Grant Mitchell,1822.0,1908.0,1822,1908,United States,1.0,confirmed_qid
@@ -13878,7 +13878,7 @@ wd:Q531199,Erich Klossowski,Erich Klossowski,Q531199,French,1875.0,1949.0,1,1,Er
 wd:Q531234,Jim Dine,Jim Dine,Q531234,American,1935.0,,1,166,Jim Dine,1935.0,,1935,,United States,1.0,confirmed_qid
 wd:Q531293,Alice Moore Hubbard,Alice Moore Hubbard,Q531293,American,1861.0,1915.0,1,1,Alice Moore Hubbard,1861.0,1915.0,1861,1915,United States,1.0,confirmed_qid
 wd:Q531430,Antonio Gherardi,Antonio Gherardi,Q531430,Italian,1644.0,1702.0,1,1,Antonio Gherardi,1638.0,1702.0,1638,1702,Italy,1.0,confirmed_qid_date_conflict
-wd:Q531606,Edwin Abbott Abbott,Edwin Abbott Abbott,Q531606,British,,,0,1,Edwin Abbott Abbott,1838.0,1926.0,1838,1926,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
+wd:Q531606,Edwin Abbott Abbott,Edwin Abbott Abbott,Q531606,British,1838.0,1926.0,1,1,Edwin Abbott Abbott,1838.0,1926.0,1838,1926,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q531721,Philip Webb,Philip Webb,Q531721,British,1831.0,1915.0,1,4,Philip Webb,1831.0,1915.0,1831,1915,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q532023,"Elizabeth Conyngham, Marchioness Conyngham","Elizabeth Conyngham, Marchioness Conyngham",Q532023,British,1769.0,1861.0,1,6,"Elizabeth Conyngham, Marchioness Conyngham",1769.0,1861.0,1769,1861,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q532091,Hans Brosamer,Hans Brosamer,Q532091,German,1536.0,1552.0,1,45,Hans Brosamer,1495.0,1554.0,1495,1554,Prince-Bishopric of Fulda,1.0,confirmed_qid_date_conflict
@@ -13899,7 +13899,7 @@ wd:Q533314,Joachim Beuckelaer,Joachim Beuckelaer,Q533314,Netherlandish,1533.0,15
 wd:Q533444,Meyer Schapiro,Meyer Schapiro,Q533444,"American, born Lithuania",1904.0,1996.0,1,1,Meyer Schapiro,1904.0,1996.0,1904,1996,United States,1.0,confirmed_qid
 wd:Q533505,Wendell Berry,Wendell Berry,Q533505,American,1934.0,,1,1,Wendell Berry,1934.0,2026.0,1934,2026,United States,1.0,confirmed_qid
 wd:Q5335346,Ed Rossbach,Ed Rossbach,Q5335346,American,1914.0,2002.0,1,5,Ed Rossbach,1914.0,2002.0,1914,2002,United States,1.0,confirmed_qid
-wd:Q5335910,Eddie Carmel,Eddie Carmel,Q5335910,"American, born Israel",,,0,1,Eddie Carmel,1936.0,1972.0,1936,1972,United States,1.0,confirmed_qid
+wd:Q5335910,Eddie Carmel,Eddie Carmel,Q5335910,"American, born Israel",1936.0,1972.0,1,1,Eddie Carmel,1936.0,1972.0,1936,1972,United States,1.0,confirmed_qid
 wd:Q5337486,Edgar Allen Tafel,Edgar Allen Tafel,Q5337486,American,1912.0,2011.0,1,1,Edgar Tafel,1912.0,2011.0,1912,2011,United States,1.0,confirmed_qid
 wd:Q5338269,Ryōkan Taigu,Ryōkan Taigu,Q5338269,Japanese,1758.0,1831.0,1,7,Ryōkan,1758.0,1831.0,1758,1831,Japan,1.0,confirmed_qid
 wd:Q5338522,Edith Ailsa Geraldine Craig,Edith Ailsa Geraldine Craig,Q5338522,British,1869.0,1947.0,1,2,Edith Craig,1869.0,1947.0,1869,1947,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -13975,7 +13975,7 @@ wd:Q5345829,Edward Wedlake Brayley,Edward Wedlake Brayley,Q5345829,British,1773.
 wd:Q5346254,Edwin Howland Blashfield,Edwin Howland Blashfield,Q5346254,American,1848.0,1936.0,1,4,Edwin Blashfield,1848.0,1936.0,1848,1936,United States,1.0,confirmed_qid
 wd:Q5346359,Edwin Dickinson,Edwin Dickinson,Q5346359,American,1891.0,1978.0,1,13,Edwin Dickinson,1891.0,1978.0,1891,1978,United States,1.0,confirmed_qid
 wd:Q5346384,Edwin Edwards,Edwin Edwards,Q5346384,British,1823.0,1879.0,1,3,Edwin Edwards,1823.0,1879.0,1823,1879,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q5346492,Hardy Amies,Hardy Amies,Q5346492,British,,2003.0,0,3,,1909.0,2003.0,1909,2003,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
+wd:Q5346492,Hardy Amies,Hardy Amies,Q5346492,British,1909.0,2003.0,1,3,,1909.0,2003.0,1909,2003,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q5346807,Edwin Scheier,Edwin Scheier,Q5346807,,1910.0,1910.0,1,4,,1910.0,2008.0,1910,2008,United States,1.0,confirmed_qid_date_conflict
 wd:Q534683,Cardinal Francesco Barberini,Cardinal Francesco Barberini,Q534683,Italian,1597.0,1679.0,1,4,Francesco Barberini,1597.0,1679.0,1597,1679,,0.0,confirmed_qid
 wd:Q5346912,Edwin White,Edwin White,Q5346912,,1817.0,1877.0,1,2,Edwin White,1817.0,1877.0,1817,1877,United States,1.0,confirmed_qid
@@ -14148,7 +14148,7 @@ wd:Q53943794,De Santis Painter,De Santis Painter,Q53943794,,,,0,1,De Santis Pain
 wd:Q539451,Daisy Fellowes,Daisy Fellowes,Q539451,British,1890.0,1962.0,1,3,Daisy Fellowes,1890.0,1962.0,1890,1962,France,1.0,confirmed_qid
 wd:Q539474,Constantin Hansen,Constantin Hansen,Q539474,Danish,1804.0,1880.0,1,2,Constantin Hansen,1804.0,1880.0,1804,1880,Kingdom of Denmark,1.0,confirmed_qid
 wd:Q5395843,Erskine Nicol,Erskine Nicol,Q5395843,"British, Scottish",1825.0,1904.0,1,7,Erskine Nicol,1825.0,1904.0,1825,1904,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q539651,Enzo Sellerio,Enzo Sellerio,Q539651,Italian,,,0,1,Enzo Sellerio,1924.0,2012.0,1924,2012,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q539651,Enzo Sellerio,Enzo Sellerio,Q539651,Italian,1924.0,2012.0,1,1,Enzo Sellerio,1924.0,2012.0,1924,2012,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q5398958,Esphyr Slobodkina,Esphyr Slobodkina,Q5398958,"American, born Russia",1908.0,2002.0,1,5,Esphyr Slobodkina,1908.0,2002.0,1908,2002,Russian Empire; United States,2.0,confirmed_qid
 wd:Q53996904,Joseph Charles Paul Bertrand,Joseph Charles Paul Bertrand,Q53996904,,1772.0,1789.0,1,1,Joseph Charles Paul Bertrand,1746.0,1789.0,1746,1789,France,1.0,confirmed_qid_date_conflict
 wd:Q5400843,Esteban Vicente,Esteban Vicente,Q5400843,"American, born Spain",1903.0,2001.0,1,7,Esteban Vicente,1903.0,2001.0,1903,2001,Spain; United States,2.0,confirmed_qid
@@ -14197,7 +14197,7 @@ wd:Q5418858,Ewa Szelburg-Zarembina,Ewa Szelburg-Zarembina,Q5418858,Polish,1899.0
 wd:Q5418980,Ewen Henderson,Ewen Henderson,Q5418980,British,1934.0,2000.0,1,3,Ewen Henderson,1934.0,2000.0,1934,2000,United Kingdom,1.0,confirmed_qid
 wd:Q541976,Jan Asselijn,Jan Asselijn,Q541976,Dutch,1610.0,1652.0,1,2,Jan Asselijn,,1652.0,1600; 1610,1652,Dutch Republic,1.0,confirmed_qid
 wd:Q54226995,Tip Toland,Tip Toland,Q54226995,American,1950.0,,1,1,Tip Toland,1950.0,,1950,,United States,1.0,confirmed_qid
-wd:Q542297,Blaze Starr,Blaze Starr,Q542297,American,,,0,2,Blaze Starr,1932.0,2015.0,1932,2015,United States,1.0,confirmed_qid
+wd:Q542297,Blaze Starr,Blaze Starr,Q542297,American,1932.0,2015.0,1,2,Blaze Starr,1932.0,2015.0,1932,2015,United States,1.0,confirmed_qid
 wd:Q5423324,Ezra Ames,Ezra Ames,Q5423324,American,1768.0,1836.0,1,5,Ezra Ames,1768.0,1836.0,1768,1836,United States,1.0,confirmed_qid
 wd:Q542383,Cornelis Visscher,Cornelis Visscher,Q542383,Dutch,1628.0,1658.0,1,106,Cornelis Visscher,1628.0,1658.0,1628,1658,Dutch Republic,1.0,confirmed_qid
 wd:Q5423916,Frederick H. Townsend,Frederick H. Townsend,Q5423916,British,1868.0,1920.0,1,2,F. H. Townsend,1868.0,1920.0,1868,1920,United Kingdom,1.0,confirmed_qid
@@ -14211,7 +14211,7 @@ wd:Q542546,Marion Mahony Griffin,Marion Mahony Griffin,Q542546,American,1871.0,1
 wd:Q542767,House of Dior,House of Dior,Q542767,French,1946.0,,1,661,,,,,,,,qid_not_in_wikidata_file
 wd:Q5427794,Fabio Berardi,Fabio Berardi,Q5427794,Italian,1728.0,1788.0,1,13,Fabio Berardi,1728.0,1788.0,1728,1788,,0.0,confirmed_qid
 wd:Q5428202,Fabrizio Chiari,Fabrizio Chiari,Q5428202,Italian,1621.0,1695.0,1,1,Fabrizio Chiari,1615.0,1695.0,1615,1695,,0.0,confirmed_qid_date_conflict
-wd:Q542917,Lilly Pulitzer,Lilly Pulitzer,Q542917,American,,,0,7,Lilly Pulitzer,1931.0,2013.0,1931,2013,United States,1.0,confirmed_qid
+wd:Q542917,Lilly Pulitzer,Lilly Pulitzer,Q542917,American,1931.0,2013.0,1,7,Lilly Pulitzer,1931.0,2013.0,1931,2013,United States,1.0,confirmed_qid
 wd:Q5430337,Fairfield Porter,Fairfield Porter,Q5430337,American,1907.0,1975.0,1,26,Fairfield Porter,1907.0,1975.0,1907,1975,United States,1.0,confirmed_qid
 wd:Q5431220,Faith Ringgold,Faith Ringgold,Q5431220,American,1930.0,2024.0,1,9,Faith Ringgold,1930.0,2024.0,1930,2024,United States,1.0,confirmed_qid
 wd:Q54313787,Clarence Bolton,Clarence Bolton,Q54313787,American,1893.0,1962.0,1,2,,1893.0,1962.0,1893,1962,United States,1.0,confirmed_qid
@@ -14253,12 +14253,12 @@ wd:Q545965,Maria Caspar-Filser,Maria Caspar-Filser,Q545965,,1878.0,1878.0,1,1,Ma
 wd:Q5460587,Florence Claxton,Florence Claxton,Q5460587,"British, born Italy",1838.0,1920.0,1,2,Florence Claxton,,1920.0,1838; 1840,1920,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q5460673,Florence Knoll Bassett,Florence Knoll Bassett,Q5460673,American,1917.0,2019.0,1,2,Florence Knoll,1917.0,2019.0,1917,2019,United States,1.0,confirmed_qid
 wd:Q5461814,Florimond de Raemond,Florimond de Raemond,Q5461814,French,1540.0,1601.0,1,1,Florimond de Raemond,1540.0,1601.0,1540,1601,France,1.0,confirmed_qid
-wd:Q546182,Ilka Gedo,Ilka Gedo,Q546182,Hungarian,,,0,3,Ilka Gedő,1921.0,1985.0,1921,1985,Hungary,1.0,confirmed_qid
+wd:Q546182,Ilka Gedo,Ilka Gedo,Q546182,Hungarian,1921.0,1985.0,1,3,Ilka Gedő,1921.0,1985.0,1921,1985,Hungary,1.0,confirmed_qid
 wd:Q5461886,Florine Stettheimer,Florine Stettheimer,Q5461886,American,1871.0,1944.0,1,5,Florine Stettheimer,1871.0,1944.0,1871,1944,United States,1.0,confirmed_qid
 wd:Q546528,Aniello Falcone,Aniello Falcone,Q546528,Italian,1607.0,1656.0,1,3,Aniello Falcone,1607.0,1656.0,1607,1656,Kingdom of Naples,1.0,confirmed_qid
 wd:Q546540,Marie Joseph Peyre,Marie Joseph Peyre,Q546540,French,1730.0,1785.0,1,10,Marie-Joseph Peyre,,1785.0,1729; 1730,1785,France,1.0,confirmed_qid
 wd:Q546947,Manolo Valdés,Manolo Valdés,Q546947,Spanish,1942.0,,1,5,Manolo Valdés,1942.0,,1942,,Spain,1.0,confirmed_qid
-wd:Q546952,Pierre Mac Orlan,Pierre Mac Orlan; Pierre MacOrlan,Q546952,French,,,0,9,,1882.0,1970.0,1882,1970,France,1.0,confirmed_qid
+wd:Q546952,Pierre Mac Orlan,Pierre Mac Orlan; Pierre MacOrlan,Q546952,French,1882.0,1970.0,1,9,,1882.0,1970.0,1882,1970,France,1.0,confirmed_qid
 wd:Q54704835,Louis Maleuvre,Louis Maleuvre,Q54704835,French,1785.0,1845.0,1,1,Louis Maleuvre,1785.0,,1785,,France,1.0,confirmed_qid
 wd:Q547055,Carl Bloch,Carl Bloch,Q547055,Danish,1834.0,1890.0,1,1,Carl Bloch,1834.0,1890.0,1834,1890,Kingdom of Denmark,1.0,confirmed_qid
 wd:Q547109,Giovanni Andrea Mastelletta,Giovanni Andrea Mastelletta,Q547109,Italian,1575.0,1655.0,1,2,Giovanni Andrea Donducci,1575.0,1655.0,1575,1655,,0.0,confirmed_qid
@@ -15064,7 +15064,7 @@ wd:Q5664224,Harriet Ludlow Clarke,Harriet Ludlow Clarke,Q5664224,British,1766.0,
 wd:Q5664246,"Harriot Beauclerk, Duchess of St. Albans","Harriot Beauclerk, Duchess of St. Albans",Q5664246,British,1777.0,1837.0,1,2,"Harriot Beauclerk, Duchess of St Albans",1777.0,1837.0,1777,1837,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q5664377,Harriet Whitney Frishmuth,Harriet Whitney Frishmuth,Q5664377,American,1880.0,1980.0,1,2,Harriet Whitney Frishmuth,1880.0,1980.0,1880,1980,United States,1.0,confirmed_qid
 wd:Q56648507,Jurriaan Cootwijk,Jurriaan Cootwijk,Q56648507,Dutch,1714.0,1798.0,1,1,,,,,,,,qid_not_in_wikidata_file
-wd:Q56648982,Giuseppe Pelitti,Giuseppe Pelitti,Q56648982,"Italian, born Varese",,,0,4,Giuseppe Pelitti,1811.0,1865.0,1811,1865,Kingdom of Italy,1.0,confirmed_qid
+wd:Q56648982,Giuseppe Pelitti,Giuseppe Pelitti,Q56648982,"Italian, born Varese",1811.0,1865.0,1,4,Giuseppe Pelitti,1811.0,1865.0,1811,1865,Kingdom of Italy,1.0,confirmed_qid
 wd:Q5665527,Harrison Begay,Harrison Begay,Q5665527,American,1917.0,2012.0,1,2,Harrison Begay,1917.0,2012.0,1917,2012,United States,1.0,confirmed_qid
 wd:Q5665537,Harrison Cady,Harrison Cady,Q5665537,American,1877.0,1970.0,1,3,Harrison Cady,1877.0,1970.0,1877,1970,United States,1.0,confirmed_qid
 wd:Q56660375,Giovanni Battista Moretti,Giovanni Battista Moretti,Q56660375,Italian,1700.0,1800.0,1,4,Giovanni Battista Moretti,1750.0,1750.0,1750,1750,,0.0,confirmed_qid_date_conflict
@@ -15095,7 +15095,7 @@ wd:Q56738026,Hans Greiff,Hans Greiff,Q56738026,German,1470.0,1516.0,1,4,Hans Gre
 wd:Q56738109,Hans of Landshut,Hans of Landshut,Q56738109,German,1400.0,1550.0,1,1,Hans of Landshut,,,,,Germany,1.0,confirmed_qid
 wd:Q56739442,Mary Newbold Sargent,Mary Newbold Sargent,Q56739442,American,1826.0,1906.0,1,100,Mary Newbold Sargent,1826.0,1906.0,1826,1906,,0.0,confirmed_qid
 wd:Q567395,Peter Anton von Verschaffelt,Peter Anton von Verschaffelt,Q567395,Flemish,1710.0,1793.0,1,3,Peter Anton von Verschaffelt,1710.0,1793.0,1710,1793,Flanders,1.0,confirmed_qid
-wd:Q56741122,Thomas Appleton,Thomas Appleton,Q56741122,American,,,0,1,Thomas Appleton,1785.0,1872.0,1785,1872,United States,1.0,confirmed_qid
+wd:Q56741122,Thomas Appleton,Thomas Appleton,Q56741122,American,1785.0,1872.0,1,1,Thomas Appleton,1785.0,1872.0,1785,1872,United States,1.0,confirmed_qid
 wd:Q567421,Mark Di Suvero,Mark Di Suvero; Mark di Suvero,Q567421,American,1933.0,,1,4,Mark di Suvero,1933.0,,1933,,United States,1.0,confirmed_qid
 wd:Q5675422,Hartwell de la Garde Grissell,Hartwell de la Garde Grissell,Q5675422,British,1839.0,1907.0,1,1,Hartwell de la Garde Grissell,1839.0,1907.0,1839,1907,,0.0,confirmed_qid
 wd:Q56757456,Jerry Burchard,Jerry Burchard,Q56757456,American,1931.0,2011.0,1,2,Jerry Burchard,1931.0,2011.0,1931,2011,United States,1.0,confirmed_qid
@@ -15119,7 +15119,7 @@ wd:Q56829723,James Juszczyk,James Juszczyk,Q56829723,American,1943.0,,1,3,James 
 wd:Q5683,Geoffrey Chaucer,Geoffrey Chaucer,Q5683,British,1340.0,1400.0,1,3,Geoffrey Chaucer,1343.0,1400.0,1343,1400,Kingdom of England,1.0,confirmed_qid_date_conflict
 wd:Q568386,Alphonse Bertillon,Alphonse Bertillon,Q568386,French,1853.0,1914.0,1,440,Alphonse Bertillon,1853.0,1914.0,1853,1914,France,1.0,confirmed_qid
 wd:Q56841628,Jacques Goullons,Jacques Goullons,Q56841628,French,1626.0,1671.0,1,4,Jacques Goullons,,1671.0,,1671,,0.0,confirmed_qid
-wd:Q5685,Anton Chekhov,Anton Chekhov,Q5685,Russian,,,0,7,Anton Chekhov,1860.0,1904.0,1860,1904,Russian Empire,1.0,confirmed_qid
+wd:Q5685,Anton Chekhov,Anton Chekhov,Q5685,Russian,1860.0,1904.0,1,7,Anton Chekhov,1860.0,1904.0,1860,1904,Russian Empire,1.0,confirmed_qid
 wd:Q568575,Jan Frans van Bloemen,Jan Frans van Bloemen,Q568575,Flemish,1662.0,1749.0,1,5,Jan Frans van Bloemen,1662.0,1749.0,1662,1749,Habsburg Netherlands,1.0,confirmed_qid
 wd:Q5686,Charles Dickens,Charles Dickens,Q5686,British,1812.0,1870.0,1,64,Charles Dickens,1812.0,1870.0,1812,1870,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q568631,Marc Fraser Davis,Marc Fraser Davis,Q568631,American,1913.0,2000.0,1,2,Marc Davis,1913.0,2000.0,1913,2000,United States,1.0,confirmed_qid
@@ -15715,7 +15715,7 @@ wd:Q61073,Sebastian Münster,Sebastian Münster,Q61073,German,1488.0,1552.0,1,4,
 wd:Q610928,Juan Martínez Montañés,Juan Martínez Montañés,Q610928,Spanish,1568.0,1649.0,1,1,Juan Martínez Montañés,1568.0,1649.0,1568,1649,Spain,1.0,confirmed_qid
 wd:Q61097213,G. W. Cottrell,G. W. Cottrell,Q61097213,American,1800.0,1900.0,1,1,G. William Cottrell,1903.0,1995.0,1903,1995,United States,1.0,confirmed_qid_date_conflict
 wd:Q6111490,Jack Bush,Jack Bush,Q6111490,Canadian,1909.0,1977.0,1,1,Jack Bush,1909.0,1977.0,1909,1977,Canada,1.0,confirmed_qid
-wd:Q6111846,Jack Coughlin,Jack Coughlin,Q6111846,American,1932.0,,1,1,Jack Coughlin,1932.0,2025.0,1932,2025,United States,1.0,confirmed_qid
+wd:Q6111846,Jack Coughlin,Jack Coughlin,Q6111846,American,1932.0,2013.0,1,1,Jack Coughlin,1932.0,2025.0,1932,2025,United States,1.0,confirmed_qid_date_conflict
 wd:Q61122387,Charles Waldo Love,Charles Waldo Love,Q61122387,American,1881.0,1967.0,1,1,Charles Waldo Love,1881.0,1967.0,1881,1967,United States,1.0,confirmed_qid
 wd:Q611363,Anne Klein,Anne Klein,Q611363,American,1923.0,1974.0,1,40,Anne Klein,1923.0,1974.0,1923,1974,United States,1.0,confirmed_qid
 wd:Q6113656,Jack Lenor Larsen,Jack Lenor Larsen,Q6113656,American,1927.0,2020.0,1,26,Jack Lenor Larsen,1927.0,2020.0,1927,2020,United States,1.0,confirmed_qid
@@ -15788,7 +15788,7 @@ wd:Q6140645,James Ormsbee Chapin,James Ormsbee Chapin,Q6140645,American,1887.0,1
 wd:Q6140699,James Otto Lewis,James Otto Lewis,Q6140699,American,1799.0,1858.0,1,1,James Otto Lewis,1799.0,1858.0,1799,1858,United States,1.0,confirmed_qid
 wd:Q614071,Charles Robert Ashbee,Charles Robert Ashbee,Q614071,British,1863.0,1942.0,1,8,Charles Robert Ashbee,1863.0,1942.0,1863,1942,United Kingdom,1.0,confirmed_qid
 wd:Q6140884,"James Paine, the elder","James Paine, the elder",Q6140884,British,1717.0,1789.0,1,5,James Paine,1717.0,1789.0,1717,1789,Kingdom of Great Britain,1.0,confirmed_qid
-wd:Q61409312,Patrick Nagatani,Patrick Nagatani,Q61409312,American,,,0,1,Patrick Nagatani,1945.0,2017.0,1945,2017,United States,1.0,confirmed_qid
+wd:Q61409312,Patrick Nagatani,Patrick Nagatani,Q61409312,American,1945.0,2017.0,1,1,Patrick Nagatani,1945.0,2017.0,1945,2017,United States,1.0,confirmed_qid
 wd:Q61409940,George Greatbach,George Greatbach,Q61409940,British,1819.0,1884.0,1,8,George Greatbach,1819.0,1884.0,1819,1884,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q6141141,James Peller Malcolm,James Peller Malcolm,Q6141141,British,1767.0,1815.0,1,1,James Peller Malcolm,1767.0,1815.0,1767,1815,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q6141423,"James Presley Ball, Sr.","James Presley Ball, Sr.",Q6141423,American,1825.0,1904.0,1,1,"James Presley Ball, Senior",1825.0,1904.0,1825,1904,United States,1.0,confirmed_qid
@@ -15801,7 +15801,7 @@ wd:Q6143227,"James Sinclair, Earl of Caithness","James Sinclair, Earl of Caithne
 wd:Q614351,Gai Qi,Gai Qi,Q614351,Chinese,1773.0,1828.0,1,4,Gai Qi,1774.0,1829.0,1774,1829,Qing dynasty,1.0,confirmed_qid
 wd:Q6143654,James Stewart,James Stewart,Q6143654,"British, Scottish",1791.0,1863.0,1,2,James Stewart,1791.0,1863.0,1791,1863,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q6143734,James Stow,James Stow,Q6143734,British,1770.0,1820.0,1,3,James Stow,1770.0,1823.0,1770,1823,United Kingdom,1.0,confirmed_qid_date_conflict
-wd:Q614389,Geoffrey Beene,Geoffrey Beene,Q614389,American,,,0,282,Geoffrey Beene,1927.0,2004.0,1927,2004,United States,1.0,confirmed_qid
+wd:Q614389,Geoffrey Beene,Geoffrey Beene,Q614389,American,1927.0,2004.0,1,282,Geoffrey Beene,1927.0,2004.0,1927,2004,United States,1.0,confirmed_qid
 wd:Q6144027,James Tassie,James Tassie,Q6144027,"British, Scottish",1735.0,1799.0,1,31,James Tassie,1735.0,1799.0,1735,1799,Kingdom of Great Britain; Scotland,2.0,confirmed_qid
 wd:Q6144220,James Thomson,James Thomson,Q6144220,British,1788.0,1850.0,2,7,James Thomson,,1850.0,1788; 1790,1850,Kingdom of Great Britain,1.0,confirmed_qid
 wd:Q6144273,James Tibbits Willmore,James Tibbits Willmore,Q6144273,British,1800.0,1863.0,1,22,James Tibbits Willmore,1800.0,1863.0,1800,1863,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -16245,7 +16245,7 @@ wd:Q63019122,Cynthia Gallagher,Cynthia Gallagher,Q63019122,American,1950.0,,1,1,
 wd:Q63026098,Shara Hughes,Shara Hughes,Q63026098,American,1981.0,,1,1,Shara Hughes,1981.0,,1981,,United States,1.0,confirmed_qid
 wd:Q6303418,Judith Godwin,Judith Godwin,Q6303418,American,1930.0,2021.0,1,1,Judith Godwin,1930.0,2021.0,1930,2021,United States,1.0,confirmed_qid
 wd:Q6303491,Judith Joy Ross,Judith Joy Ross,Q6303491,American,1946.0,,1,12,Judith Joy Ross,1946.0,,1946,,United States,1.0,confirmed_qid
-wd:Q6303531,Judith Leiber,Judith Leiber,Q6303531,American,,,0,52,Judith Leiber,1921.0,2018.0,1921,2018,Hungary; United States,2.0,confirmed_qid
+wd:Q6303531,Judith Leiber,Judith Leiber,Q6303531,American,1921.0,2018.0,1,52,Judith Leiber,1921.0,2018.0,1921,2018,Hungary; United States,2.0,confirmed_qid
 wd:Q63035850,Caitlin Keogh,Caitlin Keogh,Q63035850,American,1982.0,,1,6,Caitlin Keogh,1982.0,,1982,,United States,1.0,confirmed_qid
 wd:Q6303669,Judith Shea,Judith Shea,Q6303669,American,1948.0,,1,1,Judith Shea,1948.0,,1948,,United States,1.0,confirmed_qid
 wd:Q63037298,Katinka Mann,Katinka Mann,Q63037298,American,1925.0,,1,3,Katinka Mann,1925.0,2022.0,1925,2022,United States,1.0,confirmed_qid
@@ -16351,7 +16351,7 @@ wd:Q63614549,Phyllis Galembo,Phyllis Galembo,Q63614549,American,1952.0,,1,6,Phyl
 wd:Q636357,Jean de Brunhoff,Jean de Brunhoff,Q636357,French,1899.0,1937.0,1,4,Jean de Brunhoff,1899.0,1937.0,1899,1937,France,1.0,confirmed_qid
 wd:Q636400,"Ashmolean Museum of Art and Archaeology, University of Oxford","Ashmolean Museum of Art and Archaeology, University of Oxford",Q636400,British,,,0,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q636430,Edward Killingworth Johnson,Edward Killingworth Johnson,Q636430,British,1825.0,1896.0,1,4,Edward Killingworth Johnson,1825.0,1896.0,1825,1896,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
-wd:Q6364496,Kansai Yamamoto,Kansai Yamamoto,Q6364496,Japanese,,,0,6,Kansai Yamamoto,1944.0,2020.0,1944,2020,Empire of Japan; Japan,2.0,confirmed_qid
+wd:Q6364496,Kansai Yamamoto,Kansai Yamamoto,Q6364496,Japanese,1944.0,2020.0,1,6,Kansai Yamamoto,1944.0,2020.0,1944,2020,Empire of Japan; Japan,2.0,confirmed_qid
 wd:Q63677316,William Burgis,William Burgis,Q63677316,British,1717.0,1731.0,1,4,William Burgis,,,,,,0.0,confirmed_qid
 wd:Q63683664,Marcelo Brodsky,Marcelo Brodsky,Q63683664,Argentinian,1954.0,,1,1,Marcelo Brodsky,1954.0,,1954,,Argentina,1.0,confirmed_qid
 wd:Q6369266,Carel Breydel,Carel Breydel,Q6369266,Flemish,1678.0,1733.0,1,1,Karel Breydel,1678.0,1733.0,1678,1733,Southern Netherlands,1.0,confirmed_qid
@@ -16777,12 +16777,12 @@ wd:Q67036,Alfred Rethel,Alfred Rethel,Q67036,German,1816.0,1859.0,1,13,Alfred Re
 wd:Q67044542,Tucker Factory,Tucker Factory,Q67044542,American,1826.0,1838.0,1,26,,,,,,,,qid_not_in_wikidata_file
 wd:Q67045278,Thomas Tucker,Thomas Tucker,Q67045278,American,1812.0,1890.0,1,2,Thomas Tucker,1812.0,1890.0,1812,1890,United States,1.0,confirmed_qid
 wd:Q6704912,Lurelle Guild,Lurelle Guild,Q6704912,American,1898.0,1985.0,1,3,Lurelle Guild,1898.0,,1898,1985; 1986,United States,1.0,confirmed_qid
-wd:Q6706020,Lutz Bacher,Lutz Bacher,Q6706020,American,,,0,4,Lutz Bacher,1943.0,2019.0,1943,2019,United States,1.0,confirmed_qid
+wd:Q6706020,Lutz Bacher,Lutz Bacher,Q6706020,American,,2019.0,0,4,Lutz Bacher,1943.0,2019.0,1943,2019,United States,1.0,confirmed_qid
 wd:Q670611,Leopold Kupelwieser,Leopold Kupelwieser,Q670611,Austrian,1776.0,1862.0,1,1,Leopold Kupelwieser,1796.0,1862.0,1796,1862,Austrian Empire,1.0,confirmed_qid_date_conflict
 wd:Q670632,Master Bertram von Minden,Master Bertram von Minden,Q670632,German,1340.0,1415.0,1,2,Master Bertram,1345.0,1415.0,1345,1415,Germany,1.0,confirmed_qid_date_conflict
 wd:Q670805,Niklaus Manuel Deutsch,Niklaus Manuel Deutsch,Q670805,Swiss,1484.0,1530.0,1,4,Niklaus Manuel,1484.0,1530.0,1484,1530,Switzerland,1.0,confirmed_qid
 wd:Q67095,Jeremias Drexel,Jeremias Drexel,Q67095,German,1581.0,1638.0,1,9,Jeremias Drexel,1581.0,1638.0,1581,1638,Germany,1.0,confirmed_qid
-wd:Q6711,Allen Ginsberg,Allen Ginsberg,Q6711,American,,,0,1,Allen Ginsberg,1926.0,1997.0,1926,1997,United States,1.0,confirmed_qid
+wd:Q6711,Allen Ginsberg,Allen Ginsberg,Q6711,American,1926.0,1997.0,1,1,Allen Ginsberg,1926.0,1997.0,1926,1997,United States,1.0,confirmed_qid
 wd:Q6712846,M. Louise Stowell,M. Louise Stowell,Q6712846,American,1861.0,1930.0,1,1,M. Louise Stowell,1861.0,1930.0,1861,1930,United States,1.0,confirmed_qid
 wd:Q6712884,Sultan Muhammad,Sultan Muhammad,Q6712884,Iranian,1500.0,1550.0,1,6,Sultan Muhammad,1470.0,1555.0,1470,1555,Safavid Iran,1.0,confirmed_qid_date_conflict
 wd:Q67131647,Cornelius Kierstede,Cornelius Kierstede,Q67131647,American,1674.0,1760.0,1,6,Cornelius Kierstede,1674.0,1757.0,1674,1757,,0.0,confirmed_qid_date_conflict
@@ -16872,7 +16872,7 @@ wd:Q6761827,Marian Allen,Marian Allen,Q6761827,"British, born Australia",1892.0,
 wd:Q6762024,Mariana Griswold Van Rensselaer,Mariana Griswold Van Rensselaer,Q6762024,American,1851.0,1934.0,1,3,Mariana Griswold Van Rensselaer,1851.0,1934.0,1851,1934,United States,1.0,confirmed_qid
 wd:Q67624,Otto Steinert,Otto Steinert,Q67624,German,1915.0,1978.0,1,1,Otto Steinert,1915.0,1978.0,1915,1978,Germany,1.0,confirmed_qid
 wd:Q676247,Simon Marmion,Simon Marmion,Q676247,French,1425.0,1489.0,1,2,Simon Marmion,,,1420; 1425,1489; 1490,France,1.0,confirmed_qid
-wd:Q6762808,Marie Cosindas,Marie Cosindas,Q6762808,American,,2017.0,0,1,Marie Cosindas,,2017.0,1923; 1925,2017,United States,1.0,confirmed_qid
+wd:Q6762808,Marie Cosindas,Marie Cosindas,Q6762808,American,1923.0,2017.0,1,1,Marie Cosindas,,2017.0,1923; 1925,2017,United States,1.0,confirmed_qid
 wd:Q6762816,Marie Cuttoli,Marie Cuttoli,Q6762816,French,1879.0,1973.0,1,2,Marie Cuttoli,1879.0,1973.0,1879,1973,France,1.0,confirmed_qid
 wd:Q6763068,Marie Watt,Marie Watt,Q6763068,"Seneca, American",1967.0,,1,1,,1967.0,,1967,,United States,1.0,confirmed_qid
 wd:Q6763088,Marie Zimmermann,Marie Zimmermann,Q6763088,American,1879.0,1972.0,1,17,Marie Zimmermann,1879.0,1972.0,1879,1972,United States,1.0,confirmed_qid
@@ -16904,7 +16904,7 @@ wd:Q6776418,Martin Puryear,Martin Puryear,Q6776418,American,1941.0,,1,6,Martin P
 wd:Q6776939,Martinus Saeghmolen,Martinus Saeghmolen,Q6776939,Dutch,1620.0,1669.0,1,2,Martin Zaagmolen,1620.0,1669.0,1620,1669,Dutch Republic,1.0,confirmed_qid
 wd:Q677718,Paul de Reneaulme,Paul de Reneaulme,Q677718,French,1560.0,1624.0,1,1,,1560.0,1624.0,1560,1624,France,1.0,confirmed_qid
 wd:Q6778332,Marvin E. Newman,Marvin E. Newman,Q6778332,American,1927.0,2023.0,1,4,Marvin E. Newman,1927.0,2023.0,1927,2023,United States,1.0,confirmed_qid
-wd:Q6778377,Marvin Israel,Marvin Israel,Q6778377,American,1924.0,,1,3,Marvin Israel,1924.0,1984.0,1924,1984,United States,1.0,confirmed_qid
+wd:Q6778377,Marvin Israel,Marvin Israel,Q6778377,American,1924.0,1984.0,1,3,Marvin Israel,1924.0,1984.0,1924,1984,United States,1.0,confirmed_qid
 wd:Q6778409,Marvin Lipofsky,Marvin Lipofsky,Q6778409,American,1938.0,2016.0,1,1,Marvin Lipofsky,1938.0,2016.0,1938,2016,United States,1.0,confirmed_qid
 wd:Q6778867,Mary Ann Davenport,Mary Ann Davenport,Q6778867,British,1759.0,1843.0,1,1,Mary Ann Davenport,1759.0,1843.0,1759,1843,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q6778952,Mary Anne Schimmelpenninck,Mary Anne Schimmelpenninck,Q6778952,British,1778.0,1856.0,1,1,,1778.0,1856.0,1778,1856,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -17154,7 +17154,7 @@ wd:Q698436,Dan Graham,Dan Graham,Q698436,American,1942.0,2022.0,1,9,Dan Graham,1
 wd:Q698624,Georg Pencz,Georg Pencz,Q698624,German,1500.0,1550.0,1,150,,1500.0,1550.0,1500,1550,Germany,1.0,confirmed_qid
 wd:Q698667,Francesco Clemente,Francesco Clemente,Q698667,Italian,1952.0,,1,22,Francesco Clemente,1952.0,,1952,,Italy,1.0,confirmed_qid
 wd:Q698929,Rudolf Jettmar,Rudolf Jettmar,Q698929,Austrian,1869.0,1869.0,1,7,Rudolf Jettmar,1869.0,1939.0,1869,1939,Austria,1.0,confirmed_qid_date_conflict
-wd:Q6989295,Neil Selkirk,Neil Selkirk,Q6989295,"American, born England",,,0,93,Neil Selkirk,1947.0,,1947,,United States,1.0,confirmed_qid
+wd:Q6989295,Neil Selkirk,Neil Selkirk,Q6989295,"American, born England",1947.0,,1,93,Neil Selkirk,1947.0,,1947,,United States,1.0,confirmed_qid
 wd:Q698936,Friedrich August Brand,Friedrich August Brand,Q698936,Austrian,1735.0,1806.0,1,1,Friedrich August Brand,1735.0,1806.0,1735,1806,Germany,1.0,confirmed_qid
 wd:Q6989468,Neil Welliver,Neil Welliver,Q6989468,American,1929.0,2005.0,1,2,Neil Welliver,1929.0,2005.0,1929,2005,United States,1.0,confirmed_qid
 wd:Q6990000,Nell Blaine,Nell Blaine,Q6990000,American,1922.0,1996.0,1,6,Nell Blaine,1922.0,1996.0,1922,1996,United States,1.0,confirmed_qid
@@ -17194,7 +17194,7 @@ wd:Q7025243,Nicholas Condy,Nicholas Condy,Q7025243,British,1793.0,1857.0,1,1,Nic
 wd:Q7025683,Nicholas Joseph Crowley,Nicholas Joseph Crowley,Q7025683,Irish,1819.0,1857.0,1,1,Nicholas Joseph Crowley,1819.0,1857.0,1819,1857,Ireland,1.0,confirmed_qid
 wd:Q702604,Johann Wilhelm Schirmer,Johann Wilhelm Schirmer,Q702604,German,1807.0,1863.0,1,2,Johann Wilhelm Schirmer,1807.0,1863.0,1807,1863,Kingdom of Prussia,1.0,confirmed_qid
 wd:Q702609,Wang Duo,Wang Duo,Q702609,Chinese,1592.0,1652.0,1,6,Wang Duo,1592.0,1652.0,1592,1652,Ming dynasty; Qing dynasty,2.0,confirmed_qid
-wd:Q702625,Marc Riboud,Marc Riboud,Q702625,French,,,0,19,Marc Riboud,1923.0,2016.0,1923,2016,France,1.0,confirmed_qid
+wd:Q702625,Marc Riboud,Marc Riboud,Q702625,French,1923.0,2016.0,1,19,Marc Riboud,1923.0,2016.0,1923,2016,France,1.0,confirmed_qid
 wd:Q7026305,Nicholas Thomas Dall,Nicholas Thomas Dall,Q7026305,Scandinavian,1676.0,1776.0,1,1,Nicholas Thomas Dall,1706.0,1776.0,1706,1776,Kingdom of Denmark,1.0,confirmed_qid_date_conflict
 wd:Q702700,Joseph Nicolas Robert-Fleury,Joseph Nicolas Robert-Fleury,Q702700,"French, born Germany",1797.0,1890.0,1,3,Joseph-Nicolas Robert-Fleury,1797.0,1890.0,1797,1890,France,1.0,confirmed_qid
 wd:Q702789,Soejima Taneomi,Soejima Taneomi,Q702789,Japanese,1828.0,1905.0,1,5,Soejima Taneomi,1828.0,1905.0,1828,1905,Empire of Japan,1.0,confirmed_qid
@@ -17394,7 +17394,7 @@ wd:Q712867,Louis Hippolyte Lebas,Louis Hippolyte Lebas,Q712867,French,1782.0,186
 wd:Q7128938,Pam Hogg,Pam Hogg,Q7128938,British,,,0,4,Pam Hogg,,2025.0,1951; 1959,2025,United Kingdom,1.0,confirmed_qid
 wd:Q7129,Cosmè Tura (Cosimo di Domenico di Bonaventura),Cosmè Tura (Cosimo di Domenico di Bonaventura),Q7129,Italian,1433.0,1495.0,1,7,Cosimo Tura,1430.0,1495.0,1430,1495,,0.0,confirmed_qid_date_conflict
 wd:Q712941,Johannes de Turrecremata,Johannes de Turrecremata,Q712941,Spanish,1388.0,1468.0,1,1,Juan de Torquemada,1388.0,1468.0,1388,1468,Crown of Castile,1.0,confirmed_qid
-wd:Q712996,Minor White,Minor White,Q712996,American,,,0,5,Minor White,1908.0,1976.0,1908,1976,United States,1.0,confirmed_qid
+wd:Q712996,Minor White,Minor White,Q712996,American,1908.0,1976.0,1,5,Minor White,1908.0,1976.0,1908,1976,United States,1.0,confirmed_qid
 wd:Q713017,Austin Osman Spare,Austin Osman Spare,Q713017,British,1886.0,1956.0,1,3,Austin Osman Spare,,1956.0,1886; 1888,1956,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q713053,Triptolemos Painter,Triptolemos Painter,Q713053,,,,0,19,Triptolemos Painter,-600.0,-500.0,-600,-500,Classical Athens,1.0,confirmed_qid
 wd:Q71309819,Hans Stutte,Hans Stutte,Q71309819,German,1625.0,1625.0,1,3,Hans Stutte,,,,,Germany,1.0,confirmed_qid
@@ -17525,7 +17525,7 @@ wd:Q7183756,Philip Hone,Philip Hone,Q7183756,American,1780.0,1851.0,1,2,Philip H
 wd:Q7183762,Philip Hooker,Philip Hooker,Q7183762,American,1766.0,1836.0,1,1,Philip Hooker,1766.0,1836.0,1766,1836,United States,1.0,confirmed_qid
 wd:Q7183846,Philip Jean,Philip Jean,Q7183846,British,1755.0,1802.0,1,4,Philip Jean,1755.0,1802.0,1755,1802,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q7184041,Philip Martiny,Philip Martiny,Q7184041,American,1858.0,1927.0,1,2,Philip Martiny,1858.0,1927.0,1858,1927,France; United States,2.0,confirmed_qid
-wd:Q7184263,Philip Rahv,Philip Rahv,Q7184263,"American, born Russia",,,0,2,Philip Rahv,1908.0,1973.0,1908,1973,United States,1.0,confirmed_qid
+wd:Q7184263,Philip Rahv,Philip Rahv,Q7184263,"American, born Russia",1908.0,1973.0,1,2,Philip Rahv,1908.0,1973.0,1908,1973,United States,1.0,confirmed_qid
 wd:Q7184446,Philip Syng Jr.,Philip Syng Jr.,Q7184446,American,1703.0,1789.0,1,5,Philip Syng,1703.0,1789.0,1703,1789,,0.0,confirmed_qid
 wd:Q7184470,Philip Tideman,Philip Tideman,Q7184470,Dutch,1657.0,1705.0,1,2,Philip Tideman,1657.0,1705.0,1657,1705,Dutch Republic,1.0,confirmed_qid
 wd:Q718709,Dr. William Crotch,Dr. William Crotch,Q718709,British,1775.0,1847.0,1,1,William Crotch,1775.0,1847.0,1775,1847,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -17668,7 +17668,7 @@ wd:Q7279482,Rachelle Thiewes,Rachelle Thiewes,Q7279482,American,1952.0,,1,1,,195
 wd:Q72795,Louise of Orléans,Louise of Orléans,Q72795,French,1812.0,1850.0,1,1,Louise of Orléans,1812.0,1850.0,1812,1850,France,1.0,confirmed_qid
 wd:Q727974,Pedro de Mena,Pedro de Mena,Q727974,Spanish,1628.0,1688.0,1,3,Pedro De Mena,1628.0,1688.0,1628,1688,Spain,1.0,confirmed_qid
 wd:Q7279809,Rackstraw Downes,Rackstraw Downes,Q7279809,American,1939.0,,1,3,Rackstraw Downes,1939.0,,1939,,United States,1.0,confirmed_qid
-wd:Q728087,Ron Arad,Ron Arad,Q728087,British,1951.0,2051.0,1,4,Ron Arad,1951.0,,1951,,Israel; United Kingdom,2.0,confirmed_qid
+wd:Q728087,Ron Arad,Ron Arad,Q728087,British,1951.0,,1,4,Ron Arad,1951.0,,1951,,Israel; United Kingdom,2.0,confirmed_qid
 wd:Q728088,Jean Hélion,Jean Hélion,Q728088,French,1904.0,1987.0,1,10,Jean Hélion,1904.0,1987.0,1904,1987,France,1.0,confirmed_qid
 wd:Q728117,Karel Skréta,Karel Skréta,Q728117,Bohemian,1610.0,1674.0,1,1,Karel Škréta,1610.0,1674.0,1610,1674,,0.0,confirmed_qid
 wd:Q728173,Achille-Jacques-Jean-Marie Devéria,Achille-Jacques-Jean-Marie Devéria,Q728173,French,1800.0,1857.0,1,19,Achille Devéria,1800.0,1857.0,1800,1857,France,1.0,confirmed_qid
@@ -17724,7 +17724,7 @@ wd:Q7313425,Renold Elstrack,Renold Elstrack,Q7313425,British,1570.0,1625.0,1,11,
 wd:Q731430,Léonce Bénédite,Léonce Bénédite,Q731430,French,1856.0,1925.0,1,2,Léonce Bénédite,1859.0,1925.0,1859,1925,France,1.0,confirmed_qid_date_conflict
 wd:Q731456,John C. Pemberton,John C. Pemberton,Q731456,American,1814.0,1881.0,1,1,John C. Pemberton,1814.0,1881.0,1814,1881,Confederate States of America,1.0,confirmed_qid
 wd:Q731533,Jean-Baptiste Joseph Pater,Jean-Baptiste Joseph Pater,Q731533,French,1695.0,1736.0,1,13,Jean-Baptiste Pater,1695.0,1736.0,1695,1736,France,1.0,confirmed_qid
-wd:Q731595,Mario Giacomelli,Mario Giacomelli,Q731595,Italian,,,0,3,Mario Giacomelli,1925.0,2000.0,1925,2000,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q731595,Mario Giacomelli,Mario Giacomelli,Q731595,Italian,1925.0,2000.0,1,3,Mario Giacomelli,1925.0,2000.0,1925,2000,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q731717,William Heath Robinson,William Heath Robinson,Q731717,British,1872.0,1944.0,1,26,,1872.0,1944.0,1872,1944,United Kingdom,1.0,confirmed_qid
 wd:Q7317474,Reuben Kadish,Reuben Kadish,Q7317474,American,1913.0,1992.0,1,8,Reuben Kadish,1913.0,1992.0,1913,1992,United States,1.0,confirmed_qid
 wd:Q7317496,Reuben Nakian,Reuben Nakian,Q7317496,American,1897.0,1986.0,1,10,Reuben Nakian,1897.0,1986.0,1897,1986,United States,1.0,confirmed_qid
@@ -17891,7 +17891,7 @@ wd:Q7369767,Rossella Jardini,Rossella Jardini,Q7369767,Italian,1952.0,,1,5,Rosse
 wd:Q737068,Richard Felton Outcault,Richard Felton Outcault,Q737068,American,1863.0,1928.0,1,2,Richard F. Outcault,1863.0,1928.0,1863,1928,United States,1.0,confirmed_qid
 wd:Q737117,Franz Joachim Beich,Franz Joachim Beich,Q737117,German,1665.0,1745.0,1,16,Franz Joachim Beich,1665.0,1748.0,1665,1748,Germany,1.0,confirmed_qid_date_conflict
 wd:Q737137,Jean-Baptiste Oudry,Jean-Baptiste Oudry,Q737137,French,1686.0,1755.0,1,84,Jean-Baptiste Oudry,1686.0,1755.0,1686,1755,France,1.0,confirmed_qid
-wd:Q7372362,Roxanne Dunbar-Ortiz,Roxanne Dunbar-Ortiz,Q7372362,American,,,0,3,Roxanne Dunbar-Ortiz,1938.0,,1938,,United States,1.0,confirmed_qid
+wd:Q7372362,Roxanne Dunbar-Ortiz,Roxanne Dunbar-Ortiz,Q7372362,American,1939.0,,1,3,Roxanne Dunbar-Ortiz,1938.0,,1938,,United States,1.0,confirmed_qid
 wd:Q7372739,Roy De Forest,Roy De Forest,Q7372739,American,1930.0,2007.0,1,1,Roy De Forest,1930.0,2007.0,1930,2007,United States,1.0,confirmed_qid
 wd:Q737533,"Louis XIII, King of France","Louis XIII, King of France",Q737533,French,1601.0,1643.0,1,4,Louis XIII of France,1601.0,1643.0,1601,1643,Kingdom of France; Kingdom of Navarre,2.0,confirmed_qid
 wd:Q7375675,Stuart Richard Erskine,Stuart Richard Erskine,Q7375675,British,1869.0,1960.0,1,1,Ruairidh Erskine,1869.0,1960.0,1869,1960,United Kingdom; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -18230,7 +18230,7 @@ wd:Q7700965,Tenzing Rigdol,Tenzing Rigdol,Q7700965,,1982.0,,1,1,Tenzing Rigdol,1
 wd:Q770177,James Whitcomb Riley,James Whitcomb Riley,Q770177,American,1849.0,1916.0,1,1,James Whitcomb Riley,1849.0,1916.0,1849,1916,United States,1.0,confirmed_qid
 wd:Q7701952,Terence Main,Terence Main,Q7701952,American,1954.0,,1,3,Terence Main,1954.0,,1954,,United States,1.0,confirmed_qid
 wd:Q77033,Wilhelm von Gloeden,Wilhelm von Gloeden,Q77033,"Italian, born Germany",1886.0,1931.0,1,48,Wilhelm von Gloeden,1856.0,1931.0,1856,1931,Germany,1.0,confirmed_qid_date_conflict
-wd:Q770400,Augustus Frederick Sherman,Augustus Frederick Sherman,Q770400,American,,,0,55,Augustus Frederick Sherman,1865.0,1925.0,1865,1925,United States,1.0,confirmed_qid
+wd:Q770400,Augustus Frederick Sherman,Augustus Frederick Sherman,Q770400,American,1865.0,1925.0,1,55,Augustus Frederick Sherman,1865.0,1925.0,1865,1925,United States,1.0,confirmed_qid
 wd:Q7704039,Terry Adkins,Terry Adkins,Q7704039,American,1953.0,2014.0,1,1,Terry Adkins,1953.0,2014.0,1953,2014,United States,1.0,confirmed_qid
 wd:Q770495,Augustus Lukeman,Augustus Lukeman,Q770495,American,1871.0,1935.0,1,4,Augustus Lukeman,1872.0,1935.0,1872,1935,United States,1.0,confirmed_qid
 wd:Q770625,Augustus Saint-Gaudens,Augustus Saint-Gaudens; Louis St. Gaudens,Q770625,American,1848.0,1907.0,2,61,Augustus Saint-Gaudens,1848.0,1907.0,1848,1907,United States,1.0,confirmed_qid
@@ -18463,7 +18463,7 @@ wd:Q78163044,Kay Hillman,Kay Hillman,Q78163044,American,1897.0,1996.0,1,1,Kay Hi
 wd:Q78163102,Ester Speakman,Ester Speakman,Q78163102,American,1832.0,1875.0,1,1,,,,,,United States,1.0,confirmed_qid
 wd:Q78164423,Fay Lansner,Fay Lansner,Q78164423,American,1921.0,2010.0,1,1,Fay Lansner,1921.0,2010.0,1921,2010,United States,1.0,confirmed_qid
 wd:Q7816807,Tom McGrath,Tom McGrath,Q7816807,American,1978.0,,1,1,Tom McGrath,1978.0,,1978,,United States,1.0,confirmed_qid
-wd:Q781717,Malick Sidibé,Malick Sidibé,Q781717,Malian,1936.0,,1,18,Malick Sidibé,1936.0,2016.0,1936,2016,Mali,1.0,confirmed_qid
+wd:Q781717,Malick Sidibé,Malick Sidibé,Q781717,Malian,1936.0,2016.0,1,18,Malick Sidibé,1936.0,2016.0,1936,2016,Mali,1.0,confirmed_qid
 wd:Q78171751,Lucy Ashjian,Lucy Ashjian,Q78171751,American,1907.0,1993.0,1,6,Lucy Ashjian,1907.0,1993.0,1907,1993,United States,1.0,confirmed_qid
 wd:Q781934,Jacques Androuet Du Cerceau,Jacques Androuet Du Cerceau,Q781934,French,1510.0,1585.0,1,968,Jacques I Androuet du Cerceau,,,1510; 1520,1585; 1586,France,1.0,confirmed_qid
 wd:Q7819747,Tommy Nutter,Tommy Nutter,Q7819747,British,1943.0,1992.0,1,5,Tommy Nutter,1943.0,1992.0,1943,1992,United Kingdom,1.0,confirmed_qid
@@ -18636,9 +18636,9 @@ wd:Q8008755,William Frank Browne,William Frank Browne,Q8008755,American,,1867.0,
 wd:Q8008902,William Faden the Younger,William Faden the Younger,Q8008902,British,1749.0,1836.0,1,9,William Faden,1749.0,1836.0,1749,1836,Kingdom of Great Britain,1.0,confirmed_qid
 wd:Q8009038,William Finden,William Finden,Q8009038,British,1787.0,1852.0,1,13,William Finden,1787.0,1852.0,1787,1852,United Kingdom,1.0,confirmed_qid
 wd:Q8009206,William Fordyce Mavor,William Fordyce Mavor,Q8009206,"British, born Scotland",1758.0,1837.0,1,1,William Fordyce Mavor,1758.0,1837.0,1758,1837,,0.0,confirmed_qid
-wd:Q8009278,William Thomas Horner Fox-Strangways,William Thomas Horner Fox-Strangways,Q8009278,British,,,0,1,"William Fox-Strangways, 4th Earl of Ilchester",1795.0,1865.0,1795,1865,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
+wd:Q8009278,William Thomas Horner Fox-Strangways,William Thomas Horner Fox-Strangways,Q8009278,British,1795.0,1865.0,1,1,"William Fox-Strangways, 4th Earl of Ilchester",1795.0,1865.0,1795,1865,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q8009381,William Frederick Deacon,William Frederick Deacon,Q8009381,British,1799.0,1845.0,1,29,William Frederick Deacon,1799.0,,1799,1844; 1845,,0.0,confirmed_qid
-wd:Q8009398,William Frederick Lake Price,William Frederick Lake Price,Q8009398,British,,,0,2,William Frederick Lake Price,1810.0,1896.0,1810,1896,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
+wd:Q8009398,William Frederick Lake Price,William Frederick Lake Price,Q8009398,British,1810.0,1896.0,1,2,William Frederick Lake Price,1810.0,1896.0,1810,1896,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q8009414,William Frederick Wells,William Frederick Wells,Q8009414,British,1764.0,1836.0,1,1,William Frederick Wells,1762.0,1836.0,1762,1836,Kingdom of Great Britain; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
 wd:Q8009572,William G. Preston,William G. Preston,Q8009572,American,1842.0,1910.0,1,1,William G. Preston,1842.0,1910.0,1842,1910,United States,1.0,confirmed_qid
 wd:Q8009689,William A. Garnett,William A. Garnett,Q8009689,American,1916.0,2006.0,1,2,William Garnett,1916.0,2006.0,1916,2006,United States,1.0,confirmed_qid
@@ -18809,7 +18809,7 @@ wd:Q812105,Bayard Taylor,Bayard Taylor,Q812105,American,1825.0,1878.0,1,3,Bayard
 wd:Q8121957,Francis William Topham,Francis William Topham,Q8121957,British,1808.0,1877.0,1,6,Francis William Topham,1808.0,1877.0,1808,1877,United Kingdom of Great Britain and Ireland,1.0,confirmed_qid
 wd:Q813142,Beate Gütschow,Beate Gütschow,Q813142,German,1970.0,,1,1,,1970.0,,1970,,Germany,1.0,confirmed_qid
 wd:Q81438,Walt Whitman,Walt Whitman,Q81438,American,1819.0,1892.0,1,7,Walt Whitman,1819.0,1892.0,1819,1892,United States,1.0,confirmed_qid
-wd:Q81447,Aldous Huxley,Aldous Huxley,Q81447,British,,,0,2,Aldous Huxley,1894.0,1963.0,1894,1963,United Kingdom,1.0,confirmed_qid
+wd:Q81447,Aldous Huxley,Aldous Huxley,Q81447,British,1894.0,1963.0,1,2,Aldous Huxley,1894.0,1963.0,1894,1963,United Kingdom,1.0,confirmed_qid
 wd:Q81453742,Sophia Catherine Musters (née Heywood),Sophia Catherine Musters (née Heywood),Q81453742,British,1758.0,1819.0,1,1,Sophia Catherine Heywood,1758.0,1819.0,1758,1819,,0.0,confirmed_qid
 wd:Q81506,"Charles I, King of England, Scotland, Wales and Ireland","Charles I, King of England, Scotland, Wales and Ireland",Q81506,British,1600.0,1649.0,1,28,Charles I of England,1600.0,1649.0,1600,1649,Kingdom of England,1.0,confirmed_qid
 wd:Q81518,Achille Bazaine,Achille Bazaine,Q81518,French,1811.0,1888.0,1,1,François Achille Bazaine,1811.0,1888.0,1811,1888,France,1.0,confirmed_qid
@@ -18882,7 +18882,7 @@ wd:Q827021,Burgoyne Diller,Burgoyne Diller,Q827021,American,1906.0,1965.0,1,4,Bu
 wd:Q827495,Jean Messagier,Jean Messagier,Q827495,French,1920.0,1999.0,1,6,Jean Messagier,1920.0,1999.0,1920,1999,France,1.0,confirmed_qid
 wd:Q827547,Alfonso Ossorio,Alfonso Ossorio,Q827547,"American, born Philippines",1916.0,1990.0,1,8,Alfonso A. Ossorio,1916.0,1990.0,1916,1990,Philippines; United States,2.0,confirmed_qid
 wd:Q82781515,Nyon l'aîné,Nyon l'aîné,Q82781515,French,,,0,3,Jean-Luc Nyon,1740.0,1799.0,1740,1799,,0.0,confirmed_qid
-wd:Q827998,Ger van Elk,Ger van Elk,Q827998,Dutch,,2014.0,0,1,Ger van Elk,1941.0,2014.0,1941,2014,Kingdom of the Netherlands,1.0,confirmed_qid
+wd:Q827998,Ger van Elk,Ger van Elk,Q827998,Dutch,1941.0,2014.0,1,1,Ger van Elk,1941.0,2014.0,1941,2014,Kingdom of the Netherlands,1.0,confirmed_qid
 wd:Q82800530,Philippe Béhagle,Philippe Béhagle,Q82800530,French,1641.0,1705.0,1,6,Philippe Behagle,1641.0,1705.0,1641,1705,,0.0,confirmed_qid
 wd:Q828010,William Tucker,William Tucker,Q828010,American,1935.0,,1,4,William G. Tucker,1935.0,,1935,,Egypt; United Kingdom; United States,3.0,confirmed_qid
 wd:Q828350,Ernest Trova,Ernest Trova,Q828350,American,1927.0,2009.0,1,4,Ernest Trova,1927.0,2009.0,1927,2009,United States,1.0,confirmed_qid
@@ -18938,7 +18938,7 @@ wd:Q84081193,John Groth,John Groth,Q84081193,American,1908.0,1988.0,1,1,John Gro
 wd:Q8409,Alexander III of Macedon,Alexander III of Macedon,Q8409,Greek,-356.0,-323.0,1,2,Alexander the Great,-355.0,-322.0,-355,-322,Macedonia,1.0,confirmed_qid
 wd:Q84148,Alfred Brendel,Alfred Brendel,Q84148,German,1931.0,,1,3,Alfred Brendel,1931.0,2025.0,1931,2025,Austria; Czechoslovakia,2.0,confirmed_qid
 wd:Q84201,Archduke Karl Duke of Teschen,Archduke Karl Duke of Teschen,Q84201,Austrian,1771.0,1847.0,1,1,"Archduke Charles, Duke of Teschen",1771.0,1847.0,1771,1847,Austrian Empire,1.0,confirmed_qid
-wd:Q84217,Rudolf Nureyev,Rudolf Nureyev,Q84217,Russian,,,0,1,Rudolf Nureyev,1938.0,1993.0,1938,1993,Austria; Soviet Union,2.0,confirmed_qid
+wd:Q84217,Rudolf Nureyev,Rudolf Nureyev,Q84217,Russian,1938.0,1993.0,1,1,Rudolf Nureyev,1938.0,1993.0,1938,1993,Austria; Soviet Union,2.0,confirmed_qid
 wd:Q84289,George von Peuerbach,George von Peuerbach,Q84289,Austrian,1423.0,1461.0,1,1,Georg von Peuerbach,1423.0,1461.0,1423,1461,,0.0,confirmed_qid
 wd:Q84305,Johann Bernhard Fischer von Erlach,Johann Bernhard Fischer von Erlach,Q84305,Austrian,1656.0,1723.0,1,4,Johann Bernhard Fischer von Erlach,1656.0,1723.0,1656,1723,Habsburg monarchy,1.0,confirmed_qid
 wd:Q84312,Richard Neutra,Richard Neutra,Q84312,Austrian,1892.0,1970.0,1,1,Richard Neutra,1892.0,1970.0,1892,1970,Austria; United States,2.0,confirmed_qid
@@ -19012,7 +19012,7 @@ wd:Q86078,Anni Albers,Anni Albers,Q86078,"American, born Germany",1899.0,1994.0,
 wd:Q8612,Andrew Johnson,Andrew Johnson,Q8612,American,1808.0,1875.0,1,6,Andrew Johnson,1808.0,1875.0,1808,1875,United States,1.0,confirmed_qid
 wd:Q861385,Pellegrino Tibaldi,Pellegrino Tibaldi,Q861385,Italian,1527.0,1596.0,1,37,Pellegrini Tiballdi,1527.0,1596.0,1527,1596,Duchy of Milan,1.0,confirmed_qid
 wd:Q861756,John Sloan,John Sloan,Q861756,American,1871.0,1951.0,1,298,John Sloan,1871.0,1951.0,1871,1951,United States,1.0,confirmed_qid
-wd:Q861953,Bill Blass,Bill Blass,Q861953,American,,,0,75,Bill Blass,1922.0,2002.0,1922,2002,United States,1.0,confirmed_qid
+wd:Q861953,Bill Blass,Bill Blass,Q861953,American,1922.0,2002.0,1,75,Bill Blass,1922.0,2002.0,1922,2002,United States,1.0,confirmed_qid
 wd:Q862473,Thierry Mugler,Thierry Mugler,Q862473,French,1948.0,2022.0,1,54,Thierry Mugler,,2022.0,1945; 1948,2022,France,1.0,confirmed_qid
 wd:Q862623,Bill Traylor,Bill Traylor,Q862623,American,1853.0,1949.0,1,11,Bill Traylor,1854.0,1949.0,1854,1949,United States,1.0,confirmed_qid
 wd:Q86289401,Emile Béchard,Emile Béchard,Q86289401,French,1859.0,1899.0,1,3,Emile Béchard,1844.0,,1844,1891; 1917,France,1.0,confirmed_qid_date_conflict
@@ -19216,7 +19216,7 @@ wd:Q90698621,Louis Le Coeur,Louis Le Coeur,Q90698621,French,1784.0,1825.0,1,1,Lo
 wd:Q9082,Joseph Victor von Scheffel,Joseph Victor von Scheffel,Q9082,German,1826.0,1886.0,1,1,Joseph Victor von Scheffel,1826.0,1886.0,1826,1886,Grand Duchy of Baden,1.0,confirmed_qid
 wd:Q908373,Jozsef Domjan,Jozsef Domjan,Q908373,"American, born Hungary",1907.0,1992.0,1,2,József Domján,1907.0,1992.0,1907,1992,United States,1.0,confirmed_qid
 wd:Q9088264,Tomás López Enguidanos,Tomás López Enguidanos,Q9088264,Spanish,1760.0,1814.0,1,8,Tomás López Enguídanos,1773.0,1814.0,1773,1814,Spain,1.0,confirmed_qid_date_conflict
-wd:Q909,Jorge Luis Borges,Jorge Luis Borges,Q909,Argentinian,,,0,1,Jorge Luis Borges,1899.0,1986.0,1899,1986,Argentina,1.0,confirmed_qid
+wd:Q909,Jorge Luis Borges,Jorge Luis Borges,Q909,Argentinian,1899.0,1986.0,1,1,Jorge Luis Borges,1899.0,1986.0,1899,1986,Argentina,1.0,confirmed_qid
 wd:Q9096553,Xavier Corberó,Xavier Corberó,Q9096553,Spanish,1935.0,2017.0,1,2,Xavier Corbero,1935.0,2017.0,1935,2017,Spain,1.0,confirmed_qid
 wd:Q909809,Kaj Franck,Kaj Franck,Q909809,Finnish,1911.0,1989.0,1,22,Kaj Franck,1911.0,1989.0,1911,1989,Finland; Grand Duchy of Finland,2.0,confirmed_qid
 wd:Q909885,Jean-Henri Hassenfratz,Jean-Henri Hassenfratz,Q909885,French,1755.0,1827.0,1,1,Jean Henri Hassenfratz,1755.0,1827.0,1755,1827,France,1.0,confirmed_qid
@@ -19595,7 +19595,7 @@ wd:Q95192935,Nannette Stocker,Nannette Stocker,Q95192935,Austrian,1781.0,1819.0,
 wd:Q95193180,"Margaret, Lady Butts","Margaret, Lady Butts",Q95193180,British,1485.0,1545.0,1,2,Margaret Butts,1505.0,,1505,,England,1.0,confirmed_qid_date_conflict
 wd:Q951933,Félicien David,Félicien David,Q951933,French,1810.0,1876.0,1,2,Félicien-César David,1810.0,1876.0,1810,1876,France,1.0,confirmed_qid
 wd:Q952038,Antoine-Félix Boisselier,Antoine-Félix Boisselier,Q952038,French,1790.0,1857.0,1,1,Antoine-Félix Boisselier,1790.0,1857.0,1790,1857,France,1.0,confirmed_qid
-wd:Q952096,Eugenio Carmi,Eugenio Carmi,Q952096,Italian,,,0,1,Eugenio Carmi,1920.0,2016.0,1920,2016,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q952096,Eugenio Carmi,Eugenio Carmi,Q952096,Italian,1920.0,2016.0,1,1,Eugenio Carmi,1920.0,2016.0,1920,2016,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q95217495,Matthew Brandt,Matthew Brandt,Q95217495,American,1982.0,,1,4,Matthew Brandt,1982.0,,1982,,,0.0,confirmed_qid
 wd:Q952233,David Wojnarowicz,David Wojnarowicz,Q952233,American,1954.0,1992.0,1,3,David Wojnarowicz,1954.0,1992.0,1954,1992,United States,1.0,confirmed_qid
 wd:Q95233746,Polifilo Giancarli,Polifilo Giancarli,Q95233746,Italian,1600.0,1625.0,1,49,Polifilo Giancarli,,1650.0,,1650,,0.0,confirmed_qid_date_conflict
@@ -19645,7 +19645,7 @@ wd:Q956665,Robert Mills,Robert Mills,Q956665,American,1781.0,1855.0,1,1,Robert M
 wd:Q956812,Jean Baptiste Vanmour,Jean Baptiste Vanmour,Q956812,French,1671.0,1737.0,1,57,Jean Baptiste Vanmour,1671.0,1737.0,1671,1737,Southern Netherlands,1.0,confirmed_qid
 wd:Q956823,Robert Demachy,Robert Demachy,Q956823,French,1859.0,1936.0,1,23,Robert Demachy,1859.0,1936.0,1859,1936,France,1.0,confirmed_qid
 wd:Q95693053,Concetta Mason,Concetta Mason,Q95693053,American,1956.0,,1,1,Concetta Mason,1952.0,,1952,,United States,1.0,confirmed_qid_date_conflict
-wd:Q957215,Lawrence Alloway,Lawrence Alloway,Q957215,British,,,0,2,Lawrence Alloway,1926.0,1990.0,1926,1990,United Kingdom; United States,2.0,confirmed_qid
+wd:Q957215,Lawrence Alloway,Lawrence Alloway,Q957215,British,1926.0,1990.0,1,2,Lawrence Alloway,1926.0,1990.0,1926,1990,United Kingdom; United States,2.0,confirmed_qid
 wd:Q957255,Giacinto Calandrucci,Giacinto Calandrucci,Q957255,Italian,1646.0,1707.0,1,1,Giacinto Calandrucci,1646.0,1707.0,1646,1707,,0.0,confirmed_qid
 wd:Q957474,Luděk Marold,Luděk Marold,Q957474,Czech,1865.0,1898.0,1,2,Luděk Marold,1865.0,1898.0,1865,1898,Austrian Empire; Cisleithania,2.0,confirmed_qid
 wd:Q957538,Alphonse Legros,Alphonse Legros,Q957538,French and British,1837.0,1911.0,1,95,Alphonse Legros,1837.0,1911.0,1837,1911,France; United Kingdom of Great Britain and Ireland,2.0,confirmed_qid
@@ -19732,7 +19732,7 @@ wd:Q966729,Giovanni Battista Paggi,Giovanni Battista Paggi,Q966729,Italian,1554.
 wd:Q966745,Daniel Halévy,Daniel Halévy,Q966745,,1872.0,1962.0,1,1,Daniel Halévy,1872.0,1962.0,1872,1962,France,1.0,confirmed_qid
 wd:Q966864,Edward Moran,Edward Moran,Q966864,"American, born England",1829.0,1901.0,1,4,Edward Moran,1829.0,1901.0,1829,1901,United States,1.0,confirmed_qid
 wd:Q966975,Phoebe Philo,Phoebe Philo,Q966975,,1973.0,,1,3,Phoebe Philo,1973.0,,1973,,France; United Kingdom,2.0,confirmed_qid
-wd:Q967163,Edward Burtynsky,Edward Burtynsky,Q967163,Canadian,,,0,2,Edward Burtynsky,1955.0,,1955,,Canada,1.0,confirmed_qid
+wd:Q967163,Edward Burtynsky,Edward Burtynsky,Q967163,Canadian,1955.0,,1,2,Edward Burtynsky,1955.0,,1955,,Canada,1.0,confirmed_qid
 wd:Q96735700,Hans Kels the Younger,Hans Kels the Younger,Q96735700,German,1508.0,1565.0,1,5,Hans Kels the younger,,,1500; 1508,1560; 1568,Holy Roman Empire,1.0,confirmed_qid
 wd:Q96742757,Vincenzo Leonardi,Vincenzo Leonardi,Q96742757,Italian,1590.0,1646.0,1,2,Vincenzo Leonardi,,,,,,0.0,confirmed_qid
 wd:Q967445,Jean Bullant,Jean Bullant,Q967445,French,1515.0,1578.0,1,2,Jean Bullant,1515.0,1578.0,1515,1578,France,1.0,confirmed_qid
@@ -19792,7 +19792,7 @@ wd:Q97066829,Leonard McCombe,Leonard McCombe,Q97066829,American,1923.0,,1,1,,192
 wd:Q97070532,Charles G. Rosenberg,Charles G. Rosenberg,Q97070532,American,1818.0,1879.0,1,3,Charles G. Rosenberg,1818.0,1879.0,1818,1879,United States,1.0,confirmed_qid
 wd:Q97071376,Ercole Cartotto,Ercole Cartotto,Q97071376,American,1889.0,1946.0,1,1,Ercole Cartotto,1889.0,1946.0,1889,1946,United States,1.0,confirmed_qid
 wd:Q970806,Adrien Dauzats,Adrien Dauzats,Q970806,French,1804.0,1868.0,1,6,Adrien Dauzats,1804.0,1868.0,1804,1868,France,1.0,confirmed_qid
-wd:Q970865,Franco Pinna,Franco Pinna,Q970865,Italian,,1978.0,0,5,Franco Pinna,1925.0,1978.0,1925,1978,Italy; Kingdom of Italy,2.0,confirmed_qid
+wd:Q970865,Franco Pinna,Franco Pinna,Q970865,Italian,1925.0,1978.0,1,5,Franco Pinna,1925.0,1978.0,1925,1978,Italy; Kingdom of Italy,2.0,confirmed_qid
 wd:Q97093379,Hervey Brooks,Hervey Brooks,Q97093379,American,1779.0,1873.0,1,2,Hervey Brooks,1779.0,1864.0,1779,1864,,0.0,confirmed_qid_date_conflict
 wd:Q97093709,Giacomo Vivio dell’Aquila,Giacomo Vivio dell’Aquila,Q97093709,Italian,1550.0,1650.0,1,1,Giacomo Vivio dell’Aquila,,,,,,0.0,confirmed_qid
 wd:Q97095683,Erwin (Frederick) Springweiler,Erwin (Frederick) Springweiler,Q97095683,American,1896.0,1968.0,1,2,Erwin Frederick Springweiler,1896.0,1968.0,1896,1968,United States,1.0,confirmed_qid
@@ -20023,7 +20023,7 @@ wd:Q985522,Weng Tonghe,Weng Tonghe,Q985522,Chinese,1830.0,1904.0,1,3,Weng Tung-h
 wd:Q98558469,Gale Turnbull,Gale Turnbull,Q98558469,American,1889.0,1962.0,1,16,,1889.0,1962.0,1889,1962,United States,1.0,confirmed_qid
 wd:Q98561111,Charles Schucker,Charles Schucker,Q98561111,American,1908.0,1998.0,1,1,Charles Schucker,1908.0,1998.0,1908,1998,United States,1.0,confirmed_qid
 wd:Q98561965,John Elliott Sr.,John Elliott; John Elliott Sr.,Q98561965,"American; American, born England",1713.0,1791.0,2,4,John Elliott,1713.0,1781.0,1713,1781,,0.0,confirmed_qid_date_conflict
-wd:Q98580161,Universal Limited Art Editions,"Universal Limited Art Editions; Universal Limited Art Editions, Inc.",Q98580161,American,1957.0,2050.0,1,302,,,,,,,,qid_not_in_wikidata_file
+wd:Q98580161,Universal Limited Art Editions,"Universal Limited Art Editions; Universal Limited Art Editions, Inc.",Q98580161,American,1957.0,,1,302,,,,,,,,qid_not_in_wikidata_file
 wd:Q98593528,Lena Frank Dick,Lena Frank Dick,Q98593528,Native American,1889.0,1965.0,1,1,Lena Frank Dick,1889.0,1965.0,1889,1965,,0.0,confirmed_qid
 wd:Q98594894,American China Manufactory,American China Manufactory,Q98594894,American,1770.0,1772.0,1,2,,,,,,,,qid_not_in_wikidata_file
 wd:Q98596435,Jean d'Arras,Jean d'Arras,Q98596435,French,1250.0,1350.0,1,1,Jean d'Arras,,1299.0,,1299,France,1.0,confirmed_qid_date_conflict
@@ -20083,7 +20083,7 @@ wd:Q98970782,Pietro Folo,Pietro Folo,Q98970782,Italian,1790.0,1867.0,1,2,Pietro 
 wd:Q98998301,Jean François Robert,Jean François Robert,Q98998301,French,1778.0,1832.0,1,2,Jean-François Robert,1778.0,1870.0,1778,1870,Kingdom of France,1.0,confirmed_qid_date_conflict
 wd:Q99037888,Louis-Gabriel Chulot,Louis-Gabriel Chulot,Q99037888,,1755.0,1818.0,1,1,Louis-Gabriel Chulot,1736.0,1824.0,1736,1824,France,1.0,confirmed_qid_date_conflict
 wd:Q99094480,Leopold Johann Kaliwoda,Leopold Johann Kaliwoda,Q99094480,,1705.0,1781.0,1,1,Leopold Johann Kaliwoda,1705.0,1781.0,1705,1781,,0.0,confirmed_qid
-wd:Q991,Fyodor Dostoyevsky,Fyodor Dostoyevsky,Q991,Russian,,,0,5,Fyodor Dostoyevsky,1821.0,1881.0,1821,1881,Russian Empire,1.0,confirmed_qid
+wd:Q991,Fyodor Dostoyevsky,Fyodor Dostoyevsky,Q991,Russian,1821.0,1881.0,1,5,Fyodor Dostoyevsky,1821.0,1881.0,1821,1881,Russian Empire,1.0,confirmed_qid
 wd:Q99125691,Frederick Thomas Hodgson,Frederick Thomas Hodgson,Q99125691,American,1836.0,1919.0,1,1,Frederick Thomas Hodgson,1836.0,1919.0,1836,1919,,0.0,confirmed_qid
 wd:Q99129493,Sebastiano de' Valentinis,Sebastiano de' Valentinis,Q99129493,Italian,1549.0,1558.0,1,1,Sebastiano de Valentinis,,1560.0,,1560,,0.0,confirmed_qid
 wd:Q991589,Bruce Conner,Bruce Conner,Q991589,American,1933.0,2008.0,1,21,Bruce Conner,1933.0,2008.0,1933,2008,United States,1.0,confirmed_qid

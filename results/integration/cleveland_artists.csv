@@ -78,7 +78,7 @@ cle_creator_id,artist_name,descriptions,nationality_cle,birth_year_cle,death_yea
 1073,William Wegman,"William Wegman (American, 1943-)",American,1943.0,,1943.0,,False,6,6,
 10735,Policoro Painter,"Policoro Painter (South Italian, Lucanian, active c. 400 BCE)",South Italian,,,400.0,,False,1,0,
 10760,Brygos Painter,"Brygos Painter (Greek, Attic, active c. 490–470 BCE)",Greek,,,490.0,470.0,False,1,0,
-10789,Master A,Master A (Greek),Greek,,0.0,,,False,1,1,
+10789,Master A,Master A (Greek),Greek,,,,,False,1,1,
 1079,Brett Weston,"Brett Weston (American, 1911–1993)",American,1911.0,1993.0,1911.0,1993.0,False,56,56,
 10796,Meidias Painter,"Meidias Painter (Greek, Attic, active c. 420–400 BCE)",Greek,,,420.0,400.0,False,1,0,
 10809,Marco Marchetti,"Marco Marchetti (Italian, 1565–1588)",Italian,1565.0,1588.0,1565.0,1588.0,False,3,3,

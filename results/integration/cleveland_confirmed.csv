@@ -3114,6 +3114,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,match_status,reason,matched_entity_i
 6767,Augustus Vincent Tack,1870.0,1949.0,confirmed,name + birth/death years agree,wd:Q4821560,Q4821560,1,
 677043,Anton Würth,1957.0,,confirmed,name + birth/death years agree,wd:Q95288974,Q95288974,1,
 6774,Arthur Fitzwilliam Tait,1819.0,1905.0,confirmed,name + birth/death years agree,wd:Q8205641,Q8205641,1,
+677611,Marie Cosindas,1923.0,2017.0,confirmed,name + birth/death years agree,wd:Q6762808,Q6762808,1,
 677693,Jacqueline Humphries,1960.0,,confirmed,name + birth/death years agree,wd:Q21290821,Q21290821,1,
 678,Lisette Model,1901.0,1983.0,confirmed,name + birth/death years agree,wd:Q79067,Q79067,1,
 679253,Francis Luis Mora,1874.0,1940.0,confirmed,name + birth/death years agree,wd:Q5423958,Q5423958,1,

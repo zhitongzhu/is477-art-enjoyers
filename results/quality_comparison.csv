@@ -1,0 +1,47 @@
+dataset,dimension,metric,before_cleaning,notes_before,after_cleaning,notes_after,change
+Cleveland,accuracy,death_before_birth,12,,12,,0.0
+Cleveland,accuracy,unparseable_or_implausible_dates,1,"Automated plausibility check, not external verification",0,"Automated plausibility check, not external verification",-1.0
+Cleveland,completeness,artworks_without_creators,20127,,20127,,0.0
+Cleveland,completeness,missing_birth_years,9961,,9961,,0.0
+Cleveland,completeness,missing_creator_descriptions,0,,0,,0.0
+Cleveland,completeness,missing_creator_ids,0,,0,,0.0
+Cleveland,completeness,missing_death_years,15050,,15051,,1.0
+Cleveland,completeness,total_artworks,68819,,68819,,0.0
+Cleveland,completeness,total_creator_entries,57045,,57045,,0.0
+Cleveland,consistency,creator_ids_with_conflicting_birth_years,0,,0,,0.0
+Cleveland,consistency,creator_ids_with_conflicting_death_years,0,,0,,0.0
+Cleveland,consistency,duplicate_artwork_ids,0,,0,,0.0
+Cleveland,consistency,unique_creator_ids,9135,,9135,,0.0
+Cleveland,timeliness,assessment_date,2026-12-10,,2026-12-10,,
+Cleveland,timeliness,earliest_record_update,2026-05-01,,2026-05-01,,
+Cleveland,timeliness,latest_record_update,2026-11-18,,2026-11-18,,
+Cleveland,timeliness,median_days_since_record_update,194.0,,194.0,,0.0
+Cleveland,timeliness,missing_or_unparseable_update_dates,75,,75,,0.0
+Cleveland,timeliness,records_not_updated_in_past_year,0,Record age does not necessarily indicate outdated information,0,Record age does not necessarily indicate outdated information,0.0
+Met,accuracy,unparseable_or_implausible_date_entries,1774,Automated plausibility check after separating multiple dates,0,Automated plausibility check after separating multiple dates,-1774.0
+Met,completeness,missing_artist_names,199720,,199720,,0.0
+Met,completeness,missing_date_entries,568640,,594152,,25512.0
+Met,completeness,missing_nationalities,228729,,228729,,0.0
+Met,completeness,missing_wikidata_urls,267322,,267322,,0.0
+Met,completeness,placeholder_date_entries,23738,9999 and 0 treated as potential unknown-date placeholders,0,9999 and 0 treated as potential unknown-date placeholders,-23738.0
+Met,completeness,total_artworks,503378,,503378,,0.0
+Met,consistency,duplicate_object_ids,0,,0,,0.0
+Met,consistency,full_date_entries,4839,Full dates rather than year-only values,0,Full dates rather than year-only values,-4839.0
+Met,consistency,multiple_date_fields,209052,Pipe-separated values are not necessarily errors,209052,Pipe-separated values are not necessarily errors,0.0
+Met,timeliness,assessment_date,2026-12-10,Assessment date is not the source's last update date,2026-12-10,Assessment date is not the source's last update date,
+Wikidata,accuracy,death_before_birth,16,,16,,0.0
+Wikidata,accuracy,malformed_artist_ids,0,,0,,0.0
+Wikidata,accuracy,unparseable_or_implausible_dates,188,Timestamp format and year plausibility check,0,Timestamp format and year plausibility check,-188.0
+Wikidata,completeness,missing_artist,0,,0,,0.0
+Wikidata,completeness,missing_artistLabel,0,,0,,0.0
+Wikidata,completeness,missing_birthDate,564,,644,,80.0
+Wikidata,completeness,missing_country,2738,,2738,,0.0
+Wikidata,completeness,missing_countryLabel,2738,,2738,,0.0
+Wikidata,completeness,missing_deathDate,2487,,2594,,107.0
+Wikidata,completeness,total_binding_rows,25679,,25678,,-1.0
+Wikidata,consistency,artists_with_conflicting_birth_years,808,,808,,0.0
+Wikidata,consistency,artists_with_conflicting_death_years,446,,446,,0.0
+Wikidata,consistency,artists_with_multiple_countries,2462,Multiple citizenships may be legitimate,2462,Multiple citizenships may be legitimate,0.0
+Wikidata,consistency,exact_duplicate_binding_rows,0,Repeated artist IDs may represent multiple properties,0,Repeated artist IDs may represent multiple properties,0.0
+Wikidata,consistency,unique_artist_ids,19665,,19665,,0.0
+Wikidata,timeliness,assessment_date,2026-12-10,Query retrieval timestamp not independently verified,2026-12-10,Query retrieval timestamp not independently verified,
