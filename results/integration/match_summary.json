@@ -3,7 +3,7 @@
     "met": "data/cleaned/met_artworks.csv",
     "cleveland": "data/cleaned/cleveland_artworks.json",
     "wikidata": "data/cleaned/wikidata_artists.json",
-    "note": "PRELIMINARY run on raw (uncleaned) data"
+    "note": "run on the input files listed above"
   },
   "parameters": {
     "year_tolerance": 2,

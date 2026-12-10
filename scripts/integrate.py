@@ -895,7 +895,7 @@ def main():
 
     s = {
         "inputs": {"met": args.met, "cleveland": args.cleveland, "wikidata": args.wikidata,
-                   "note": "PRELIMINARY run on raw (uncleaned) data"},
+                   "note": "run on the input files listed above"},
         "parameters": {"year_tolerance": tol, "sample_cleveland": args.sample_cleveland,
                        "seed": args.seed},
         "met": {
