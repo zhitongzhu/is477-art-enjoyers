@@ -3,6 +3,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1008,Félix Teynard,1817.0,1892.0,wd:Q3092614,Q3092614,1817,1892,True,True,strong
 101,Jed Devine,1944.0,,wd:Q55218487,Q55218487,1944,,True,,strong
 1014,Ruth Thorne-Thomsen,1943.0,2025.0,wd:Q46642451,Q46642451,1943,2025,True,True,strong
+10162,Dirk Vellert,1480.0,1547.0,wd:Q501963,Q501963,1475,1552,True,,fuzzy 0.96
 1017,George A. Tice,1938.0,2025.0,wd:Q5545230,Q5545230,1938,2025,True,True,strong
 10188,Duga of Mẹkọ,1880.0,1960.0,met:duga of meko|1880|1960,,1880,1960,True,True,strong
 10249,Angelo Pinto,1908.0,1995.0,met:angelo pinto|1908|1994,,1908,1994,True,True,strong
@@ -101,6 +102,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 11553,Claude-Ferdinand Gaillard,1834.0,1887.0,wd:Q251292,Q251292,1834,1887,True,True,strong
 1157,Pier Leone Ghezzi,1674.0,1755.0,wd:Q429072,Q429072,1674,1755,True,True,strong
 11598,Parri Spinelli,1387.0,1453.0,wd:Q2718358,Q2718358,1387,1453,True,True,strong
+11603,Fra Bartolommeo,1472.0,1517.0,wd:Q7780,Q7780,1473,1517,True,,fuzzy 0.966
 11617,Albrecht Dürer,1471.0,1528.0,wd:Q5580,Q5580,1471,1528,True,True,strong
 11620,Albrecht Altdorfer,1480.0,1538.0,wd:Q153746,Q153746,1480,1538,True,True,strong
 11623,Hans Hoffmann,1545.0,1592.0,wd:Q322471,Q322471,1530; 1545,1591; 1592,True,True,strong
@@ -160,6 +162,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 12092,Ignaz Preissler,1676.0,1741.0,wd:Q1657503,Q1657503,1676,1741,True,True,strong
 12095,Hermann Schwinger,1640.0,1683.0,wd:Q26203801,Q26203801,1640,1683,True,True,strong
 12098,Paula Modersohn-Becker,1876.0,1907.0,wd:Q234370,Q234370,1876,1907,True,True,strong
+1210,Rudy O. Pozzatti,1925.0,2021.0,met:rudy pozzatti|1925|2021,,1925,2021,True,,fuzzy 0.929
 12110,Jacob Cats,1741.0,1799.0,wd:Q6118473,Q6118473,1741,1799,True,True,strong
 12127,Simon Feilner,,1798.0,wd:Q20760353,Q20760353,1726,1798,,True,weak
 12130,Johann Baptist Hagenauer,1732.0,1810.0,wd:Q1692538,Q1692538,1732,1810,True,True,strong
@@ -187,6 +190,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 12361,Félicien Rops,1833.0,1898.0,wd:Q378129,Q378129,1833,1898,True,True,strong
 12379,Yves Tanguy,1900.0,1955.0,wd:Q66809948,Q66809948,1900,1955,True,True,strong
 12395,Gaspar de Crayer,1584.0,1669.0,wd:Q570172,Q570172,1584,1669,True,True,strong
+12408,Theodor van Thulden,1606.0,1669.0,wd:Q260817,Q260817,1606,1669,True,,fuzzy 0.974
+12411,Sebastian Vrancx,1573.0,1647.0,wd:Q976386,Q976386,1573,1647,True,,fuzzy 0.97
+12414,Johann Martin von Rohoden,1778.0,1868.0,wd:Q319579,Q319579,1778,1868,True,,fuzzy 0.98
 12435,Lievin Cruyl,1640.0,1720.0,wd:Q6544486,Q6544486,1634,1720,False,True,conflict
 12438,Anders Zorn,1860.0,1920.0,wd:Q206820,Q206820,1860,1920,True,True,strong
 1245,Hans Bol,1534.0,1593.0,wd:Q999233,Q999233,1534,1593,True,True,strong
@@ -211,6 +217,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 12647,Godfrey Kneller,1646.0,1723.0,wd:Q65317,Q65317,1646,1723,True,True,strong
 1265,Thomas Rowlandson,1756.0,1827.0,wd:Q318584,Q318584,1757,1827,True,True,strong
 12650,Ferdinand Kobell,1740.0,1799.0,wd:Q1167664,Q1167664,1740,1799,True,True,strong
+12653,George Kolbe,1877.0,1947.0,wd:Q561283,Q561283,1877,1947,True,,fuzzy 0.957
 12670,Franz von Lenbach,1836.0,1904.0,wd:Q585323,Q585323,1836,1904,True,True,strong
 1268,William Mulready,1786.0,1863.0,wd:Q1230745,Q1230745,1786,1863,True,True,strong
 12680,Max Liebermann,1847.0,1935.0,wd:Q158062,Q158062,1847,1935,True,True,strong
@@ -224,10 +231,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 12725,Emil Orlik,1870.0,1932.0,wd:Q379150,Q379150,1870,1932,True,True,strong
 12728,Veuve Perrin Factory,,,met:veuve perrin factory||,,,,,,weak
 12737,Louis Majorelle,1859.0,1926.0,wd:Q2537308,Q2537308,1859,1926,True,True,strong
+12749,Gerhard Wilhelm von Reutern,1794.0,1865.0,wd:Q1346226,Q1346226,1794,1865,True,,fuzzy 0.982
 12752,Carl Rottmann,1797.0,1850.0,wd:Q647805,Q647805,1797,1850,True,True,strong
 12758,Martin Johann Schmidt,1718.0,1801.0,wd:Q570251,Q570251,1718,1801,True,True,strong
 12761,Ludwig Ferdinand Schnorr von Carolsfeld,1788.0,1853.0,wd:Q470537,Q470537,1788,1853,True,True,strong
 12764,Moritz von Schwind,1804.0,1871.0,wd:Q551901,Q551901,1804,1871,True,True,strong
+12767,Edward Jakob von Steinle,1810.0,1886.0,wd:Q85077,Q85077,1810,1886,True,,fuzzy 0.958
 1277,John Ruskin,1819.0,1900.0,wd:Q179126,Q179126,1819,1900,True,True,strong
 12786,Wolf Traut,1486.0,1520.0,wd:Q16058601,Q16058601,1478; 1486,1520,True,True,strong
 12789,Gabriel Weyer,1576.0,1632.0,wd:Q21461617,Q21461617,1576,1632,True,True,strong
@@ -250,6 +259,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1298,Jacob Epstein,1880.0,1959.0,wd:Q354779,Q354779,1880,1959,True,True,strong
 12996,Medardo Rosso,1859.0,1928.0,wd:Q678193,Q678193,1858,1928,True,True,strong
 13014,Dirk Langendijk,1748.0,1805.0,wd:Q1839843,Q1839843,1748,1805,True,True,strong
+13024,Philips de Koninck,1619.0,1688.0,wd:Q166379,Q166379,1619,1688,True,,fuzzy 0.909
 13027,Jan Lievens,1607.0,1674.0,wd:Q430783,Q430783,1607,1674,True,True,strong
 13034,Anton Mauve,1838.0,1888.0,wd:Q591907,Q591907,1838,1888,True,True,strong
 1304,James McBey,1883.0,1959.0,wd:Q6139167,Q6139167,1883,1959,True,True,strong
@@ -257,9 +267,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 13044,Hendrik Meijer,1737.0,1793.0,wd:Q5713984,Q5713984,1744,1793,False,True,conflict
 13057,Isaac de Moucheron,1667.0,1744.0,wd:Q846264,Q846264,1667,1744,True,True,strong
 13063,Louis Raemaekers,1869.0,1956.0,wd:Q2073966,Q2073966,1869,1956,True,True,strong
-1307,John Brown,1752.0,1787.0,met:john brown||,,,,,,weak
 1307,John Brown,1752.0,1787.0,met:john brown|1722|1787,,1722,1787,False,True,conflict
 1307,John Brown,1752.0,1787.0,met:john brown|1826|1883,,1826,1883,False,False,conflict
+1307,John Brown,1752.0,1787.0,met:john brown||,,,,,,weak
 13070,Herman Saftleven,1609.0,1685.0,wd:Q539074,Q539074,1609,1685,True,True,strong
 13076,Johann Jakob von Sandrart,1655.0,1698.0,wd:Q21289233,Q21289233,1655,1698,True,True,strong
 13082,Jacob van Strij,1756.0,1815.0,wd:Q597322,Q597322,1756,1815,True,True,strong
@@ -279,6 +289,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 13176,Jan Groth,1938.0,,wd:Q11978054,Q11978054,1938,2022,True,,weak
 1319,Edward Lear,1812.0,1888.0,wd:Q309759,Q309759,1812,1888,True,True,strong
 13192,Léon Bakst,1866.0,1924.0,wd:Q214666,Q214666,1866,1924,True,True,strong
+13205,Vassily Kandinsky,1866.0,1944.0,wd:Q61064,Q61064,1866,1944,True,,fuzzy 0.97
 13215,Léopold Survage,1879.0,1968.0,wd:Q734172,Q734172,1879,1968,True,True,strong
 13218,Kurt Schwitters,1887.0,1948.0,wd:Q155158,Q155158,1887,1948,True,True,strong
 1322,John Frederick Lewis,1805.0,1876.0,wd:Q1391078,Q1391078,1804; 1805,1876,True,True,strong
@@ -302,12 +313,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 13365,Raoul Dufy,1877.0,1953.0,wd:Q45205,Q45205,1877,1953,True,True,strong
 1337,John Piper,1903.0,1992.0,wd:Q4363211,Q4363211,1903,1992,True,True,strong
 13379,Georges d' Espagnat,1870.0,1950.0,wd:Q3103666,Q3103666,1870,1950,True,True,strong
+13387,Hippolyte Jean Flandrin,1809.0,1864.0,wd:Q472235,Q472235,1809,1864,True,,fuzzy 0.878
 13390,Jean Louis Forain,1852.0,1931.0,wd:Q719614,Q719614,1852,1931,True,True,strong
 1340,Arthur Rackham,1867.0,1939.0,wd:Q314938,Q314938,1867,1939,True,True,strong
 13402,Roger de La Fresnaye,1885.0,1925.0,wd:Q718882,Q718882,1885,1925,True,True,strong
 13405,Eugène Fromentin,1820.0,1876.0,wd:Q353746,Q353746,1820,1876,True,True,strong
 13425,Constantin Guys,1805.0,1892.0,wd:Q662943,Q662943,1802,1892,False,True,conflict
 1343,George Romney,1734.0,1802.0,wd:Q371280,Q371280,1734,1802,True,True,strong
+13436,Jean-Baptiste Marie Hüet,1745.0,1811.0,wd:Q2221472,Q2221472,1745,1811,True,,fuzzy 0.857
 13442,Henri Gabriel Ibels,1867.0,1936.0,wd:Q2084619,Q2084619,1867,1936,True,True,strong
 13479,Jacob de Wit,1695.0,1754.0,wd:Q3117749,Q3117749,1695,1754,True,True,strong
 1349,Thomas Hartley Cromek,1809.0,1873.0,wd:Q16065453,Q16065453,1809,1873,True,True,strong
@@ -351,6 +364,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 13926,Henry Adnet,,1745.0,met:henry adnet|1683|1745,,1683,1745,,True,weak
 1396,Hablot Knight Browne,1815.0,1882.0,wd:Q2737410,Q2737410,1815,1882,True,True,strong
 13977,Lucien Lévy-Dhurmer,1865.0,1953.0,wd:Q727940,Q727940,1865,1953,True,True,strong
+13980,Josef Maria Olbrich,1867.0,1908.0,wd:Q44911,Q44911,1867,1908,True,,fuzzy 0.923
 1399,Edward Burne-Jones,1833.0,1898.0,wd:Q216406,Q216406,1833,1898,True,True,strong
 14005,Cervin Robinson,1928.0,2022.0,wd:Q18511598,Q18511598,1928,2022,True,True,strong
 14008,Paul Signac,1863.0,1935.0,wd:Q151573,Q151573,1863,1935,True,True,strong
@@ -364,6 +378,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 14060,Carle Vernet,1758.0,1836.0,wd:Q585852,Q585852,1758,1836,True,True,strong
 14067,Jean-Antoine Watteau,1684.0,1721.0,wd:Q183221,Q183221,1684,1721,True,True,strong
 14070,Félix Ziem,1821.0,1911.0,wd:Q466224,Q466224,1821,1911,True,True,strong
+1408,Camille Pissarro Orovida,1893.0,1968.0,wd:Q7103894,Q7103894,1893,1968,True,,fuzzy 1.0
 14080,Jean Cousin,1490.0,1560.0,wd:Q2610648,Q2610648,1485; 1490,1560; 1565,True,True,strong
 14083,Giovanni Francesco Grimaldi,1606.0,1680.0,wd:Q1342809,Q1342809,1606,1680,True,True,strong
 14092,Grace Albee,1890.0,1985.0,wd:Q5590970,Q5590970,1890,1985,True,True,strong
@@ -371,9 +386,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 14102,Alexander Archipenko,1887.0,1964.0,wd:Q157578,Q157578,1887,1964,True,True,strong
 14127,Peggy Bacon,1895.0,1987.0,wd:Q7160630,Q7160630,1895,1987,True,True,strong
 1414,Stephen Gooden,1892.0,1955.0,wd:Q18528456,Q18528456,1892,1955,True,True,strong
+14153,Richard Beatty,1899.0,1961.0,met:richard r beatty|1899|1961,,1899,1961,True,,fuzzy 0.933
 14156,James Carroll Beckwith,1852.0,1917.0,wd:Q2061583,Q2061583,1852,1917,True,True,strong
 14159,Eugene Berman,1899.0,1972.0,wd:Q1373050,Q1373050,1899,1972,True,True,strong
 14187,Florence Wyman Ivins,1881.0,1948.0,met:florence wyman ivins|1881|1948,,1881,1948,True,True,strong
+1420,Frederick Landseer Maur Griggs,1876.0,1938.0,wd:Q5423942,Q5423942,1876,1938,True,,fuzzy 0.909
 14200,Jacob Kainen,1909.0,2001.0,wd:Q15435214,Q15435214,1909,2001,True,True,strong
 14203,Marty J. Kalb,1941.0,,met:marty j kalb|1941|,,1941,,True,,strong
 14219,Rockwell Kent,1882.0,1971.0,wd:Q114405,Q114405,1882,1971,True,True,strong
@@ -408,15 +425,17 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 14516,Adrien Faizelot Delorme,,,wd:Q2825154,Q2825154,1722; 1748,1783; 1791,,,weak
 14523,Emil Ganso,1895.0,1941.0,wd:Q20750459,Q20750459,1895,1941,True,True,strong
 1453,David Wilkie,1785.0,1841.0,wd:Q902759,Q902759,1785,1841,True,True,strong
-14549,Lilian Westcott Hale,1881.0,1963.0,met:lilian westcott hale|1880|1963,,1880,1963,True,True,strong
 14549,Lilian Westcott Hale,1881.0,1963.0,wd:Q6547717,Q6547717,1880,1963,True,True,strong
 14552,Rene d' Harnoncourt,1901.0,1968.0,met:rene d harnoncourt|1901|1968,,1901,1968,True,True,strong
 1456,Henry Meyer,1782.0,1847.0,wd:Q12061751,Q12061751,1780,1847,True,True,strong
 14563,Ernest Haskell,1876.0,1925.0,wd:Q18716158,Q18716158,1876,1925,True,True,strong
 14570,Arthur William Heintzelman,1891.0,1965.0,wd:Q29364862,Q29364862,1891,1965,True,True,strong
 14602,William Dean Fausett,1913.0,1998.0,wd:Q5246145,Q5246145,1913,1998,True,True,strong
+1462,Fredrick Nash,1782.0,1856.0,wd:Q16066222,Q16066222,1782,1856,True,,fuzzy 0.963
 14639,Antonio Frasconi,1919.0,2013.0,wd:Q3610506,Q3610506,1919,2013,True,True,strong
 1465,Charles Norris,1779.0,1858.0,wd:Q5081270,Q5081270,1779,1858,True,True,strong
+14653,Arthur Burdett Frost I,1851.0,1928.0,wd:Q2865030,Q2865030,1851,1928,True,,fuzzy 0.952
+14679,Mahonri MacIntosh Young,1877.0,1957.0,wd:Q6734820,Q6734820,1877,1957,True,,fuzzy 0.979
 1468,Samuel Palmer,1805.0,1881.0,wd:Q982251,Q982251,1805,1881,True,True,strong
 147,Emmet Gowin,1941.0,,wd:Q5373484,Q5373484,1941,,True,,strong
 14710,Alexandre Bigot,1862.0,1927.0,wd:Q2833468,Q2833468,1862,1927,True,True,strong
@@ -434,6 +453,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 14870,Carl Sprinchorn,1887.0,1971.0,wd:Q18507993,Q18507993,1887,1971,True,True,strong
 14873,Albert Edward Sterner,1863.0,1946.0,wd:Q3608043,Q3608043,1863,1946,True,True,strong
 14888,Pavel Tchelitchew,1898.0,1957.0,wd:Q2361741,Q2361741,1898,1957,True,True,strong
+1489,Edwin Henry Landseer,1802.0,1873.0,wd:Q328369,Q328369,1802,1873,True,,fuzzy 0.909
 14907,James Thurber,1894.0,1961.0,wd:Q124527,Q124527,1894,1961,True,True,strong
 14917,Peter Takal,1905.0,1995.0,wd:Q52050943,Q52050943,1905,1995,True,True,strong
 1492,John Leech,1817.0,1864.0,wd:Q1374807,Q1374807,1817,1864,True,True,strong
@@ -449,6 +469,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 15049,Robert Hallowell,1886.0,1939.0,wd:Q37850428,Q37850428,1886,1939,True,True,strong
 15121,William S. Gisch,1906.0,1989.0,met:william s gisch|1906|1989,,1906,1989,True,True,strong
 1513,Myles Birket Foster,1825.0,1899.0,wd:Q1738050,Q1738050,1825,1899,True,True,strong
+1516,John Fullylove,1845.0,1908.0,wd:Q13479275,Q13479275,1845,1908,True,,fuzzy 0.966
+1521,Garden William Fraser,1856.0,1921.0,wd:Q43130394,Q43130394,1856,1921,True,,fuzzy 1.0
+15215,Antonello Gaggini,1478.0,1536.0,wd:Q578295,Q578295,1478,1536,True,,fuzzy 0.97
 15218,Hugues Sambin,1518.0,1601.0,wd:Q2725996,Q2725996,1520,1601,True,True,strong
 1524,Walter Greaves,1841.0,1930.0,wd:Q15440363,Q15440363,1841; 1846,1930,True,True,strong
 15245,Luca della Robbia,1400.0,1482.0,wd:Q1873000,Q1873000,1475,1555,False,False,conflict
@@ -461,6 +484,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 15331,Dodge MacKnight,1860.0,1950.0,wd:Q2728934,Q2728934,1860,1945; 1950,True,True,strong
 15357,Woldemar Neufeld,1909.0,2002.0,met:woldemar neufeld|1909|2002,,1909,2002,True,True,strong
 1536,John Constable,1776.0,1837.0,wd:Q159297,Q159297,1776,1837,True,True,strong
+15373,Augustus Peck,1906.0,1975.0,wd:Q56033537,Q56033537,1906,1975,True,,fuzzy 0.929
 1539,John Sell Cotman,1782.0,1842.0,wd:Q1288248,Q1288248,1782,1842,True,True,strong
 15415,Dorothy Rutka,1907.0,1985.0,wd:Q63965401,Q63965401,1907,1985,True,True,strong
 1542,George Cruikshank,1792.0,1878.0,wd:Q360466,Q360466,1792,1878,True,True,strong
@@ -468,6 +492,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1548,Adolphe Appian,1818.0,1898.0,wd:Q365656,Q365656,1818,1898,True,True,strong
 1551,Jean Achille Benouville,1815.0,1891.0,wd:Q1684579,Q1684579,1815,1891,True,True,strong
 1554,Jean-Victor Bertin,1767.0,1842.0,wd:Q331884,Q331884,1767,1842,True,True,strong
+15553,Louis Wolchonock,1898.0,1973.0,wd:Q43140051,Q43140051,1898,1973,True,,fuzzy 0.968
 15565,Paolo Boni,1926.0,2017.0,wd:Q55218078,Q55218078,1926,2017,True,True,strong
 1557,Rosa Bonheur,1822.0,1899.0,wd:Q241732,Q241732,1822,1899,True,True,strong
 156,David Octavius Hill,1802.0,1870.0,wd:Q722792,Q722792,1802,1870,True,True,strong
@@ -508,6 +533,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 16359,Christian Dorflinger,1828.0,1915.0,wd:Q16948007,Q16948007,1828,1915,True,True,strong
 1638,Honoré Daumier,1808.0,1879.0,wd:Q187506,Q187506,1808,1879,True,True,strong
 1643,Jacques-Louis David,1748.0,1825.0,wd:Q83155,Q83155,1748,1825,True,True,strong
+16443,Henry Auguste,1759.0,1816.0,wd:Q12053067,Q12053067,1759,1816,True,,fuzzy 0.923
 1646,Pierre-Paul Prud'hon,1758.0,1823.0,wd:Q469056,Q469056,1758,1823,True,True,strong
 1649,Pierre Puvis de Chavannes,1824.0,1898.0,wd:Q216873,Q216873,1824,1898,True,True,strong
 165,Lewis Hine,1874.0,1940.0,wd:Q347194,Q347194,1874,1940,True,True,strong
@@ -520,6 +546,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1667,Jean-François Millet,1814.0,1875.0,wd:Q148458,Q148458,1814,1875,True,True,strong
 16688,Tapio Wirkkala,1915.0,1985.0,wd:Q550411,Q550411,1915,1985,True,True,strong
 1670,Antoine Pierre Mongin,1761.0,1827.0,wd:Q3382850,Q3382850,1761; 1762,1827,True,True,strong
+16701,Ludovico Cardi Cigoli,1559.0,1613.0,wd:Q928350,Q928350,1559,1613,True,,fuzzy 1.0
 16724,"Bakewell, Pears and Company",,,met:bakewell pears and company|1836|1882,,1836,1882,,,weak
 1673,Adolphe Monticelli,1824.0,1886.0,wd:Q1152965,Q1152965,1824,1886,True,True,strong
 1676,Henri Joseph Harpignies,1819.0,1916.0,wd:Q187496,Q187496,1819,1916,True,True,strong
@@ -542,10 +569,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 16934,Hashim,,,met:hashim|1595|1685,,1595,1685,,,weak
 1694,Jean-Léon Gérôme,1824.0,1904.0,wd:Q212499,Q212499,1824,1904,True,True,strong
 1694,Jean-Léon Gérôme,1824.0,1904.0,met:jean leon gerome||1904,,,1904,,True,weak
+1697,Anne-Louis Girodet de Roucy-Trioson,1767.0,1824.0,wd:Q433434,Q433434,1767,1824,True,,fuzzy 0.852
 16976,Jules Dupré,1811.0,1889.0,wd:Q959212,Q959212,1811,1889,True,True,strong
 16985,Armand Auguste Caqué,1793.0,1881.0,wd:Q2861764,Q2861764,1793,1881,True,True,strong
 16994,Marie Alexandre Lucien Coudray,1864.0,1932.0,wd:Q3292339,Q3292339,1864,1932; 1964,True,True,strong
 17001,Jonathan M. Swanson,1888.0,1963.0,met:jonathan m swanson|1888|1963,,1888,1963,True,True,strong
+17008,Victor D. Brenner,1871.0,1924.0,wd:Q5762066,Q5762066,1871,1924,True,,fuzzy 0.889
 17017,Daniel Chester French,1850.0,1931.0,wd:Q720910,Q720910,1850,1931,True,True,strong
 17020,Louis-Adolphe Humbert de Molard,1800.0,1874.0,wd:Q17486009,Q17486009,1800,1874,True,True,strong
 1703,François Marius Granet,1775.0,1849.0,wd:Q964812,Q964812,1775,1849,True,True,strong
@@ -554,6 +583,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 17064,Raoul Lamourdedieu,1877.0,1953.0,wd:Q3419218,Q3419218,1877,1953,True,True,strong
 17070,René Grégoire,1871.0,1945.0,wd:Q3426305,Q3426305,1871,1945,True,True,strong
 1709,Paul Delaroche,1797.0,1856.0,wd:Q322582,Q322582,1797,1856,True,True,strong
+1712,Narcisse Diaz de la Peña,1807.0,1876.0,wd:Q724140,Q724140,1808,1876,True,,fuzzy 0.857
 17213,Cartier,,,wd:Q538587,Q538587,1847,,,,weak
 17226,Chester Beach,1881.0,1956.0,wd:Q5093468,Q5093468,1881,1956,True,True,strong
 17239,Auguste Belloc,1801.0,1868.0,met:auguste belloc||,,,,,,weak
@@ -572,7 +602,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 174,Lotte Jacobi,1896.0,1990.0,wd:Q70006,Q70006,1896,1990,True,True,strong
 17402,Robert Ingersoll Aitken,1878.0,1949.0,wd:Q1990223,Q1990223,1878,1949,True,True,strong
 17405,Herbert Adams,1858.0,1945.0,wd:Q5733455,Q5733455,1858,1945,True,True,strong
+17415,John F. Flanagan,1865.0,1952.0,wd:Q13425343,Q13425343,1865,1952,True,,fuzzy 0.929
 1742,Jean-François Raffaëlli,1850.0,1924.0,wd:Q658862,Q658862,1850,1924,True,True,strong
+17436,Henri Nocq,1868.0,1942.0,wd:Q15970866,Q15970866,1869,1942,True,,fuzzy 0.9
 17439,Léon Julien Deschamps,1860.0,1928.0,wd:Q1960644,Q1960644,1860,1928,True,True,strong
 17452,Frank Bowcher,1864.0,,wd:Q21644895,Q21644895,1864,1938,True,,weak
 17470,Hermon Atkins MacNeil,1886.0,1947.0,wd:Q610214,Q610214,1866,1947,False,True,conflict
@@ -595,6 +627,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 17586,Arthur Graham Carey,1892.0,1984.0,met:arthur graham carey|1892|1992,,1892,1992,True,False,conflict
 1759,Edgar Degas,1834.0,1917.0,wd:Q46373,Q46373,1834,1917,True,True,strong
 17593,Julio Kilenyi,1885.0,1959.0,wd:Q15999333,Q15999333,1885,1959,True,True,strong
+17596,Richard A. Loederer,1894.0,1981.0,met:richard loederer|1894|1981,,1894,1981,True,,fuzzy 0.941
 17603,Arnold Newman,1918.0,2006.0,wd:Q695853,Q695853,1918,2006,True,True,strong
 1762,Henri Regnault,1843.0,1871.0,wd:Q553571,Q553571,1843,1871,True,True,strong
 17622,Alexander Stirling Calder,1870.0,1945.0,wd:Q1306532,Q1306532,1870,1945,True,True,strong
@@ -607,6 +640,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 17661,Louis McClellan Potter,1873.0,1912.0,wd:Q43135409,Q43135409,1873,1912,True,True,strong
 1768,Édouard Detaille,1848.0,1912.0,wd:Q724148,Q724148,1848,1912,True,True,strong
 17688,Walker Hancock,1901.0,1998.0,wd:Q1543157,Q1543157,1901,1998,True,True,strong
+17691,Joseph Emile Renier,1887.0,1966.0,wd:Q52156592,Q52156592,1887,1966,True,,fuzzy 0.882
 17699,Erwin Frederick Springweiler,1896.0,1968.0,wd:Q97095683,Q97095683,1896,1968,True,True,strong
 177,Kenneth Josephson,1932.0,,wd:Q6390284,Q6390284,1932,,True,,strong
 17714,Janet de Coux,1904.0,1999.0,wd:Q26818584,Q26818584,1904,1999,True,True,strong
@@ -615,11 +649,15 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 17731,Theodore Spicer Simson,1871.0,1959.0,wd:Q2418689,Q2418689,1871,1959,True,True,strong
 17734,Gorham Manufacturing Company,,,wd:Q48386771,Q48386771,1831,,,,weak
 17739,Anna Hyatt Huntington,1876.0,1973.0,wd:Q445026,Q445026,1876,1973,True,True,strong
+17742,Carl L. Schmitz,1900.0,1967.0,wd:Q52150945,Q52150945,1900,1967,True,,fuzzy 0.923
 1776,Paul Gauguin,1848.0,1903.0,wd:Q37693,Q37693,1848,1903,True,True,strong
+17770,Richard Henry Recchia,1885.0,1983.0,wd:Q52156532,Q52156532,1885,1983,True,,fuzzy 0.895
 1779,Vincent van Gogh,1853.0,1890.0,wd:Q5582,Q5582,1853,1890,True,True,strong
+17803,Rene P. Chambellan,1893.0,1955.0,wd:Q2206097,Q2206097,1893,1955,True,,fuzzy 0.919
 17806,Berthold Nebel,1889.0,1964.0,wd:Q4895576,Q4895576,1889,1964,True,True,strong
 17813,Milton Rogovin,1909.0,2011.0,wd:Q973668,Q973668,1909,2011,True,True,strong
 17823,Henry Kreis,1899.0,1963.0,wd:Q50379289,Q50379289,1899,1963,True,True,strong
+17833,Thomas Lo Medico,1904.0,1985.0,wd:Q7789892,Q7789892,1904,1985,True,,fuzzy 0.941
 17836,Michael Lantz,1908.0,1988.0,wd:Q6832087,Q6832087,1908,1988,True,True,strong
 17839,Adolph Alexander Weinman,1870.0,1952.0,wd:Q265044,Q265044,1870,1952,True,True,strong
 17842,Leo Friedlander,1890.0,1966.0,wd:Q3229554,Q3229554,1888; 1889,1966,True,True,strong
@@ -704,12 +742,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1891,Philippe de Champaigne,1602.0,1674.0,wd:Q314814,Q314814,1602,1674,True,True,strong
 18925,Louis-Ernest Barrias,1841.0,1905.0,wd:Q1289500,Q1289500,1841,1905,True,True,strong
 18928,Jean Arp,1887.0,1966.0,wd:Q153739,Q153739,1886,1966,True,True,strong
+18938,Emile Antoine Bourdelle,1861.0,1929.0,wd:Q314350,Q314350,1861,1929,True,,fuzzy 1.0
 1896,Jean-Siméon Chardin,1699.0,1779.0,wd:Q207447,Q207447,1699,1779,True,True,strong
 18963,Raymond Duchamp-Villon,1876.0,1918.0,wd:Q705282,Q705282,1876,1918,True,True,strong
 18969,Alfred Drury,1856.0,1944.0,wd:Q2835078,Q2835078,1856,1944,True,True,strong
 1899,Corneille de Lyon,1500.0,1574.0,wd:Q720941,Q720941,1533,1575,False,True,conflict
 18999,Antonio Prieto,1912.0,1967.0,wd:Q16203172,Q16203172,1912; 1913,1967,True,True,strong
 1902,Nicolas de Largillière,1656.0,1746.0,wd:Q550302,Q550302,1656,1746,True,True,strong
+19024,Leza S. McVey,1907.0,1984.0,wd:Q6538174,Q6538174,1907,1984,True,,fuzzy 0.909
 19031,Frans Floris,1519.0,1570.0,wd:Q543948,Q543948,1517; 1519,1570,True,True,strong
 19041,Aaron Bohrod,1907.0,1992.0,wd:Q4661858,Q4661858,1907,1992,True,True,strong
 1907,Noël Nicolas Coypel,1690.0,1734.0,wd:Q1386234,Q1386234,1690,1734,True,True,strong
@@ -732,6 +772,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1921,François Hubert Drouais,1727.0,1775.0,wd:Q946487,Q946487,1727,1775,True,True,strong
 19223,Wilhelm Hunt Diederich,1884.0,1953.0,wd:Q51163642,Q51163642,1884,1953,True,True,strong
 1924,Gaspard Dughet,1615.0,1675.0,wd:Q741375,Q741375,1615,1675,True,True,strong
+19249,Cornelis Pronck,1691.0,1759.0,wd:Q2726659,Q2726659,1691,1759,True,,fuzzy 0.966
 19255,Herbert Haseltine,1877.0,1962.0,wd:Q12059633,Q12059633,1877,1962,True,True,strong
 1927,Jean-Baptiste Pater,1695.0,1736.0,wd:Q731533,Q731533,1695,1736,True,True,strong
 19276,Mario Korbel,1882.0,1954.0,wd:Q6764747,Q6764747,1882,1954,True,True,strong
@@ -743,8 +784,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1935,Jean-Marc Nattier,1685.0,1766.0,wd:Q277738,Q277738,1685,1766,True,True,strong
 19350,John Voyez,,,met:john voyez|1740|1800,,1740,1800,,,weak
 19356,Augustus Saint-Gaudens,1848.0,1907.0,wd:Q770625,Q770625,1848,1907,True,True,strong
+19359,Victor D. Salvatore,1884.0,1965.0,wd:Q97103911,Q97103911,1884,1965,True,,fuzzy 0.941
 19399,Filippo Parodi,1630.0,1702.0,wd:Q975607,Q975607,1630,1702,True,True,strong
 19405,Vincenzo Gemito,1852.0,1929.0,wd:Q1228666,Q1228666,1852,1929,True,True,strong
+19417,C. Francesco Antommarchi,1780.0,1838.0,wd:Q714001,Q714001,1780,1838,True,,fuzzy 0.955
 19443,Nicolas Bulidon,,,met:nicolas bulidon|1763|1792,,1763,1792,,,weak
 19449,Paul-Louis Cyfflé,1724.0,1806.0,wd:Q2626266,Q2626266,1724,1806,True,True,strong
 1946,Nicolas Poussin,1594.0,1665.0,wd:Q41554,Q41554,1594,1665,True,True,strong
@@ -753,8 +796,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1949,Jean-Baptiste Oudry,1686.0,1755.0,wd:Q737137,Q737137,1686,1755,True,True,strong
 19502,Martin Puryear,1941.0,,wd:Q6776418,Q6776418,1941,,True,,strong
 1952,Hyacinthe Rigaud,1659.0,1743.0,wd:Q49898,Q49898,1659,1743,True,True,strong
-19534,Emile Muller,,1889.0,met:emile muller||,,,,,,weak
 19534,Emile Muller,,1889.0,wd:Q15972542,Q15972542,1823,1889,,True,weak
+19534,Emile Muller,,1889.0,met:emile muller||,,,,,,weak
 19537,Auguste Delaherche,1857.0,1940.0,wd:Q9162083,Q9162083,1857,1940,True,True,strong
 19542,Rookwood Pottery Company,1880.0,,wd:Q7366233,Q7366233,1880,1967,True,,weak
 1955,Hubert Robert,1733.0,1808.0,wd:Q548205,Q548205,1733,1808,True,True,strong
@@ -763,11 +806,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1960,Gabriel de Saint-Aubin,1724.0,1780.0,wd:Q3094033,Q3094033,1724,1780,True,True,strong
 19604,Dedham Pottery,,,wd:Q5249776,Q5249776,1895,1943,,,weak
 19607,Joseph Lindon Smith,1863.0,1950.0,wd:Q6284966,Q6284966,1863,1950,True,True,strong
+19615,Karel I van Mander,1548.0,1606.0,wd:Q206173,Q206173,1548,1606,True,,fuzzy 1.0
 19624,Bing & Grøndahl,,,met:bing and grøndahl|1853|1987,,1853,1987,,,weak
 19627,Kai Nielsen,1882.0,1924.0,wd:Q3543184,Q3543184,1882,1924,True,True,strong
 19641,Betty Woodman,1930.0,2018.0,wd:Q4899015,Q4899015,1930,2018,True,True,strong
 19644,Curtis Benzle,1949.0,,met:curtis benzle|1949|,,1949,,True,,strong
 1965,Jean François de Troy,1679.0,1752.0,wd:Q707729,Q707729,1679,1752,True,True,strong
+19667,Nicholas Henneman,1813.0,1898.0,wd:Q1726164,Q1726164,1813,1898,True,,fuzzy 0.941
 1968,Pierre Henri de Valenciennes,1750.0,1819.0,wd:Q334946,Q334946,1750,1819,True,True,strong
 19686,Felix Gonzalez-Torres,1957.0,1996.0,wd:Q1288359,Q1288359,1957,1996,True,True,strong
 197,James Anderson,1813.0,1877.0,wd:Q3160907,Q3160907,1813,1877,True,True,strong
@@ -786,20 +831,24 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 1991,Jean Bernard Restout,1732.0,1797.0,wd:Q2119254,Q2119254,1732,1797,True,True,strong
 19914,Richard DeVore,1933.0,,wd:Q7325143,Q7325143,1933,2006,True,,weak
 19924,Paul Scheurich,1883.0,1945.0,wd:Q2062218,Q2062218,1883,1945,True,True,strong
+19936,J. Craig Annan,1864.0,1946.0,wd:Q2138560,Q2138560,1864,1946,True,,fuzzy 0.867
 1994,Simon Vouet,1590.0,1649.0,wd:Q317920,Q317920,1590,1649,True,True,strong
+19942,Alice M. Boughton,1866.0,1943.0,wd:Q440673,Q440673,1865,1943,True,,fuzzy 0.933
 19945,George Davison,1856.0,1930.0,wd:Q1365840,Q1365840,1854; 1856,1930,True,True,strong
 19948,Frantisek Drtikol,1883.0,1961.0,wd:Q950570,Q950570,1883,1961,True,True,strong
 19954,William B. Dyer,1860.0,1931.0,wd:Q52155667,Q52155667,1860,1931,True,True,strong
 19957,Frank Eugene,1865.0,1936.0,wd:Q67378,Q67378,1865,1936,True,True,strong
 19960,Herbert G. French,1872.0,1942.0,wd:Q73897087,Q73897087,1872,1942,True,True,strong
 19966,Hugo Henneberg,1863.0,1918.0,wd:Q87036,Q87036,1863,1918,True,True,strong
+19972,A. Horsley Hinton,1863.0,1908.0,wd:Q4722889,Q4722889,1863,1908,True,,fuzzy 0.865
 19975,Theodor Hofmeister,1868.0,1943.0,wd:Q18377255,Q18377255,1868; 1871,1937; 1943,True,True,strong
+19978,Dominicus Auliczek,1734.0,1804.0,wd:Q1237737,Q1237737,1734,1804,True,,fuzzy 0.944
 19981,Joseph T. Keiley,1969.0,1914.0,wd:Q220074,Q220074,1869,1914,False,True,conflict
 19987,Frederick H. Pratt,,,met:frederick h pratt|1873|1958,,1873,1958,,,weak
 1999,Joseph-Marie Vien,1716.0,1809.0,wd:Q647934,Q647934,1716,1809,True,True,strong
 200,Diane Arbus,1923.0,1971.0,wd:Q234608,Q234608,1923,1971,True,True,strong
-20005,John Thomson,1837.0,1921.0,met:john thomson|1837|1921,,1837,1921,True,True,strong
 20005,John Thomson,1837.0,1921.0,wd:Q1643029,Q1643029,1778,1840,False,False,conflict
+20005,John Thomson,1837.0,1921.0,met:john thomson|1837|1921,,1837,1921,True,True,strong
 20008,Hans Watzek,1848.0,1903.0,wd:Q87052,Q87052,1848,1903,True,True,strong
 20011,Eva Watson-Schutze,1867.0,1935.0,wd:Q433566,Q433566,1867,1935,True,True,strong
 20017,Van Cleef & Arpels,,,wd:Q2708181,Q2708181,1896,,,,weak
@@ -843,6 +892,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 20484,Samuel Herbert,,,met:samuel herbert|1747|1773,,1747,1773,,,weak
 20520,Timothy Gerrish,1749.0,1815.0,met:timothy gerrish|1749|1815,,1749,1815,True,True,strong
 2053,Sandro Botticelli,1444.0,1510.0,wd:Q5669,Q5669,1444; 1445,1510,True,True,strong
+20539,Harald Nielsen,1892.0,1977.0,met:harold nielsen|1892|1977,,1892,1977,True,,fuzzy 0.929
 20557,François Briot,,,wd:Q5586527,Q5586527,1550,1612; 1616,,,weak
 20563,John Andrew,1747.0,1791.0,met:john andrew|1815|1870,,1815,1870,False,False,conflict
 20581,Benjamin Burt,1729.0,1805.0,wd:Q26904976,Q26904976,1729,1805,True,True,strong
@@ -873,19 +923,22 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2103,Carlo Crivelli,1430.0,1495.0,wd:Q348024,Q348024,1430; 1457,1490; 1495,True,True,strong
 21038,Paul Jeanneney,1861.0,1920.0,wd:Q3371526,Q3371526,1861,1920,True,True,strong
 2106,Carlo Dolci,1616.0,1687.0,wd:Q503322,Q503322,1616,1686; 1687,True,True,strong
+21067,Samuel II Drowne,1749.0,1815.0,met:samuel drowne|1749|1815,,1749,1815,True,,fuzzy 0.897
 21109,Thomas Sparrow,1746.0,,met:thomas sparrow|1746|1784,,1746,1784,True,,weak
 21129,Ebenezer Coker,,,wd:Q28805575,Q28805575,1683,1783,,,weak
 2115,André Derain,1880.0,1954.0,wd:Q156272,Q156272,1880,1954,True,True,strong
+21165,William IV Moulton,1772.0,1861.0,wd:Q98059556,Q98059556,1772,1861,True,,fuzzy 1.0
 21172,John Coverly,,1800.0,met:john coverly|1713|1783,,1713,1783,,False,conflict
 21178,John Sayre,1771.0,1852.0,wd:Q94368796,Q94368796,1771,1852,True,True,strong
 21195,Samuel Wood,,,met:samuel wood|1739|1739,,1739,1739,,,weak
 21195,Samuel Wood,,,met:samuel wood|1760|1844,,1760,1844,,,weak
 2121,Fernand Léger,1881.0,1955.0,wd:Q157183,Q157183,1881,1955,True,True,strong
-21254,George Smith,,,wd:Q5544633,Q5544633,1713; 1714,1776,,,weak
+21212,Joseph III Moulton,1744.0,1816.0,met:joseph moulton|1744|1816,,1744,1816,True,,fuzzy 0.875
 21254,George Smith,,,met:george smith|1808|1899,,1808,1899,,,weak
 21254,George Smith,,,met:george smith|1850|1950,,1850,1950,,,weak
 21254,George Smith,,,met:george smith||1788,,,1788,,,weak
 21254,George Smith,,,wd:Q20030149,Q20030149,1829,1901,,,weak
+21254,George Smith,,,wd:Q5544633,Q5544633,1713; 1714,1776,,,weak
 2127,André Masson,1896.0,1987.0,wd:Q312529,Q312529,1896,1987,True,True,strong
 2130,Henri Matisse,1869.0,1954.0,wd:Q5589,Q5589,1869,1954,True,True,strong
 21340,Hester Bateman,1709.0,1794.0,wd:Q4937698,Q4937698,1761,1790,False,False,conflict
@@ -934,11 +987,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 22148,Jan Both,1618.0,1652.0,wd:Q981631,Q981631,1618,1652,True,True,strong
 2215,Alessandro Magnasco,1667.0,1749.0,wd:Q516941,Q516941,1667,1749,True,True,strong
 22151,Jean-Baptiste-Marie Pierre,1713.0,1789.0,wd:Q2327270,Q2327270,1714,1789,True,True,strong
+22154,Hieronymous Bosch,1450.0,1516.0,wd:Q130531,Q130531,1450,1516,True,,fuzzy 0.97
 22157,Pieter van der Heyden,1530.0,1575.0,wd:Q2094287,Q2094287,1525; 1530,1569,True,False,conflict
+22160,Bartholomeus Breenberg,1599.0,1657.0,wd:Q809318,Q809318,1598,1657,True,,fuzzy 0.978
 22166,Sean Scully,1945.0,,wd:Q535343,Q535343,1945,,True,,strong
 22172,James Valerio,1938.0,,wd:Q6144584,Q6144584,1938,,True,,strong
 22178,Julian Schnabel,1951.0,,wd:Q345379,Q345379,1951,,True,,strong
 22195,John Baldessari,1931.0,2020.0,wd:Q683378,Q683378,1931,2020,True,True,strong
+22218,John L. Moore,1939.0,,wd:Q6249287,Q6249287,1941,,True,,fuzzy 0.909
 22227,Glenn Ligon,1960.0,,wd:Q5568956,Q5568956,1960,,True,,strong
 223,Antonio Beato,1834.0,1903.0,wd:Q2742241,Q2742241,1834,1906,True,False,conflict
 2230,Matteo di Giovanni,1435.0,1495.0,wd:Q1373474,Q1373474,1430; 1435,1495; 1497,True,True,strong
@@ -948,12 +1004,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2238,Giovanni Battista Moroni,1525.0,1578.0,wd:Q504949,Q504949,1524,1578,True,True,strong
 22399,Willem Pietersz Buytewech,1591.0,1624.0,wd:Q767225,Q767225,1591,1624,True,True,strong
 22402,Allaert Claesz.,1508.0,1534.0,wd:Q20203596,Q20203596,1508; 1520,1555; 1560,True,False,conflict
+22405,Adrian van der Cabel,1631.0,1705.0,wd:Q11879,Q11879,1631,1705,True,,fuzzy 0.976
 2241,Neroccio de' Landi,1447.0,1500.0,wd:Q1398270,Q1398270,1447,1500,True,True,strong
 22420,Olga de Amaral,1932.0,,wd:Q7086720,Q7086720,1932,,True,,strong
 22423,Giuseppe Bernardino Bison,1762.0,1844.0,wd:Q485334,Q485334,1762,1844,True,True,strong
 22445,Giacomo Cavedone,1577.0,1660.0,wd:Q2704031,Q2704031,1577,1660,True,True,strong
 22453,Battista Franco,1498.0,1561.0,wd:Q976786,Q976786,1510,1561,False,True,conflict
 22476,Giovanni Bandini,1540.0,1599.0,wd:Q3766522,Q3766522,1540,1599,True,True,strong
+22479,Carlo Innocenzo Carlone,1686.0,1775.0,wd:Q1041995,Q1041995,1686,1775,True,,fuzzy 0.957
 2249,Giovanni Paolo Panini,1691.0,1765.0,wd:Q286670,Q286670,1691,1765,True,True,strong
 22495,Willem Roelofs,1822.0,1897.0,wd:Q1372280,Q1372280,1822,1822; 1897,True,True,strong
 22502,Roelant Roghman,1627.0,1692.0,wd:Q1777607,Q1777607,1627,1692,True,True,strong
@@ -976,6 +1034,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 226,Francis Bedford,1816.0,1894.0,met:francis bedford|1799|1883,,1799,1883,False,False,conflict
 226,Francis Bedford,1816.0,1894.0,wd:Q3504712,Q3504712,1815; 1816,1894,True,True,strong
 22601,Hans Vredeman de Vries,1527.0,1606.0,wd:Q944332,Q944332,1527,1606; 1609,True,True,strong
+22607,Cornelis de Visscher,1628.0,1658.0,wd:Q542383,Q542383,1628,1658,True,,fuzzy 0.919
 22610,Pieter van Laer,1592.0,1642.0,wd:Q576907,Q576907,1582,1642; 1643,False,True,conflict
 22613,Lucas van Leyden,1494.0,1533.0,wd:Q320980,Q320980,1494,1533,True,True,strong
 22627,Jan van Londerseel,1578.0,1625.0,met:jan van londerseel|1578|1625,,1578,1625,True,True,strong
@@ -1003,6 +1062,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 22859,Liu Jie,1442.0,,met:liu jie|1534|1566,,1534,1566,False,,conflict
 22864,Wang Guxiang,1501.0,1568.0,met:wang guxiang|1501|1568,,1501,1568,True,True,strong
 22888,Xie Shichen,1487.0,1572.0,wd:Q3570976,Q3570976,1487,1567; 1568,True,False,conflict
+22891,Michael Sweerts,1618.0,1664.0,wd:Q1342328,Q1342328,1618,1664,True,,fuzzy 0.933
 229,Ruth Bernhard,1905.0,2006.0,wd:Q2177580,Q2177580,1905,2006,True,True,strong
 22906,Master ES,,,wd:Q70783,Q70783,1445,1467,,,weak
 22909,Hans Wechtlin,1480.0,1525.0,wd:Q1698584,Q1698584,1480,1526,True,True,strong
@@ -1021,15 +1081,20 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 23,Eugène Atget,1857.0,1927.0,wd:Q322030,Q322030,1857,1927,True,True,strong
 2301,Giovanni Girolamo Savoldo,1480.0,1548.0,wd:Q938442,Q938442,1480,1548,True,True,strong
 23025,Gabriel Fernández Ledesma,1900.0,1983.0,wd:Q1489201,Q1489201,1900,1983,True,True,strong
+23028,Peeter Baltens,1527.0,1584.0,wd:Q2094227,Q2094227,1526,1584,True,,fuzzy 0.929
 23031,Leopoldo Méndez,1902.0,1969.0,wd:Q711906,Q711906,1902,1969,True,True,strong
 23034,Carlos Mérida,1891.0,1985.0,wd:Q1043100,Q1043100,1891,1984,True,True,strong
 23045,Francisco Mora,1922.0,2002.0,wd:Q1442122,Q1442122,1922,2002,True,True,strong
 23048,Isidoro Ocampo,1910.0,1983.0,wd:Q1673960,Q1673960,1910,1983,True,True,strong
 23059,Pablo O'Higgins,1904.0,1983.0,wd:Q1599655,Q1599655,1904,1983,True,True,strong
+23065,Peeter Bout,1658.0,1719.0,wd:Q112250,Q112250,1658,1719,True,,fuzzy 0.909
+2307,Jacopo del Sellaio,1441.0,1493.0,wd:Q2525549,Q2525549,1441,1493,True,,fuzzy 0.914
 23071,Everardo Ramírez,1906.0,1992.0,wd:Q77348263,Q77348263,1906,1992,True,True,strong
 23083,Alfredo Zalce,1908.0,2003.0,wd:Q2646392,Q2646392,1908,2003,True,True,strong
 23093,Fanny Rabel,1922.0,2008.0,met:fanny rabel|1922|2008,,1922,2008,True,True,strong
 23114,Frans Huys,1522.0,1562.0,wd:Q3082992,Q3082992,1522,1562,True,True,strong
+23139,Frans Crabbe van Esplegem,1480.0,1552.0,wd:Q1445420,Q1445420,1480,1553,True,,fuzzy 0.98
+23146,Jacobus Neeffs,1610.0,1660.0,wd:Q2418563,Q2418563,1610,1670,True,,fuzzy 0.963
 2315,Francesco Solimena,1657.0,1747.0,wd:Q736065,Q736065,1657,1747,True,True,strong
 23153,Albert Flamen,1620.0,1669.0,wd:Q2831183,Q2831183,1615; 1620,1688,True,False,conflict
 23167,Will Barnet,1911.0,2012.0,wd:Q1566998,Q1566998,1911,2012,True,True,strong
@@ -1039,6 +1104,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 23188,Gillis Neyts,1623.0,1687.0,wd:Q3106622,Q3106622,1623,1687,True,True,strong
 23191,Paulus Pontius,1603.0,1658.0,wd:Q1854445,Q1854445,1603,1658,True,True,strong
 23194,Nicolaes Rijckmans,1616.0,,wd:Q18516751,Q18516751,1595,1636,False,,conflict
+23197,Pieter I de Jode,1570.0,1634.0,wd:Q724760,Q724760,1572,1634,True,,fuzzy 1.0
+232,Col. Thomas Biggs,1822.0,1905.0,met:thomas biggs|1822|1905,,1822,1905,True,,fuzzy 0.857
+23206,Jan I Sadeler,1550.0,1600.0,wd:Q3161745,Q3161745,1550,1601,True,,fuzzy 0.917
+23209,Maarten de Vos,1532.0,1603.0,wd:Q555022,Q555022,1532,1603,True,,fuzzy 0.929
+23212,Pierre Louis van Schuppen,1627.0,1702.0,wd:Q3388039,Q3388039,1627,1702,True,,fuzzy 0.92
 23223,Magdalene Odundo,1950.0,,wd:Q6729929,Q6729929,1950,,True,,strong
 23229,Pieter van Sompel,1600.0,1644.0,wd:Q29436268,Q29436268,1600,1643,True,True,strong
 23235,Jan Thomas,1617.0,1678.0,wd:Q2669132,Q2669132,1617,1678,True,True,strong
@@ -1116,6 +1186,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 23831,Edith Newton,1878.0,1946.0,met:edith newton|1878|1964,,1878,1964,True,False,conflict
 23834,William Nicholson,1872.0,1949.0,wd:Q2066520,Q2066520,1872,1949,True,True,strong
 23841,Edith Loring Peirce,1855.0,1940.0,wd:Q55720182,Q55720182,1855,1940,True,True,strong
+2386,Francisco de Goya,1746.0,1828.0,wd:Q5432,Q5432,1746,1828,True,,fuzzy 0.903
 23887,Yasumasa Morimura,1951.0,,wd:Q595342,Q595342,1951,,True,,strong
 23893,Willie Cole,1955.0,,wd:Q8021437,Q8021437,1955,,True,,strong
 23906,Kerry James Marshall,1955.0,,wd:Q832432,Q832432,1955,,True,,strong
@@ -1140,6 +1211,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 23993,Giacomo Francia,1486.0,1557.0,wd:Q3105087,Q3105087,1486,1557,True,True,strong
 23996,Alessandro Gandini,,,met:alessandro gandini|1550|1600,,1550,1600,,,weak
 2400,Bartolomé Esteban Murillo,1617.0,1682.0,wd:Q192062,Q192062,1617,1682,True,True,strong
+24009,Lorenzo Lolli,1612.0,1691.0,wd:Q52149197,Q52149197,1607,1691,True,,fuzzy 0.96
 24012,Giuseppe Longhi,1766.0,1831.0,wd:Q323885,Q323885,1766,1831,True,True,strong
 2403,Jusepe de Ribera,1591.0,1652.0,wd:Q297838,Q297838,1591,1652,True,True,strong
 24030,Michele Marieschi,1710.0,1743.0,wd:Q2501578,Q2501578,1710,1743,True,True,strong
@@ -1163,6 +1235,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2427,Jozef Israëls,1824.0,1911.0,wd:Q528460,Q528460,1824,1911,True,True,strong
 24283,Nicoletto da Modena,,,wd:Q10964291,Q10964291,1490; 1500,1520; 1569,,,weak
 24302,Bartolomeo Pinelli,1781.0,1835.0,wd:Q809510,Q809510,1781,1835,True,True,strong
+2432,Bartholomaeus Spranger,1546.0,1611.0,wd:Q447682,Q447682,1546,1611,True,,fuzzy 0.977
 24324,Antonio del Pollaiuolo,1431.0,1498.0,wd:Q318640,Q318640,1431; 1432,1498,True,True,strong
 24327,Francesco Primaticcio,1504.0,1570.0,wd:Q333366,Q333366,1504,1570,True,True,strong
 24332,Pietro Testa,1612.0,1650.0,wd:Q2155480,Q2155480,1611; 1612,1650,True,True,strong
@@ -1191,10 +1264,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 24485,Max Kurzweil,1867.0,1916.0,wd:Q317883,Q317883,1867,1916,True,True,strong
 24488,Joseph Rebell,1787.0,1828.0,wd:Q872147,Q872147,1786; 1787,1828,True,True,strong
 24509,Wenceslaus Hollar,1607.0,1677.0,wd:Q448555,Q448555,1607,1677,True,True,strong
-24528,John Collins,,,met:john collins|1725|1758,,1725,1758,,,weak
 24528,John Collins,,,met:john collins|1814|1902,,1814,1902,,,weak
 24528,John Collins,,,met:john collins||,,,,,,weak
 24528,John Collins,,,met:john collins|1682|1687,,1682,1687,,,weak
+24528,John Collins,,,met:john collins|1725|1758,,1725,1758,,,weak
 24531,Bannister Hall,,,met:bannister hall|1793|1893,,1793,1893,,,weak
 24534,Pierre Alechinsky,1927.0,,wd:Q328248,Q328248,1927,,True,,strong
 2454,Matthew Harris Jouett,1787.0,1827.0,wd:Q6790646,Q6790646,1788,1827,True,True,strong
@@ -1229,6 +1302,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2504,Aelbert Cuyp,1620.0,1691.0,wd:Q313194,Q313194,1620,1691,True,True,strong
 2507,Gainsborough Dupont,1754.0,1797.0,wd:Q5517292,Q5517292,1754,1797,True,True,strong
 2510,Meindert Hobbema,1638.0,1709.0,wd:Q336908,Q336908,1638,1709,True,True,strong
+25137,William E. Lescaze,1896.0,1969.0,wd:Q550725,Q550725,1896,1969,True,,fuzzy 0.938
 2515,Thomas Lawrence,1769.0,1830.0,wd:Q312096,Q312096,1769,1830,True,True,strong
 25153,Isaac Oliver,1565.0,1617.0,wd:Q1049934,Q1049934,1556; 1560,1617,False,True,conflict
 2520,Rembrandt van Rijn,1606.0,1669.0,wd:Q5598,Q5598,1606,1669,True,True,strong
@@ -1236,6 +1310,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2526,Gerard David,1450.0,1523.0,wd:Q333380,Q333380,1455; 1460,1523,False,True,conflict
 2529,Master of the Holy Blood,,,wd:Q1918545,Q1918545,1515,1525,,,weak
 25294,Rico Lebrun,1900.0,1964.0,wd:Q3431662,Q3431662,1900,1964,True,True,strong
+2535,Albert Bouts,1451.0,1549.0,wd:Q380743,Q380743,1451,1549,True,,fuzzy 0.96
 2538,Joseph Blackburn,,1778.0,wd:Q3184614,Q3184614,1715; 1730,1778; 1815,,True,weak
 2541,Joshua Reynolds,1723.0,1792.0,wd:Q194402,Q194402,1723,1792,True,True,strong
 25419,Joseph Wright of Derby,1734.0,1797.0,wd:Q214062,Q214062,1734,1797,True,True,strong
@@ -1275,7 +1350,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 25783,August Gaul,1869.0,1921.0,wd:Q653742,Q653742,1869,1921,True,True,strong
 2579,Antoine Vestier,1740.0,1824.0,wd:Q2389104,Q2389104,1740,1824,True,True,strong
 25793,Otto Gleichmann,1887.0,1963.0,wd:Q319627,Q319627,1887,1963,True,True,strong
+25803,Gottfried Bernhard Götz,1708.0,1774.0,wd:Q1539111,Q1539111,1708,1774,True,,fuzzy 0.978
 25813,Günter Grass,1927.0,2015.0,met:gunter grass|1927|2015,,1927,2015,True,True,strong
+25822,Johannes Ladenspelder,1512.0,1561.0,wd:Q21175939,Q21175939,1512,1580,True,,fuzzy 0.95
 25829,Otto Lange,1879.0,1944.0,wd:Q833570,Q833570,1879,1944,True,True,strong
 25832,Hanns Lautensack,1524.0,1566.0,wd:Q1392217,Q1392217,1515,1566,False,True,conflict
 25838,Wilhelm Lehmbruck,1881.0,1919.0,wd:Q551282,Q551282,1881,1919,True,True,strong
@@ -1287,16 +1364,19 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 25876,Ernst Oppler,1867.0,1929.0,wd:Q1359654,Q1359654,1867,1929,True,True,strong
 2590,Gerard ter Borch,1617.0,1681.0,wd:Q346808,Q346808,1617,1681,True,True,strong
 25905,Bernhard Pankok,1872.0,1943.0,wd:Q86346,Q86346,1872,1943,True,True,strong
+25912,Ferdinand I Piloty,1786.0,1844.0,wd:Q884266,Q884266,1786,1844,True,,fuzzy 0.941
 25922,Maria Catharina Prestel,1747.0,1794.0,wd:Q15450676,Q15450676,1747,1794,True,True,strong
 25925,Florian Grospietsch,1789.0,1840.0,wd:Q1429692,Q1429692,1789,1789,True,False,conflict
 25928,Alfred Rethel,1816.0,1859.0,wd:Q67036,Q67036,1816,1859,True,True,strong
 2593,Edward Hicks,1780.0,1849.0,wd:Q2723190,Q2723190,1780,1849,True,True,strong
 25937,Christian Rohlfs,1849.0,1938.0,wd:Q62992,Q62992,1849,1938,True,True,strong
 25940,Johann Heinrich Roos,1631.0,1685.0,wd:Q471147,Q471147,1631,1685,True,True,strong
+25946,Georg Philipp I Rugendas,1666.0,1742.0,wd:Q459054,Q459054,1666,1743,True,,fuzzy 0.957
 25974,Philipp Uffenbach,1566.0,1636.0,wd:Q319135,Q319135,1560; 1566,1636,True,True,strong
 25977,Max Unold,1885.0,1964.0,wd:Q1305087,Q1305087,1885,1885; 1964,True,True,strong
 25989,Günther Zainer,,1478.0,met:gunther zainer|1478|1478,,1478,1478,,True,weak
 25992,Bernhard Zan,,,wd:Q55127633,Q55127633,1580,1580; 1581,,,weak
+25995,Mathis Zündt,1498.0,1572.0,wd:Q6791628,Q6791628,1498,1572,True,,fuzzy 0.923
 26009,Hans Weiditz,1495.0,1536.0,wd:Q606983,Q606983,1495; 1500,1536,True,True,strong
 26015,Bartholomaus Seutter,1678.0,1754.0,wd:Q809378,Q809378,1678,1754,True,True,strong
 26021,Michael Wolgemut,1434.0,1519.0,wd:Q262771,Q262771,1434,1519,True,True,strong
@@ -1333,6 +1413,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 26296,Lucas Kilian,1579.0,1637.0,wd:Q5908386,Q5908386,1579,1637,True,True,strong
 2630,Gerrit Dou,1613.0,1675.0,wd:Q335927,Q335927,1613,1675,True,True,strong
 26307,Konrad Klapheck,1935.0,,met:konrad klapheck|1935|2023,,1935,2023,True,,weak
+26313,Carl Wilhelm I Kolbe,1757.0,1835.0,wd:Q1041108,Q1041108,1759,1835,True,,fuzzy 0.947
+26320,Carl Köpping,1848.0,1914.0,wd:Q168340,Q168340,1848,1914,True,,fuzzy 0.917
 26323,Bruno Krauskopf,1892.0,1962.0,met:bruno krauskopf||,,,,,,weak
 2633,Pieter de Hooch,1629.0,1684.0,wd:Q314889,Q314889,1629,1684,True,True,strong
 26343,Gustave Caillebotte,1848.0,1894.0,wd:Q295144,Q295144,1848,1894,True,True,strong
@@ -1355,10 +1437,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 26462,Mariano Fortuny,1838.0,1874.0,wd:Q1113061,Q1113061,1871,1949,False,False,conflict
 2647,Lucas Cranach the Elder,1472.0,1553.0,wd:Q191748,Q191748,1472,1553,True,True,strong
 26470,Jose Garcia Hidalgo,1646.0,1717.0,wd:Q11040687,Q11040687,1645; 1646,1717,True,True,strong
+26492,Antonio Tapies,1923.0,2012.0,wd:Q158099,Q158099,1923,2012,True,,fuzzy 0.963
 26495,Ignacio Zuloaga,1870.0,1945.0,wd:Q460198,Q460198,1870,1945,True,True,strong
 265,Samuel Bourne,1834.0,1912.0,wd:Q337475,Q337475,1834,1912,True,True,strong
 2650,Jan van Goyen,1596.0,1656.0,wd:Q315996,Q315996,1596,1656,True,True,strong
 26512,Ralph Earl,1751.0,1801.0,wd:Q1350959,Q1350959,1751,1801,True,True,strong
+2653,Ambrosius Bosschaert,1573.0,1621.0,wd:Q2251965,Q2251965,1573,1621,True,,fuzzy 0.93
 2656,Abraham van Beyeren,1620.0,1690.0,wd:Q330848,Q330848,1620,1690,True,True,strong
 26571,Jacopo Chimenti,1554.0,1640.0,wd:Q2625832,Q2625832,1551,1640,False,True,conflict
 26578,Antonio Tempesta,1555.0,1630.0,wd:Q605447,Q605447,1555,1630,True,True,strong
@@ -1368,6 +1452,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 26603,Cyrus Leroy Baldridge,1899.0,1976.0,wd:Q1148911,Q1148911,1889; 1899,1977,True,True,strong
 26606,Irwin D. Hoffman,1901.0,1989.0,wd:Q61579426,Q61579426,1901,1989,True,True,strong
 26612,Don Freeman,1908.0,1978.0,wd:Q5292635,Q5292635,1908,1978,True,True,strong
+2662,Asher B. Durand,1796.0,1886.0,wd:Q391608,Q391608,1796,1886,True,,fuzzy 0.875
 26621,Gabrielle de Veaux Clements,1858.0,1948.0,wd:Q19665124,Q19665124,1858,1948,True,True,strong
 26624,Armin Landeck,1905.0,1984.0,wd:Q30014792,Q30014792,1905,1984,True,True,strong
 2665,William Page,1811.0,1885.0,wd:Q8016524,Q8016524,1811,1885,True,True,strong
@@ -1381,7 +1466,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 26759,Edward Calvert,1799.0,1883.0,wd:Q3719940,Q3719940,1799,1833; 1883,True,True,strong
 2676,Jacob van Ruisdael,1628.0,1682.0,wd:Q213612,Q213612,1628,1682,True,True,strong
 26784,John Clerk of Eldin,1728.0,1812.0,wd:Q6226356,Q6226356,1728,1812,True,True,strong
+26787,Richard II Cooper,1740.0,1814.0,wd:Q7324877,Q7324877,1740,1822,True,,fuzzy 1.0
 26790,John Copley,1875.0,1950.0,met:john copley|1875|1950,,1875,1950,True,True,strong
+268,Mathew Brady,1823.0,1896.0,wd:Q187850,Q187850,1823,1896,True,,fuzzy 0.923
 26810,Johann Friedrich Overbeck,1789.0,1869.0,wd:Q169311,Q169311,1789,1869,True,True,strong
 26816,Anne Ryan,1889.0,1954.0,wd:Q4768767,Q4768767,1889,1954,True,True,strong
 26819,George Constant,1892.0,1978.0,wd:Q21072306,Q21072306,1892,1978,True,True,strong
@@ -1458,6 +1545,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 27225,Taddeo Zuccaro,1529.0,1566.0,wd:Q434058,Q434058,1529,1566,True,True,strong
 27228,Filippo Napoletano,1587.0,1629.0,wd:Q601644,Q601644,1587; 1589,1629,True,True,strong
 27239,Pier Francesco Mola,1612.0,1666.0,wd:Q1192715,Q1192715,1612,1666,True,True,strong
+27242,Antonio Domenico Gabbiani,1652.0,1726.0,wd:Q1083096,Q1083096,1652,1726,True,,fuzzy 0.958
 27245,Onorio Marinari,1627.0,1715.0,wd:Q2294631,Q2294631,1627,1715,True,True,strong
 2726,Herri met de Bles,1510.0,1572.0,wd:Q677006,Q677006,1480; 1510,1550; 1555,True,False,conflict
 27273,Robert Havell,1769.0,1832.0,wd:Q2157495,Q2157495,1793,1878,False,False,conflict
@@ -1475,6 +1563,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2732,David Johnson,1827.0,1908.0,met:david johnson||,,,,,,weak
 27344,William Brassey Hole,1846.0,1917.0,met:william brassey hole|1846|1917,,1846,1917,True,True,strong
 27352,John Horsburgh,1791.0,1869.0,met:john horsburgh|1791|1869,,1791,1869,True,True,strong
+27365,William Humphreys,1794.0,1865.0,met:william humphrys|1794|1865,,1794,1865,True,,fuzzy 0.97
 27368,John Baptist Jackson,1701.0,1780.0,wd:Q18671874,Q18671874,1701,1773; 1780,True,True,strong
 27371,John Jones,1745.0,1797.0,met:john jones|1700|1800,,1700,1800,False,False,conflict
 27371,John Jones,1745.0,1797.0,wd:Q16859352,Q16859352,1745,1797,True,True,strong
@@ -1494,9 +1583,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 27476,Agnes Miller Parker,1895.0,1980.0,wd:Q4693086,Q4693086,1895,1980,True,True,strong
 27479,William Pether,1738.0,1821.0,wd:Q3568880,Q3568880,1733; 1738,1821,True,True,strong
 27482,Lucien Pissarro,1863.0,1944.0,wd:Q964608,Q964608,1863,1944,True,True,strong
+27485,Robert Kerr Porter,1777.0,1842.0,wd:Q2701225,Q2701225,1777,1842,True,,fuzzy 0.971
 27488,Joseph Bishop Pratt,1854.0,1910.0,wd:Q18527919,Q18527919,1854,1910,True,True,strong
 27491,Thomas Abiel Prior,1809.0,1886.0,wd:Q18225464,Q18225464,1809,1886,True,True,strong
 2750,Jan Siberechts,1627.0,1703.0,wd:Q1347599,Q1347599,1627,1703,True,True,strong
+27500,Samuel William I Reynolds,1773.0,1835.0,wd:Q3471270,Q3471270,1773,1835,True,,fuzzy 0.958
 27503,George Woolliscroft Rhead,1855.0,1920.0,wd:Q43135821,Q43135821,1855; 1858,1920,True,True,strong
 27540,William Rothenstein,1872.0,1945.0,wd:Q2580416,Q2580416,1872,1945,True,True,strong
 2757,Nicolaes Berchem,1620.0,1683.0,wd:Q711737,Q711737,1620; 1622,1683,True,True,strong
@@ -1530,18 +1621,20 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 27783,Jiri Anderle,1936.0,,wd:Q259178,Q259178,1936,,True,,strong
 2780,Frederick Sandys,1829.0,1904.0,wd:Q1470796,Q1470796,1829,1904,True,True,strong
 27803,Alfred Kubin,1877.0,1959.0,wd:Q558054,Q558054,1877,1959,True,True,strong
+27821,T. Frantisek Simon,1877.0,1942.0,wd:Q322089,Q322089,1877,1942,True,,fuzzy 0.895
 2783,Ary Scheffer,1795.0,1858.0,wd:Q436726,Q436726,1795,1858,True,True,strong
 27841,Giuseppe Castiglione,1688.0,1766.0,wd:Q458671,Q458671,1688,1766,True,True,strong
 27844,Jean Denis Attiret,1702.0,1768.0,wd:Q1403458,Q1403458,1702,1768,True,True,strong
 27850,Jean Damascene Sallusti,,1781.0,wd:Q16204032,Q16204032,1727,1781,,True,weak
-2786,John Martin,1789.0,1854.0,wd:Q937096,Q937096,1789,1854,True,True,strong
 2786,John Martin,1789.0,1854.0,met:john martin|1832|1932,,1832,1932,False,False,conflict
+2786,John Martin,1789.0,1854.0,wd:Q937096,Q937096,1789,1854,True,True,strong
 2786,John Martin,1789.0,1854.0,met:john martin|1884|1915,,1884,1915,False,False,conflict
 27892,Ellen Thesleff,1869.0,1954.0,wd:Q1192595,Q1192595,1869,1954,True,True,strong
 27895,Vilmos Aba-Novák,1894.0,1942.0,met:vilmos aba novak|1894|1941,,1894,1941,True,True,strong
 279,Anne W. Brigman,1869.0,1950.0,wd:Q434674,Q434674,1869,1950,True,True,strong
 27911,Gyula Derkovits,1884.0,1934.0,met:gyula derkovits|1894|1934,,1894,1934,False,True,conflict
 27930,János Kmetty,1889.0,1976.0,met:janos kmetty|1889|1975,,1889,1975,True,True,strong
+27939,C. Pál Molnár,1894.0,1981.0,wd:Q509411,Q509411,1894,1981,True,,fuzzy 1.0
 27942,Joseph de Montalegre,,,wd:Q50424088,Q50424088,1672; 1710,1724; 1729,,,weak
 27951,Karoly Patko,1895.0,1941.0,met:karoly patko|1895|1941,,1895,1941,True,True,strong
 27969,Istvan Szönyi,1894.0,1960.0,met:istvan szonyi|1894|1960,,1894,1960,True,True,strong
@@ -1555,6 +1648,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 28058,Hans Bellmer,1902.0,1975.0,wd:Q213703,Q213703,1902,1975,True,True,strong
 2807,Christen Købke,1810.0,1848.0,wd:Q381458,Q381458,1810,1848,True,True,strong
 28070,Carl Larsson,1853.0,1919.0,wd:Q187310,Q187310,1853,1919,True,True,strong
+28089,Josse Amman,1539.0,1591.0,wd:Q116240,Q116240,1539,1591,True,,fuzzy 0.857
+28095,Nikolaus Manuel Deutsch,1484.0,1530.0,wd:Q670805,Q670805,1484,1530,True,,fuzzy 0.978
 2810,Ferdinand Georg Waldmüller,1793.0,1865.0,wd:Q186816,Q186816,1793,1865,True,True,strong
 28104,Ferdinand Hodler,1853.0,1918.0,wd:Q214564,Q214564,1853,1918,True,True,strong
 2813,Martin Johnson Heade,1819.0,1904.0,wd:Q3123472,Q3123472,1819,1904,True,True,strong
@@ -1569,6 +1664,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 28198,François Aubertin,1773.0,1882.0,met:francois aubertin|1773|1821,,1773,1821,True,False,conflict
 282006,Ellsworth Kelly,1923.0,2015.0,wd:Q544899,Q544899,1923,2015,True,True,strong
 28205,Pierre Audouin,1768.0,1822.0,wd:Q2342741,Q2342741,1768,1822,True,True,strong
+28208,Benoit II Audran,1700.0,1772.0,wd:Q4890151,Q4890151,1698,1772,True,,fuzzy 1.0
 28211,George Auriol,1863.0,1938.0,wd:Q506373,Q506373,1836; 1863,1938,True,True,strong
 28214,Mario Avati,1921.0,2009.0,wd:Q3293354,Q3293354,1921,2009,True,True,strong
 282172,Ikkyū Sōjun,1394.0,1481.0,wd:Q467613,Q467613,1394,1481,True,True,strong
@@ -1580,6 +1676,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 282454,Piero di Cosimo,1462.0,1521.0,wd:Q280851,Q280851,1462,1522,True,True,strong
 28288,François Forster,1790.0,1872.0,met:francois forster|1790|1872,,1790,1872,True,True,strong
 2829,Jan Gossaert,1475.0,1532.0,wd:Q346952,Q346952,1478,1532,False,True,conflict
+28293,Tsugouharu Foujita,1886.0,1968.0,wd:Q261846,Q261846,1886,1968,True,,fuzzy 0.971
 28300,François-Louis Français,1814.0,1897.0,wd:Q943826,Q943826,1814,1897,True,True,strong
 28300,François-Louis Français,1814.0,1897.0,wd:Q286456,Q286456,1851,1934,False,False,conflict
 28306,Hans Hartung,1904.0,1989.0,wd:Q657402,Q657402,1904,1989,True,True,strong
@@ -1604,9 +1701,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 284703,Minol Araki,1928.0,2010.0,wd:Q49010462,Q49010462,1928,2010,True,True,strong
 284833,Jacques Neilson,1714.0,1788.0,wd:Q84807750,Q84807750,1714,1788,True,True,strong
 284859,Grégoire Huret,1606.0,1670.0,wd:Q3118459,Q3118459,1606,1670,True,True,strong
+2849,Melchior de Hondecoeter,1636.0,1695.0,wd:Q304411,Q304411,1636,1695,True,,fuzzy 0.978
 28499,Gyorgy Kepes,1906.0,2001.0,wd:Q721633,Q721633,1906,2001; 2002,True,True,strong
 285499,Judit Reigl,1923.0,2020.0,wd:Q1247072,Q1247072,1923,2020,True,True,strong
 2855,Franz Ludwig Catel,1778.0,1856.0,wd:Q879031,Q879031,1778,1856,True,True,strong
+2858,Maerten van Heemskerck,1498.0,1574.0,wd:Q538350,Q538350,1498,1574,True,,fuzzy 0.955
 285941,Frederick Carder,1863.0,1963.0,wd:Q5497490,Q5497490,1863,1963,True,True,strong
 286012,Edgar Degas,1834.0,1917.0,wd:Q46373,Q46373,1834,1917,True,True,strong
 286020,Roelant Roghman,1627.0,1692.0,wd:Q1777607,Q1777607,1627,1692,True,True,strong
@@ -1634,6 +1733,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 287558,Victor Vasarely,1906.0,1997.0,wd:Q154448,Q154448,1906,1997,True,True,strong
 2876,William Sidney Mount,1807.0,1868.0,wd:Q45431,Q45431,1807,1868,True,True,strong
 28760,Bernard Buffet,1928.0,1999.0,wd:Q365304,Q365304,1928,1999,True,True,strong
+28763,Alfred Brunet-Debaines,1845.0,1939.0,wd:Q4722175,Q4722175,1845,1939,True,,fuzzy 0.88
 287644,Mary Frank,1933.0,,wd:Q13560766,Q13560766,1933,,True,,strong
 28770,Julien Léopold Boilly,1796.0,1874.0,wd:Q1526473,Q1526473,1796,1874,True,True,strong
 287803,Chitarman II,1680.0,1750.0,met:chitarman ii kalyan das|1690|1755,,1690,1755,False,False,conflict
@@ -1643,10 +1743,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 28809,Louis Bouché,1896.0,1969.0,wd:Q6686779,Q6686779,1896,1969,True,True,strong
 28819,Frédéric Bouchot,,,wd:Q110244330,Q110244330,1798,1850,,,weak
 2882,Gerard de Lairesse,1641.0,1711.0,wd:Q533958,Q533958,1641,1711,True,True,strong
+28832,Joseph Guillaume Bourdet,1799.0,1869.0,wd:Q27179285,Q27179285,1799,1869,True,,fuzzy 0.889
 28835,Pierre Bourdon,,,met:pierre bourdon|1703|1708,,1703,1708,,,weak
 288357,Muhammad Ali,,1620.0,met:muhammad ali||,,,,,,weak
+28838,Baron Louis Albert Guillain Bacler d'Alber,1761.0,1824.0,wd:Q535751,Q535751,1761,1824,True,,fuzzy 0.988
 28847,Jules Bastien-Lepage,1848.0,1884.0,wd:Q541859,Q541859,1848,1884,True,True,strong
 2885,Abraham Bloemaert,1566.0,1651.0,wd:Q329811,Q329811,1565; 1566,1651,True,True,strong
+28850,Alolphe-Marie-Timothée Beaufrère,1876.0,1960.0,wd:Q2824771,Q2824771,1876,1960,True,,fuzzy 0.969
 28853,Eugène Bejot,1867.0,1931.0,wd:Q5408539,Q5408539,1867,1931,True,True,strong
 28856,Jacques Beltrand,1874.0,1977.0,met:jacques beltrand|1874|1977,,1874,1977,True,True,strong
 28865,Antoine Béranger,1785.0,1867.0,wd:Q2853753,Q2853753,1785,1867,True,True,strong
@@ -1668,6 +1771,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 28950,Louis Crépy,,,wd:Q40847806,Q40847806,1680,1680; 1760,,,weak
 28953,Henri-Edmond Cross,1856.0,1910.0,wd:Q555224,Q555224,1856,1910,True,True,strong
 289547,Shirin Neshat,1957.0,,wd:Q262413,Q262413,1957,,True,,strong
+28956,Othone Coubine,1883.0,1969.0,wd:Q1342949,Q1342949,1883,1969,True,,fuzzy 0.963
 289572,Abd al-Vahhab,,,met:abd al vahhab||,,,,,,weak
 28972,Marcel Duchamp,1887.0,1968.0,wd:Q5912,Q5912,1887,1968,True,True,strong
 289806,Peter Phillips,1939.0,,wd:Q5482171,Q5482171,1939,2025,True,,weak
@@ -1683,6 +1787,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 290230,George Percy Jacomb-Hood,1857.0,1929.0,wd:Q21278996,Q21278996,1857,1929; 1937,True,True,strong
 290276,Ralph Steiner,1899.0,1986.0,wd:Q3418301,Q3418301,1899,1986,True,True,strong
 290327,William C. North,1814.0,1890.0,wd:Q87579170,Q87579170,1814; 1831,1890; 1891,True,True,strong
+290400,Raja Deen Dayal,1844.0,1905.0,wd:Q1182338,Q1182338,1844,1905,True,,fuzzy 0.867
 29043,Ernest David Roth,1879.0,1964.0,wd:Q18508149,Q18508149,1879,1964,True,True,strong
 290458,Marcel Broodthaers,1924.0,1976.0,wd:Q834926,Q834926,1924,1976,True,True,strong
 290494,Grant Wood,1891.0,1942.0,wd:Q217434,Q217434,1891; 1892,1942,True,True,strong
@@ -1696,6 +1801,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 29141,Käthe Kollwitz,1867.0,1945.0,wd:Q142472,Q142472,1867,1945,True,True,strong
 291427,Mario Giacomelli,1925.0,2000.0,wd:Q731595,Q731595,1925,2000,True,True,strong
 29144,Waldo Peirce,1884.0,1970.0,wd:Q3565323,Q3565323,1884,1970,True,True,strong
+291443,Ira W. Martin,1886.0,1960.0,wd:Q43133923,Q43133923,1886,1960,True,,fuzzy 0.909
 291453,Bill Owens,1938.0,,wd:Q4910416,Q4910416,1938,,True,,strong
 291499,Kitagawa Utamaro,1753.0,1806.0,wd:Q272045,Q272045,1754,1806,True,True,strong
 291504,Arthur Rothstein,1915.0,1985.0,wd:Q711226,Q711226,1915,1985,True,True,strong
@@ -1717,6 +1823,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 29253,Robert Delaunay,1885.0,1941.0,wd:Q33978,Q33978,1885,1941,True,True,strong
 29253,Robert Delaunay,1885.0,1941.0,met:robert delaunay|1749|1814,,1749,1814,False,False,conflict
 292643,Bianchini-Férier,,,wd:Q16532465,Q16532465,1888,,,,weak
+29265,Dominique Vivant Denon,1747.0,1825.0,wd:Q468618,Q468618,1747,1825,True,,fuzzy 0.88
+2927,Govaert Flinck,1615.0,1660.0,wd:Q550401,Q550401,1615,1660,True,,fuzzy 0.963
 29278,Charles-Melchior Descourtis,1753.0,1820.0,wd:Q18508019,Q18508019,1753,1820,True,True,strong
 29284,Charles Despiau,1874.0,1946.0,wd:Q82291,Q82291,1874,1946,True,True,strong
 29287,Achille Devéria,1800.0,1857.0,wd:Q728173,Q728173,1800,1857,True,True,strong
@@ -1727,14 +1835,16 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2930,Abraham Hondius,1625.0,1695.0,wd:Q538840,Q538840,1631,1691,False,False,conflict
 29316,Charles Marie Dulac,1865.0,1898.0,wd:Q28854657,Q28854657,1865,1898,True,True,strong
 29319,Maurice Dumont,1870.0,1899.0,met:maurice dumont|1869|1899,,1869,1899,True,True,strong
-29322,Hermann Paul,1864.0,1940.0,wd:Q3134127,Q3134127,1864; 1874,1940,True,True,strong
 29322,Hermann Paul,1864.0,1940.0,met:hermann paul||,,,,,,weak
+29322,Hermann Paul,1864.0,1940.0,wd:Q3134127,Q3134127,1864; 1874,1940,True,True,strong
 29325,Gabriel Perelle,1603.0,1677.0,wd:Q3093916,Q3093916,1603,1677,True,True,strong
 2933,Jacob Duck,1600.0,1667.0,wd:Q1284751,Q1284751,1598; 1600,1667,True,True,strong
+29332,Clémente Pruche,1831.0,1870.0,met:clement pruche|1831|1870,,1831,1870,True,,fuzzy 0.966
 29335,Mario Prassinos,1916.0,1985.0,wd:Q472243,Q472243,1916,1985,True,True,strong
 293370,Mrinalini Mukherjee,1949.0,2015.0,wd:Q29295300,Q29295300,1949,2015,True,True,strong
 29341,Victor Emile Prouvé,1858.0,1943.0,wd:Q964683,Q964683,1858,1943,True,True,strong
 29369,Philip Pearlstein,1924.0,,wd:Q708763,Q708763,1924,2022,True,,weak
+29388,Pierre Charles Trémolière,1703.0,1739.0,wd:Q2093300,Q2093300,1703,1739,True,,fuzzy 0.98
 29400,Jean Daulle,1703.0,1763.0,wd:Q6170508,Q6170508,1703,1763,True,True,strong
 29403,Jules Pascin,1885.0,1930.0,wd:Q469063,Q469063,1885,1930,True,True,strong
 29406,Francis Picabia,1879.0,1953.0,wd:Q157321,Q157321,1879,1953,True,True,strong
@@ -1744,8 +1854,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 294329,Pierre Huyghe,1962.0,,wd:Q1370630,Q1370630,1962,,True,,strong
 294344,André Adolphe-Eugène Disdéri,1819.0,1889.0,wd:Q515461,Q515461,1819,1889,True,True,strong
 29437,Andrea Locatelli,1695.0,1741.0,wd:Q494275,Q494275,1695,1741,True,True,strong
+29440,Giovanni Battista III Natali,1698.0,1765.0,wd:Q3766719,Q3766719,1698,1765,True,,fuzzy 1.0
 29446,Gaspare Diziani,1689.0,1767.0,wd:Q744250,Q744250,1689,1767,True,True,strong
 29452,Giuseppe Galli Bibiena,1696.0,1757.0,wd:Q872778,Q872778,1696,1756,True,True,strong
+29455,Domenico I Piola,1627.0,1703.0,wd:Q1054362,Q1054362,1627,1703,True,,fuzzy 0.933
 29458,Ercole Bazicaluva,1610.0,,wd:Q5385222,Q5385222,1595,1641; 1643,False,,conflict
 29461,Giovanni Battista Benaschi,1636.0,1688.0,wd:Q3107038,Q3107038,1636,1688,True,True,strong
 29485,Charles Vernier,1831.0,1887.0,wd:Q2960385,Q2960385,1813; 1831,1887; 1892,True,True,strong
@@ -1759,6 +1871,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 29529,Charles Meryon,1821.0,1868.0,wd:Q247505,Q247505,1821,1868,True,True,strong
 29539,Henry Bonaventure Monnier,1805.0,1877.0,wd:Q2566423,Q2566423,1799,1877,False,True,conflict
 2954,Lawrence Alma-Tadema,1836.0,1912.0,wd:Q240526,Q240526,1836,1912,True,True,strong
+29542,Jean-Baptiste I Monnoyer,1636.0,1699.0,wd:Q3087909,Q3087909,1636,1699,True,,fuzzy 0.957
 295477,Giovanni de' Vecchi,1536.0,1615.0,wd:Q1529507,Q1529507,1536,1614; 1615,True,True,strong
 29551,Jean Morin,1600.0,1650.0,wd:Q575664,Q575664,1605,1650,False,True,conflict
 29554,Adolphe Mouilleron,1820.0,1881.0,wd:Q18576656,Q18576656,1820,1881,True,True,strong
@@ -1767,8 +1880,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 295914,Pascal Sébah,1823.0,1886.0,wd:Q704918,Q704918,1823,1886,True,True,strong
 295955,Jack Shirreff,1943.0,2017.0,wd:Q95452008,Q95452008,1943,2017,True,True,strong
 295968,Charles West Cope,1811.0,1890.0,wd:Q2960442,Q2960442,1811,1890,True,True,strong
-29598,Mariano Fortuny y Madrazo,1871.0,1949.0,wd:Q1113061,Q1113061,1871,1949,True,True,strong
 29598,Mariano Fortuny y Madrazo,1871.0,1949.0,met:mariano fortuny y madrazo|1894|1935,,1894,1935,False,False,conflict
+29598,Mariano Fortuny y Madrazo,1871.0,1949.0,wd:Q1113061,Q1113061,1871,1949,True,True,strong
+296,Col. Alfred Capel-Cure,1826.0,1896.0,wd:Q4722421,Q4722421,1826,1896,True,,fuzzy 0.895
 29622,Jacques Rigaud,1681.0,1754.0,wd:Q3159876,Q3159876,1680; 1681,1754,True,True,strong
 29639,Jean Louis Roullet,1645.0,1699.0,wd:Q3166966,Q3166966,1645,1699,True,True,strong
 29642,Ker Xavier Roussel,1867.0,1944.0,wd:Q533859,Q533859,1867,1944,True,True,strong
@@ -1809,8 +1923,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 2984,Hans Memling,,1494.0,wd:Q106851,Q106851,1435; 1465,1494,,True,weak
 29845,Isamu Noguchi,1904.0,1988.0,wd:Q442628,Q442628,1904,1988,True,True,strong
 29848,Maxime Lalanne,1827.0,1886.0,wd:Q2059329,Q2059329,1827,1886,True,True,strong
+29851,Adlophe Lalauze,1838.0,1906.0,wd:Q2824851,Q2824851,1838,1906,True,,fuzzy 0.933
 29858,Eugène Louis Lami,1800.0,1890.0,wd:Q1355256,Q1355256,1800,1890,True,True,strong
 29861,Ange-Louis Janet Lange,1815.0,1872.0,wd:Q15969955,Q15969955,1815,1872,True,True,strong
+29867,Nicolas Delaunay,1739.0,1792.0,wd:Q19629062,Q19629062,1739,1792,True,,fuzzy 0.97
 2987,Arthur B. Davies,1862.0,1928.0,wd:Q708502,Q708502,1862,1928,True,True,strong
 29870,Marie Laurencin,1885.0,1956.0,wd:Q233088,Q233088,1883,1956,True,True,strong
 29876,Hippolyte Lecomte,1781.0,1857.0,wd:Q3100107,Q3100107,1781,1857,True,True,strong
@@ -1821,10 +1937,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 299400,Hieronymus Cock,1500.0,1570.0,wd:Q640361,Q640361,1510; 1518,1570,False,True,conflict
 299428,Seifū Yohei III,1851.0,1914.0,met:seifu yohei iii|1851|1914,,1851,1914,True,True,strong
 299501,Mizuno Toshikata,1866.0,1908.0,wd:Q3532621,Q3532621,1866,1908,True,True,strong
+29963,James E. Allen,1894.0,1964.0,wd:Q47868857,Q47868857,1894,1964,True,,fuzzy 0.917
 29985,Caroline Helena Armington,1875.0,1939.0,wd:Q5044963,Q5044963,1875,1939,True,True,strong
 299898,Ilka Gedő,1921.0,1985.0,wd:Q546182,Q546182,1921,1985,True,True,strong
 29993,John Taylor Arms,1887.0,1953.0,wd:Q6260399,Q6260399,1887,1953,True,True,strong
 30005,Samuel Arlent-Edwards,1862.0,1938.0,wd:Q29051321,Q29051321,1861; 1862,1938,True,True,strong
+3002,Otto H. Bacher,1856.0,1909.0,wd:Q18511902,Q18511902,1856,1909,True,,fuzzy 0.867
 30020,William Auerbach-Levy,1889.0,1964.0,wd:Q8004676,Q8004676,1889,1964,True,True,strong
 300241,Louis Nicolas van Blarenberghe,1716.0,1794.0,wd:Q15967927,Q15967927,1716,1794,True,True,strong
 3005,George Bellows,1882.0,1925.0,wd:Q167132,Q167132,1882,1925,True,True,strong
@@ -1832,17 +1950,21 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30063,Warren B. Davis,1865.0,1928.0,wd:Q7970036,Q7970036,1865,1928,True,True,strong
 30066,Alfred Dawson,,,met:alfred dawson|1843|1940,,1843,1940,,,weak
 300663,Maw & Co.,1850.0,1969.0,met:maw and co|1850|1950,,1850,1950,True,False,conflict
+30069,Maurits Frederik Hendrik De Haas,1832.0,1895.0,met:mauritz frederik hendrick de haas|1832|1895,,1832,1895,True,,fuzzy 0.954
+30069,Maurits Frederik Hendrik De Haas,1832.0,1895.0,met:mauritz frederik hendrik de haas|1832|1895,,1832,1895,True,,fuzzy 0.969
 300711,Battista Franco,1510.0,1561.0,wd:Q976786,Q976786,1510,1561,True,True,strong
 30075,E. Hubert Deines,1894.0,1967.0,met:e hubert deines|1894|1967,,1894,1967,True,True,strong
 30081,Frederick Dielman,1847.0,1935.0,wd:Q5497657,Q5497657,1847,1935,True,True,strong
 3011,Albert Bierstadt,1830.0,1902.0,wd:Q77132,Q77132,1830,1902,True,True,strong
 301213,Henry Dixon,1820.0,1893.0,wd:Q15446294,Q15446294,1820,1893,True,True,strong
+3014,Ralph A. Blakelock,1847.0,1919.0,wd:Q1353482,Q1353482,1847,1919,True,,fuzzy 0.872
 30162,Zhou Wenju,,,wd:Q835924,Q835924,917; 940,975,,,weak
 3017,Peter Blume,1906.0,1992.0,wd:Q2990693,Q2990693,1906,1992,True,True,strong
 301749,Domenico Maria Canuti,1625.0,1684.0,wd:Q1433238,Q1433238,1625,1684,True,True,strong
 30184,E. Weyhe,,,met:e weyhe|1916|,,1916,,,,weak
 301898,Sylvia Sleigh,1911.0,2010.0,wd:Q289342,Q289342,1916,2010,False,True,conflict
 30213,William McGregor Paxton,1869.0,1941.0,wd:Q2052021,Q2052021,1869,1941,True,True,strong
+30216,Reynold Weidenaar,1915.0,1985.0,met:reynold henry weidenaar|1915|1985,,1915,1985,True,,fuzzy 0.85
 302193,Pieter Cornelisz van Slingelandt,1640.0,1691.0,wd:Q420237,Q420237,1640,1691,True,True,strong
 30222,Louis Conrad Rosenberg,1890.0,1983.0,met:louis conrad rosenberg|1890|1983,,1890,1983,True,True,strong
 30234,John Beerman,1958.0,,wd:Q21994095,Q21994095,1958,,True,,strong
@@ -1884,6 +2006,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30577,Nura Woodson Ulreich,1899.0,1950.0,wd:Q25323641,Q25323641,1899,1950,True,True,strong
 30580,Dorothea Tanning,1910.0,2012.0,wd:Q234324,Q234324,1910,2012,True,True,strong
 30586,Wayne Thiebaud,1920.0,2021.0,wd:Q698275,Q698275,1920,2021,True,True,strong
+30589,Walesse Ting,1929.0,2010.0,wd:Q2095915,Q2095915,1929,2010,True,,fuzzy 0.917
 30592,Walter Tittle,1883.0,1966.0,met:walter tittle|1883|1966,,1883,1966,True,True,strong
 30595,George Tooker,1920.0,2011.0,wd:Q938221,Q938221,1920,2011,True,True,strong
 306195,Wingate Studio,,,met:wingate studio||,,,,,,weak
@@ -1896,6 +2019,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30664,Lauren Ford,1891.0,1973.0,met:lauren ford|1891|1973,,1891,1973,True,True,strong
 30676,Sam Francis,1923.0,1994.0,wd:Q526470,Q526470,1923,1994,True,True,strong
 3068,Jean Charlot,1898.0,1979.0,wd:Q432546,Q432546,1898,1979,True,True,strong
+306823,Jeffrey Whetstone,1968.0,,met:jeff whetstone|1968|,,1968,,True,,fuzzy 0.903
 306947,Christophe Huet,1700.0,1759.0,wd:Q2966287,Q2966287,1700,1759,True,True,strong
 306949,Sigmond Freudeberg,1745.0,1801.0,wd:Q2284963,Q2284963,1745,1801,True,True,strong
 306951,Jacques-Antoine-Marie Lemoine,1751.0,1824.0,wd:Q3157864,Q3157864,1751,1824,True,True,strong
@@ -1910,6 +2034,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30730,Sears Gallagher,1869.0,1955.0,wd:Q18206992,Q18206992,1869,1955,True,True,strong
 3074,Lovis Corinth,1858.0,1925.0,wd:Q157610,Q157610,1858,1925,True,True,strong
 30742,Ignaz Marcel Gaugengigl,1855.0,1932.0,wd:Q1500210,Q1500210,1855,1932,True,True,strong
+307577,Rong Rong,1968.0,,met:rongrong|1968|,,1968,,True,,fuzzy 0.941
 30760,Gerald Kenneth Geerlings,1897.0,1998.0,wd:Q52156916,Q52156916,1897,1998,True,True,strong
 3077,John Rogers Cox,1915.0,1990.0,wd:Q3809580,Q3809580,1915,1990,True,True,strong
 30770,Thomas Gentille,1936.0,,wd:Q100157076,Q100157076,1936,2026,True,,weak
@@ -1918,6 +2043,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30827,Larry Fink,1941.0,2023.0,wd:Q6490307,Q6490307,1941,2023,True,True,strong
 30834,Magdalena Abakanowicz,1930.0,,wd:Q158080,Q158080,1930,2017,True,,weak
 30841,Benedetto Bordone,,,wd:Q2041910,Q2041910,1450; 1455,1488; 1530,,,weak
+308570,Paul Remmey,1903.0,1957.0,met:paul b remmey|1903|1957,,1903,1957,True,,fuzzy 0.917
 30864,Totoya Hokkei,1780.0,1850.0,wd:Q52154484,Q52154484,1780,1850,True,True,strong
 308674,Shark's Ink,,,met:shark s ink|2000|2050,,2000,2050,,,weak
 30873,Utagawa Toyokuni II,1777.0,1835.0,wd:Q3074993,Q3074993,1777,1835,True,True,strong
@@ -1927,6 +2053,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 30930,Elias Mandel Grossman,1898.0,1947.0,met:elias mandel grossman|1898|1947,,1898,1947,True,True,strong
 30937,Seymour Joseph Guy,1824.0,1910.0,wd:Q16648954,Q16648954,1824,1910,True,True,strong
 30940,Letterio Calapai,1902.0,1993.0,wd:Q6533645,Q6533645,1902,1993,True,True,strong
+30947,Will Carqueville,1871.0,1946.0,wd:Q15607287,Q15607287,1871,1946,True,,fuzzy 0.914
 3095,Marion Greenwood,1909.0,1970.0,wd:Q1899160,Q1899160,1909,1970,True,True,strong
 30958,Edmond Casarella,1920.0,1996.0,wd:Q5338848,Q5338848,1920,1996,True,True,strong
 30974,Frederick Catherwood,1799.0,1854.0,wd:Q33567,Q33567,1799,1854,True,True,strong
@@ -1951,6 +2078,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3110,Childe Hassam,1859.0,1935.0,wd:Q737635,Q737635,1859,1935,True,True,strong
 31109,Fitz Henry Lane,1804.0,1865.0,wd:Q462404,Q462404,1804,1865,True,True,strong
 31114,Wen Zhengming,1470.0,1559.0,wd:Q306673,Q306673,1470,1559,True,True,strong
+3113,Charles W. Hawthorne,1872.0,1930.0,wd:Q2153269,Q2153269,1872,1930,True,,fuzzy 0.864
 31132,Yu Yuan,,,met:yu yuan|1874|1922,,1874,1922,,,weak
 31137,Wang Shishen,1686.0,1759.0,wd:Q3206010,Q3206010,1686,1759,True,True,strong
 31140,Min Zhen,1730.0,1788.0,met:min zhen|1730|1788,,1730,1788,True,True,strong
@@ -1966,10 +2094,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 311933,Trevor Paglen,1974.0,,wd:Q7839361,Q7839361,1974,,True,,strong
 31202,Zhang Ruoai,1713.0,1746.0,met:zhang ruoai||,,,,,,weak
 31207,Yun Shouping,1633.0,1690.0,wd:Q1329823,Q1329823,1633,1690,True,True,strong
+312171,"Jan van der Straet, called Johannes Stradanus",1523.0,1605.0,wd:Q143595,Q143595,1523,1605,True,,fuzzy 0.886
 3122,Charles Harold Davis,1856.0,1933.0,wd:Q5078781,Q5078781,1856,1933,True,True,strong
 31221,Kuncan,1612.0,1678.0,wd:Q3200407,Q3200407,1612,1673,True,False,conflict
 31238,Edward Landon,1911.0,1984.0,wd:Q52157235,Q52157235,1911,1984,True,True,strong
 31241,David Lang,,,met:david lang|1850|1956,,1850,1956,,,weak
+31244,Julius J. Lankes,1884.0,1960.0,wd:Q6106096,Q6106096,1884,1960,True,,fuzzy 0.909
 312463,Wilhelm Pleydenwurff,1450.0,1494.0,wd:Q1482425,Q1482425,1460,1494,False,True,conflict
 3125,Elliott Daingerfield,1859.0,1932.0,wd:Q5365475,Q5365475,1859,1932,True,True,strong
 31260,Mauricio Lasansky,1914.0,2012.0,wd:Q6793620,Q6793620,1914,2012,True,True,strong
@@ -1987,8 +2117,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 31371,Fa Ruozhen,1613.0,1696.0,wd:Q11143681,Q11143681,1613,1696,True,True,strong
 31374,Dai Xi,1801.0,1860.0,wd:Q5209048,Q5209048,1801,1860,True,True,strong
 31384,Zhang Feng,,,wd:Q3575352,Q3575352,1618; 1650,1662,,,weak
-31397,Li Shan,1686.0,1762.0,met:li shan|1667|1733,,1667,1733,False,False,conflict
 31397,Li Shan,1686.0,1762.0,wd:Q697720,Q697720,1686,1756; 1762,True,True,strong
+31397,Li Shan,1686.0,1762.0,met:li shan|1667|1733,,1667,1733,False,False,conflict
 313974,Khubiram Gopilal,1891.0,1970.0,met:khubiram gopilal|1891|1970,,1891,1970,True,True,strong
 3140,Lyonel Feininger,1871.0,1956.0,wd:Q158255,Q158255,1871,1956,True,True,strong
 314159,René Bertholo,1935.0,2005.0,wd:Q10359463,Q10359463,1935,2005,True,True,strong
@@ -2051,9 +2181,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 31755,Carl Schmidt,1889.0,1989.0,wd:Q34986153,Q34986153,1872; 1875,1956; 1959,False,False,conflict
 317892,Two Palms Press,,,met:two palms press||,,,,,,weak
 3179,John Marin,1870.0,1953.0,wd:Q666171,Q666171,1870,1953,True,True,strong
+31798,Stephen Alonso Schoff,1818.0,1905.0,wd:Q7608580,Q7608580,1818,1904,True,,fuzzy 0.952
 31804,Ben Schonzeit,1942.0,,met:ben schonzeit||,,,,,,weak
 31818,Anton Schutz,1894.0,1977.0,met:anton schutz|1894|1977,,1894,1977,True,True,strong
 3182,Homer Dodge Martin,1836.0,1897.0,wd:Q3139663,Q3139663,1836,1897,True,True,strong
+31855,Alan J. Shields,1944.0,2005.0,wd:Q2636828,Q2636828,1944,2005,True,,fuzzy 0.923
 318584,Eleanor Antin,1935.0,,wd:Q1325708,Q1325708,1935,,True,,strong
 3187,Roberto Matta,1911.0,2002.0,wd:Q450236,Q450236,1911,2002,True,True,strong
 319,Alvin Langdon Coburn,1882.0,1966.0,wd:Q449156,Q449156,1882,1966,True,True,strong
@@ -2071,9 +2203,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 320644,Samuel Amsler,1791.0,1849.0,wd:Q479474,Q479474,1791,1849,True,True,strong
 320649,Carl Barth,1787.0,1853.0,met:carl barth|1787|1853,,1787,1853,True,True,strong
 3207,Thomas Moran,1837.0,1926.0,wd:Q983441,Q983441,1837,1926,True,True,strong
+32072,John Bradley Storrs,1885.0,1956.0,wd:Q3110301,Q3110301,1885,1956,True,,fuzzy 0.864
 32075,Dwight Case Sturges,1874.0,1940.0,met:dwight case sturges|1874|1940,,1874,1940,True,True,strong
 32102,Andre Racz,1916.0,1994.0,met:andre racz|1916|1994,,1916,1994,True,True,strong
 32109,Charles Frederick Ramus,1902.0,1979.0,met:charles frederick ramus|1902|1979,,1902,1979,True,True,strong
+32126,William George Reindel,1871.0,1948.0,met:wilhelm georg reindel|1871|1948,,1871,1948,True,,fuzzy 0.884
 32129,Grant Tyson Reynard,1887.0,1968.0,wd:Q52156593,Q52156593,1887,1968,True,True,strong
 32145,Alexander Hay Ritchie,1822.0,1895.0,wd:Q2833128,Q2833128,1822,1895,True,True,strong
 32148,Larry Rivers,1923.0,2002.0,wd:Q664291,Q664291,1923,2002,True,True,strong
@@ -2098,10 +2232,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 32349,Charles Laborde,1886.0,1941.0,met:charles laborde|1886|1941,,1886,1941,True,True,strong
 323633,Anderson & Low,1990.0,,met:anderson and low|1990|,,1990,,True,,strong
 323685,Jean Mohr,1925.0,2018.0,wd:Q6171213,Q6171213,1925,2018,True,True,strong
-323695,John Phillips,1914.0,1996.0,met:john phillips|1914|1996,,1914,1996,True,True,strong
-323695,John Phillips,1914.0,1996.0,met:john phillips|1953|,,1953,,False,,conflict
 323695,John Phillips,1914.0,1996.0,met:john phillips|1770|1823,,1770,1823,False,False,conflict
 323695,John Phillips,1914.0,1996.0,met:john phillips|1825|1831,,1825,1831,False,False,conflict
+323695,John Phillips,1914.0,1996.0,met:john phillips|1914|1996,,1914,1996,True,True,strong
+323695,John Phillips,1914.0,1996.0,met:john phillips|1953|,,1953,,False,,conflict
 3237,John F. Peto,1854.0,1907.0,wd:Q978526,Q978526,1854,1907,True,True,strong
 323733,Burk Uzzle,1938.0,,wd:Q1016334,Q1016334,1938,,True,,strong
 323757,Eddie Adams,1933.0,2004.0,wd:Q496027,Q496027,1933,2004,True,True,strong
@@ -2109,6 +2243,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 32378,F. Schumacher and Co.,,,wd:Q16992927,Q16992927,1889,,,,weak
 32381,Marcel Vertès,1895.0,1961.0,wd:Q521154,Q521154,1895,1961,True,True,strong
 32385,Dan Cooper,1901.0,1965.0,met:dan cooper|1901|1965,,1901,1965,True,True,strong
+3240,William L. Picknell,1854.0,1897.0,wd:Q8014260,Q8014260,1853,1897,True,,fuzzy 0.923
 3243,Hobson Pittman,1899.0,1972.0,wd:Q20877874,Q20877874,1899,1972,True,True,strong
 32439,Ralph Rosenborg,1913.0,1992.0,wd:Q20903094,Q20903094,1913,1992,True,True,strong
 32449,Albert Rosenthal,1863.0,1939.0,wd:Q19594595,Q19594595,1863,1939,True,True,strong
@@ -2142,6 +2277,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 32729,George Taylor Plowman,1869.0,1932.0,met:george taylor plowman|1869|1932,,1869,1932,True,True,strong
 3273,Karl Schmidt-Rottluff,1884.0,1976.0,wd:Q161143,Q161143,1884,1976,True,True,strong
 32756,Torii Kiyonobu I,1664.0,1729.0,wd:Q3179022,Q3179022,1664,1729,True,True,strong
+3276,Charles Hasslewood Shannon,1863.0,1937.0,wd:Q5078832,Q5078832,1863,1937,True,,fuzzy 0.98
 32765,Torii Kiyonobu II,1706.0,1763.0,wd:Q2444100,Q2444100,1702,1752,False,False,conflict
 32768,Utagawa Kunimasa,1773.0,1810.0,wd:Q3136181,Q3136181,1773,1810,True,True,strong
 32771,Okumura Masanobu,1686.0,1764.0,wd:Q3350120,Q3350120,1686,1764,True,True,strong
@@ -2169,12 +2305,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 32931,Misch Kohn,1916.0,2003.0,wd:Q24700906,Q24700906,1916,2002,True,True,strong
 329311,Pieter de Grebber,1590.0,1663.0,wd:Q512817,Q512817,1600,1652,False,False,conflict
 329321,Jan van Kessel,1641.0,1680.0,wd:Q515553,Q515553,1626,1679,False,True,conflict
+329325,Nicolaus Knupfer,1603.0,1655.0,wd:Q936917,Q936917,1603,1655,True,,fuzzy 0.938
 329336,Willem van Mieris,1662.0,1747.0,wd:Q1348950,Q1348950,1662,1747,True,True,strong
 329342,Cornelis van Poelenburch,1594.0,1667.0,wd:Q247183,Q247183,1594,1667,True,True,strong
 329344,Cornelis Saftleven,1607.0,1681.0,wd:Q130039,Q130039,1607,1681,True,True,strong
 3294,Eugene Speicher,1883.0,1962.0,wd:Q15503771,Q15503771,1883,1962,True,True,strong
 32947,Leonard J. Koscianski,1952.0,,wd:Q22712804,Q22712804,1952,,True,,strong
 32950,Gustav Kruell,1843.0,1907.0,wd:Q16031454,Q16031454,1843,1907,True,True,strong
+32957,Alexander Zerdin Kruse,1890.0,1972.0,wd:Q77577084,Q77577084,1888,1972,True,,fuzzy 0.978
 32960,Nicholas Krushenick,1929.0,1999.0,wd:Q1984917,Q1984917,1929,1999,True,True,strong
 3297,Florine Stettheimer,1871.0,1944.0,wd:Q5461886,Q5461886,1871,1944,True,True,strong
 32985,Herman Armour Webster,1878.0,1970.0,wd:Q18133192,Q18133192,1878,1970,True,True,strong
@@ -2200,6 +2338,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 33162,Charles Herbert Woodbury,1864.0,1940.0,wd:Q5079004,Q5079004,1864,1940,True,True,strong
 33172,Samuel Johnson Woolf,1880.0,1948.0,wd:Q30014786,Q30014786,1880,1948,True,True,strong
 3318,Jacques Villon,1875.0,1963.0,wd:Q452254,Q452254,1875,1963,True,True,strong
+33186,R. Stephens Wright,1903.0,1991.0,met:redmond stephens wright|1903|1991,,1903,1991,True,,fuzzy 0.85
 3321,Max Weber,1881.0,1961.0,wd:Q535334,Q535334,1881,1961,True,True,strong
 33221,Frederick Garrison Hall,1879.0,1946.0,met:frederick garrison hall|1879|1946,,1879,1946,True,True,strong
 33237,Hananiah Harari,1912.0,2000.0,wd:Q5646912,Q5646912,1912,2000,True,True,strong
@@ -2210,6 +2349,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 33301,Stefan Hirsch,1899.0,1964.0,wd:Q21898072,Q21898072,1899,1964,True,True,strong
 33304,Morris Henry Hobbs,1892.0,1967.0,met:morris henry hobbs|1892|1967,,1892,1967,True,True,strong
 3333,Alexander H. Wyant,1836.0,1892.0,wd:Q2833132,Q2833132,1836,1892,True,True,strong
+33343,Victoria Ebbels Hutson Huntley,1900.0,1971.0,wd:Q7926791,Q7926791,1900,1971,True,,fuzzy 0.868
 33346,Nathaniel Hurd,1730.0,1778.0,wd:Q6969688,Q6969688,1729,1777,True,True,strong
 33353,Edward Timothy Hurley,1869.0,1950.0,wd:Q38027294,Q38027294,1869,1950,True,True,strong
 33373,Pierre Josse Perrot,,,wd:Q28017591,Q28017591,1678; 1724,1735; 1750,,,weak
@@ -2242,6 +2382,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3366,Milton Avery,1885.0,1965.0,wd:Q2714574,Q2714574,1885,1965,True,True,strong
 33670,Ferdinand Burgdorff,1881.0,1975.0,wd:Q52150685,Q52150685,1881,1975,True,True,strong
 33677,George Elbert Burr,1859.0,1939.0,met:george elbert burr|1859|1939,,1859,1939,True,True,strong
+33687,S. Chatwood Burton,1881.0,1947.0,wd:Q105716744,Q105716744,1881,1947,True,,fuzzy 0.872
 3369,Francis Bacon,1909.0,1992.0,met:francis bacon|1561|1626,,1561,1626,False,False,conflict
 3369,Francis Bacon,1909.0,1992.0,wd:Q154340,Q154340,1909,1992,True,True,strong
 337,Imogen Cunningham,1883.0,1976.0,wd:Q238678,Q238678,1883,1976,True,True,strong
@@ -2265,6 +2406,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 33889,Jake Berthot,1939.0,,wd:Q20887173,Q20887173,1939,2014,True,,weak
 33899,Paul Dougherty,1877.0,1947.0,wd:Q1008673,Q1008673,1877,1947,True,True,strong
 33902,Friedel Dzubas,1915.0,1994.0,wd:Q3087674,Q3087674,1915,1994,True,True,strong
+33908,William Fowler Hopson,1849.0,1935.0,met:william f hopson|1849|1935,,1849,1935,True,,fuzzy 0.865
 33911,Ron Janowich,1948.0,,wd:Q21995295,Q21995295,1948,,True,,strong
 3393,Julius Bissier,1893.0,1965.0,wd:Q872641,Q872641,1893,1965,True,True,strong
 33933,David Reed,,,wd:Q1176289,Q1176289,1946,,,,weak
@@ -2333,6 +2475,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 34709,Christophe Veyrier,1637.0,1689.0,wd:Q1444041,Q1444041,1637,1689,True,True,strong
 3473,John Heliker,1909.0,2000.0,wd:Q20856734,Q20856734,1909,2000,True,True,strong
 34735,Charles Angrand,1854.0,1926.0,wd:Q1063574,Q1063574,1854,1926,True,True,strong
+34752,Utagawa Toyokuni,1769.0,1825.0,wd:Q950316,Q950316,1769,1825,True,,fuzzy 0.941
 34755,Kaigetsudō Ando,1671.0,1743.0,wd:Q3191947,Q3191947,1650; 1671,1743; 1800,True,True,strong
 3476,Hans Hofmann,1880.0,1966.0,wd:Q215461,Q215461,1880,1966,True,True,strong
 347610,Jean Clouet,1485.0,1540.0,wd:Q378800,Q378800,1480; 1516,1541,False,True,conflict
@@ -2346,11 +2489,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 34885,Louis Marcoussis,1883.0,1941.0,wd:Q1346343,Q1346343,1878; 1883,1941,True,True,strong
 34911,Kondō Yūzō,1902.0,1985.0,met:kondo yuzo|1902|1985,,1902,1985,True,True,strong
 34935,Yagi Akira,1955.0,,met:yagi akira|1955|,,1955,,True,,strong
+3494,Hugh M. Kepets,1946.0,,met:hugh kepets|1946|,,1946,,True,,fuzzy 0.917
 34942,Kohyama Yasuhisa,1936.0,,met:kohyama yasuhisa|1936|,,1936,,True,,strong
 34945,Koike Shōko,1943.0,,met:koike shoko|1943|,,1943,,True,,strong
 34987,Kawase Shinobu,1950.0,,wd:Q99479324,Q99479324,1950,,True,,strong
 34994,Shimaoka Tatsuzō,1919.0,2007.0,wd:Q7688379,Q7688379,1919,2007,True,True,strong
 34997,Tsujimura Shirō,1947.0,,wd:Q43137187,Q43137187,1947,,True,,strong
+35,Felice A. Beato,1832.0,1909.0,wd:Q318352,Q318352,1832,1909,True,,fuzzy 0.923
 35013,Kitaōji Rosanjin,1883.0,1959.0,wd:Q7367324,Q7367324,1883,1959,True,True,strong
 3505,Franz Kline,1910.0,1962.0,wd:Q374492,Q374492,1910,1962,True,True,strong
 35064,Newcomb Pottery,1895.0,1940.0,wd:Q7017622,Q7017622,1894,1940,True,True,strong
@@ -2402,6 +2547,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 35505,Kitao Masayoshi,1761.0,1824.0,wd:Q3197564,Q3197564,1764,1824,False,True,conflict
 35523,Kusumi Morikage,,,wd:Q3200664,Q3200664,1610; 1620,1690; 1700,,,weak
 35530,Kita Genki,,,wd:Q3197549,Q3197549,1664,1698,,,weak
+35537,Rai Sanyō,1780.0,1832.0,met:rai san yo|1780|1832,,1780,1832,True,,fuzzy 0.947
 35540,Nukina Kaioku,1778.0,1863.0,wd:Q6564123,Q6564123,1778,1863,True,True,strong
 35543,Okada Hankō,1782.0,1845.0,wd:Q1394396,Q1394396,1782,1846,True,True,strong
 35546,Totoki Baigai,1749.0,1804.0,wd:Q6563486,Q6563486,1749,1804,True,True,strong
@@ -2459,6 +2605,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 36028,Koshiro Onchi,1891.0,1955.0,wd:Q2038322,Q2038322,1891,1955,True,True,strong
 3603,Joseph Raffael,1933.0,2021.0,wd:Q2390275,Q2390275,1933,2021,True,True,strong
 3606,Robert Rauschenberg,1925.0,2008.0,wd:Q164358,Q164358,1925,2008,True,True,strong
+36062,Sekine Yoshio,1922.0,1989.0,met:yoshio sekine|1922|1989,,1922,1989,True,,fuzzy 1.0
 360797,Enoch Wood,1759.0,1840.0,wd:Q52149383,Q52149383,1759,1840; 1846,True,True,strong
 3609,Milton Resnick,1917.0,2004.0,wd:Q3858097,Q3858097,1917,2004,True,True,strong
 36091,Yoshitoshi Mori,,,wd:Q8056314,Q8056314,1898,1992,,,weak
@@ -2477,6 +2624,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 36260,Zhang Xiong,1803.0,1886.0,wd:Q18511634,Q18511634,1803,1886,True,True,strong
 3627,Mark Rothko,1903.0,1970.0,wd:Q160149,Q160149,1903,1970,True,True,strong
 36270,Zacharias Dolendo,1561.0,1604.0,wd:Q8063912,Q8063912,1561,1604,True,True,strong
+36303,Hendrik Goudt,1583.0,1648.0,wd:Q2101519,Q2101519,1580,1648,True,,fuzzy 0.963
 36306,Jacob Gole,1660.0,1737.0,wd:Q23060025,Q23060025,1660; 1665,1724; 1737,True,True,strong
 3631,Kay Sage,1898.0,1963.0,wd:Q444567,Q444567,1898,1963,True,True,strong
 3634,David Alfaro Siqueiros,1896.0,1974.0,wd:Q315647,Q315647,1896,1974,True,True,strong
@@ -2490,7 +2638,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3652,Kumi Sugai,1919.0,1996.0,wd:Q321715,Q321715,1919,1996,True,True,strong
 3658,Mark Tobey,1890.0,1976.0,wd:Q261562,Q261562,1890,1976,True,True,strong
 36639,Albert Sands Southworth,1811.0,1894.0,wd:Q2547380,Q2547380,1811,1894,True,True,strong
+3664,Martha S. Baker,1871.0,1911.0,wd:Q21995239,Q21995239,1871,1911,True,,fuzzy 0.875
 36642,Josiah Johnson Hawes,1808.0,1901.0,wd:Q1568757,Q1568757,1808,1901,True,True,strong
+36645,Dr. John Murray,1809.0,1898.0,met:john murray|1809|1898,,1809,1898,True,,fuzzy 0.88
 36648,Paul Wolff,1887.0,1951.0,wd:Q2063196,Q2063196,1887,1951,True,True,strong
 36651,Yōgetsu,,,met:yogetsu|1467|1499,,1467,1499,,,weak
 36651,Yōgetsu,,,wd:Q22669241,Q22669241,1521,1530,,,weak
@@ -2512,11 +2662,14 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 36891,John Tinkey,1940.0,1901.0,met:john tinkey|1871|1901,,1871,1901,False,True,conflict
 36894,John Sartain,,,wd:Q3182429,Q3182429,1808,1897,,,weak
 36904,Giuseppe Cades,1750.0,1799.0,wd:Q326017,Q326017,1750,1799,True,True,strong
+3691,John I Smart,1741.0,1811.0,wd:Q6258207,Q6258207,1741,1811,True,,fuzzy 0.909
 3694,Anson Dickinson,1779.0,1852.0,wd:Q4770718,Q4770718,1779,1852,True,True,strong
 36967,Akiko Kotani,1941.0,,wd:Q85625454,Q85625454,1940,,True,,strong
 3697,Christian Friedrich Zincke,1683.0,1767.0,wd:Q1028749,Q1028749,1683,1767,True,True,strong
+369784,Rosamond Purcell,1942.0,,wd:Q55219295,Q55219295,1942,,True,,fuzzy 0.941
 369887,Simone Leigh,1967.0,,wd:Q16200002,Q16200002,1967,,True,,strong
 3700,Richard Cosway,1742.0,1821.0,wd:Q2539929,Q2539929,1742,1821,True,True,strong
+37016,J. H. Bufford,1810.0,1870.0,wd:Q6238757,Q6238757,1810,1870,True,,fuzzy 0.88
 37019,Haskell & Allen,,,met:haskell and allen|1873|1878,,1873,1878,,,weak
 37025,Françoise Gilot,1921.0,2023.0,wd:Q540665,Q540665,1921,2023,True,True,strong
 370294,Pendleton's Lithography,,,wd:Q7162455,Q7162455,1825,1836,,,weak
@@ -2541,9 +2694,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3727,Jean-Urbain Guérin,1760.0,1836.0,wd:Q3170062,Q3170062,1761,1836,True,True,strong
 373112,Dorothy Marshall Hornblower,1886.0,1968.0,met:dorothy marshall hornblower|1886|1968,,1886,1968,True,True,strong
 3733,Horace Hone,1756.0,1825.0,wd:Q18671476,Q18671476,1749; 1754,1825,True,True,strong
+373368,José Sanchez,,,met:jose sanchez|1945|1985,,1945,1985,,,weak
 373368,José Sanchez,,,met:jose sanchez|1686|1695,,1686,1695,,,weak
 373368,José Sanchez,,,met:jose sanchez|1895|1910,,1895,1910,,,weak
-373368,José Sanchez,,,met:jose sanchez|1945|1985,,1945,1985,,,weak
 37345,Erich Mallina,1873.0,1954.0,wd:Q21994067,Q21994067,1873,1954,True,True,strong
 3736,Jean-Antoine Laurent,1763.0,1832.0,wd:Q3163712,Q3163712,1763,1832,True,True,strong
 3739,Nathaniel Rogers,1788.0,1844.0,wd:Q20823779,Q20823779,1788,1844,True,True,strong
@@ -2572,6 +2725,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3763,Marie Gabrielle Capet,1761.0,1818.0,wd:Q453187,Q453187,1761,1818,True,True,strong
 37698,Wu Rangzhi,1799.0,1870.0,wd:Q3570140,Q3570140,1799,1870,True,True,strong
 37701,Kawase Hasui,1883.0,1957.0,wd:Q344166,Q344166,1883,1957,True,True,strong
+3774,Anne-Marie Fragonard,1745.0,1823.0,wd:Q8309899,Q8309899,1745,1823,True,,fuzzy 1.0
 37741,Michel-Martin Drölling,1786.0,1851.0,wd:Q2463574,Q2463574,1786,1851; 1882,True,True,strong
 37747,Pierre-Antoine Baudouin,1723.0,,wd:Q3276742,Q3276742,1723,1769,True,,weak
 377500,Telephos Painter,-515.0,-420.0,met:telephos painter||,,,,,,weak
@@ -2601,6 +2755,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 380364,Rose B. Simpson,1983.0,,wd:Q51120362,Q51120362,1983,,True,,strong
 380409,Daniel-Henry Kahnweiler,1884.0,1979.0,wd:Q67762,Q67762,1884,1979,True,True,strong
 380416,Wendy Red Star,1981.0,,wd:Q23416926,Q23416926,1981,,True,,strong
+380589,George Balthazar Probst,1732.0,1801.0,wd:Q18508223,Q18508223,1732,1801,True,,fuzzy 0.933
 380591,De Gouy,1670.0,1830.0,met:de gouy||,,,,,,weak
 380747,Richard Brookshaw,1736.0,1810.0,met:richard brookshaw|1736|1809,,1736,1809,True,True,strong
 380815,Crevel Frères,,,met:crevel freres||,,,,,,weak
@@ -2613,9 +2768,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 382,Constant Alexandre Famin,1827.0,1888.0,wd:Q2994839,Q2994839,1827,1888,True,True,strong
 3822,Howard Ben Tré,1949.0,,wd:Q5919103,Q5919103,1949,2020,True,,weak
 38249,Paul Sample,1896.0,1974.0,wd:Q7153423,Q7153423,1896,1974,True,True,strong
-38301,Angelo de Rossi,,,wd:Q4762984,Q4762984,1671,1715,,,weak
 38301,Angelo de Rossi,,,met:angelo de rossi|1500|1600,,1500,1600,,,weak
+38301,Angelo de Rossi,,,wd:Q4762984,Q4762984,1671,1715,,,weak
 3831,Lee Bontecou,1931.0,2022.0,wd:Q276372,Q276372,1931,2022,True,True,strong
+38323,Jean-Baptist Frénet,1814.0,1889.0,wd:Q3164095,Q3164095,1814,1889,True,,fuzzy 0.974
 38382,Arnold Rönnebeck,1885.0,1947.0,wd:Q4795226,Q4795226,1885,1947,True,True,strong
 3840,Reg Butler,1913.0,1981.0,wd:Q570353,Q570353,1913,1981,True,True,strong
 38400,Eugène Delâtre,1864.0,1938.0,wd:Q3059817,Q3059817,1864,1938,True,True,strong
@@ -2642,6 +2798,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 386016,Fontana Family,,,met:fontana family|1548|1585,,1548,1585,,,weak
 386323,William Pryor Floyd,1834.0,1900.0,met:william pryor floyd|1830|1905,,1830,1905,False,False,conflict
 38646,Beatrice Riese,,,wd:Q27979251,Q27979251,1904; 1917,2004,,,weak
+38659,Léonard Missone,1870.0,1943.0,wd:Q1879485,Q1879485,1870,1943,True,,fuzzy 0.933
 3868,Christo,1935.0,2020.0,wd:Q14633979,Q14633979,1935,2020,True,True,strong
 38715,Viktor Schreckengost,1906.0,2008.0,wd:Q1628989,Q1628989,1906,2008,True,True,strong
 38718,Francesco Rosselli,1448.0,1513.0,met:francesco rosselli|1448|1527,,1448,1527,True,False,conflict
@@ -2652,9 +2809,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 38822,Étienne Aubry,1745.0,1781.0,wd:Q3592049,Q3592049,1745,1781,True,True,strong
 38827,Paul Baudry,1828.0,1886.0,wd:Q911575,Q911575,1828,1886,True,True,strong
 3883,Richard Hunt,1935.0,2023.0,wd:Q7326615,Q7326615,1935,2023,True,True,strong
+38830,Jean I Bérain,1640.0,1711.0,wd:Q1373528,Q1373528,1640,1711,True,,fuzzy 0.917
 38833,Jean Béraud,1849.0,1935.0,wd:Q461907,Q461907,1849,1935; 1936,True,True,strong
 38836,Jacques-François Blondel,1705.0,1744.0,wd:Q430136,Q430136,1705,1774,True,False,conflict
 38839,Jean Jacques de Boissieu,1736.0,1810.0,wd:Q976026,Q976026,1736,1810,True,True,strong
+38844,Louis Carmontelle,1717.0,1806.0,wd:Q982053,Q982053,1717,1806,True,,fuzzy 0.919
 38847,Pierre-Luc-Charles Cicéri,1782.0,1868.0,wd:Q3244250,Q3244250,1782,1868,True,True,strong
 38850,Antoine Coypel,1661.0,1722.0,wd:Q585926,Q585926,1661,1722,True,True,strong
 38859,François Gérard,1770.0,1837.0,wd:Q163543,Q163543,1770,1837,True,True,strong
@@ -2701,6 +2860,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 39451,Mike Smith,1951.0,,met:mike smith|1951|,,1951,,True,,strong
 39470,Thomas Wilfred,1889.0,1968.0,wd:Q7795122,Q7795122,1889,1968,True,True,strong
 394813,Painter of London E 55,,,met:painter of london e 55||,,,,,,weak
+394835,Lai Fong,1839.0,1890.0,wd:Q19361378,Q19361378,1839,1890,True,,fuzzy 0.941
 39488,Nicolas de Larmessin II,1638.0,1694.0,met:nicolas de larmessin ii|1645|1725,,1645,1725,False,False,conflict
 39492,Brita Molin,1919.0,2008.0,wd:Q4967856,Q4967856,1919,2008,True,True,strong
 3950,George Segal,1924.0,2000.0,wd:Q703624,Q703624,1924,2000,True,True,strong
@@ -2712,8 +2872,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 39585,Nan Goldin,1953.0,,wd:Q234279,Q234279,1953,,True,,strong
 39588,Jack Pierson,1960.0,,wd:Q2067124,Q2067124,1960,,True,,strong
 3959,David Smith,1906.0,1965.0,wd:Q726169,Q726169,1906,1965,True,True,strong
-39591,Robert Wilson,1941.0,2025.0,met:robert wilson|1800|1846,,1800,1846,False,False,conflict
 39591,Robert Wilson,1941.0,2025.0,wd:Q541526,Q541526,1941,2025,True,True,strong
+39591,Robert Wilson,1941.0,2025.0,met:robert wilson|1800|1846,,1800,1846,False,False,conflict
 39591,Robert Wilson,1941.0,2025.0,met:robert wilson|1884|1979,,1884,1979,False,False,conflict
 39597,Laurie Simmons,1949.0,,wd:Q3219659,Q3219659,1949,,True,,strong
 39603,Frank Moore,1953.0,2002.0,wd:Q3082219,Q3082219,1953,2002,True,True,strong
@@ -2736,6 +2896,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 3977,Jules Dalou,1838.0,1902.0,wd:Q551648,Q551648,1838,1902,True,True,strong
 3980,Dorothy Dehner,1901.0,1994.0,wd:Q2164544,Q2164544,1901,1994,True,True,strong
 3983,Herbert Ferber,1906.0,1991.0,wd:Q765387,Q765387,1906,1991,True,True,strong
+3989,Charles Burchfield,1893.0,1967.0,wd:Q3349279,Q3349279,1893,1967,True,,fuzzy 0.947
 39911,Chen Jiru,1558.0,1639.0,wd:Q1005462,Q1005462,1558,1635; 1639,True,True,strong
 3992,John William Casilear,1811.0,1893.0,wd:Q2700128,Q2700128,1811,1893,True,True,strong
 3995,Mary Cassatt,1844.0,1926.0,wd:Q173223,Q173223,1844,1926,True,True,strong
@@ -2746,6 +2907,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 4004,Gifford Beal,1879.0,1956.0,wd:Q5559916,Q5559916,1879,1956,True,True,strong
 40040,Dalziel Brothers,,,wd:Q3089420,Q3089420,1839,1893,,,weak
 40054,Giovanni Pietro da Birago,,,wd:Q1901175,Q1901175,1470; 1471,1513,,,weak
+40057,Nicolas-François Chifflart,1825.0,1901.0,wd:Q3084252,Q3084252,1825,1901,True,,fuzzy 1.0
 4007,Preston Dickinson,1891.0,1930.0,wd:Q3402687,Q3402687,1889,1930,True,True,strong
 4010,Charles Demuth,1883.0,1935.0,wd:Q380494,Q380494,1883,1935,True,True,strong
 401107,Giovanni Battista Nolli,1701.0,1756.0,wd:Q2525097,Q2525097,1701,1756,True,True,strong
@@ -2760,6 +2922,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 40169,Vilhelm Hammershøi,1864.0,1916.0,wd:Q380706,Q380706,1864,1916,True,True,strong
 40178,James Brooks,1906.0,1992.0,wd:Q472785,Q472785,1906,1992,True,True,strong
 40181,Eugène Rousseau,1827.0,1891.0,wd:Q3060157,Q3060157,1827,1890; 1891,True,True,strong
+4019,Sydney Goodman,1936.0,2013.0,wd:Q20873014,Q20873014,1936,2013,True,,fuzzy 0.929
+40207,Edward H. Potthast,1857.0,1927.0,wd:Q1252045,Q1252045,1857,1927,True,,fuzzy 0.895
 4022,Eric Fischl,1948.0,,wd:Q936534,Q936534,1948,,True,,strong
 4025,Adolph Gottlieb,1903.0,1974.0,wd:Q365388,Q365388,1903,1974,True,True,strong
 4028,Robert Henri,1865.0,1929.0,wd:Q724860,Q724860,1865,1929,True,True,strong
@@ -2780,6 +2944,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 4062,George Luks,1866.0,1933.0,wd:Q337733,Q337733,1866; 1867,1933,True,True,strong
 40624,Master of the Small Landscapes,,1561.0,wd:Q1918475,Q1918475,1500,1600,,False,conflict
 40624,Master of the Small Landscapes,,1561.0,met:copy after joos van liere master of the small landscapes|1570|1630,,1570,1630,,False,conflict
+40633,Pieter II Stevens,1567.0,1624.0,wd:Q3388025,Q3388025,1567,1624,True,,fuzzy 0.903
 40675,Nausicaa Painter,,,wd:Q1972000,Q1972000,-500,,,,weak
 4068,Jan Matulka,1890.0,1972.0,wd:Q6149475,Q6149475,1890,1972,True,True,strong
 40759,Pierre-Michel Alix,1762.0,1817.0,wd:Q2060281,Q2060281,1762,1817,True,True,strong
@@ -2805,6 +2970,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 41000,Michel Dorigny,1617.0,1665.0,wd:Q3309511,Q3309511,1616,1665,True,True,strong
 41019,Nicolas Antoine Taunay,1755.0,1830.0,wd:Q3339947,Q3339947,1755,1830,True,True,strong
 41025,Langlois,,,met:langlois||,,,,,,weak
+41028,Sebastian Conca,1680.0,1764.0,wd:Q774781,Q774781,1676,1764,True,,fuzzy 0.968
 4103,Chauncey Foster Ryder,1868.0,1949.0,wd:Q20891828,Q20891828,1868,1949,True,True,strong
 41031,Louis Charles Ruotte,1754.0,1806.0,met:louis charles ruotte|1761|1820,,1761,1820,False,False,conflict
 41037,Louis Aubert,,,met:louis aubert||,,,,,,weak
@@ -2816,6 +2982,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 41147,Marguerite Zorach,1887.0,1968.0,wd:Q6760826,Q6760826,1887,1968,True,True,strong
 4115,Abraham Walkowitz,1880.0,1965.0,wd:Q4669219,Q4669219,1878,1965,True,True,strong
 41154,Mildred McMillen,1884.0,1940.0,wd:Q19674647,Q19674647,1884,1940,True,True,strong
+41163,Albert de Belleroche,1864.0,1944.0,met:albert belleroche|1864|1944,,1864,1944,True,,fuzzy 0.919
 41171,Vincent D. Smith,1929.0,2003.0,wd:Q21293102,Q21293102,1929,2003,True,True,strong
 4121,Guy Pène du Bois,1884.0,1958.0,wd:Q5622550,Q5622550,1884,1958,True,True,strong
 41221,Rachel Whiteread,1963.0,,wd:Q454041,Q454041,1963,,True,,strong
@@ -2827,6 +2994,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 4133,Robert Howlett,1831.0,1858.0,wd:Q7345653,Q7345653,1831,1858,True,True,strong
 41348,Paolo Farinati,1522.0,1606.0,wd:Q367287,Q367287,1524,1606,True,True,strong
 41354,Remigio Cantagallina,1582.0,1656.0,wd:Q1089033,Q1089033,1582,1656,True,True,strong
+41357,Jean-Claude-Richard Saint-Non,1727.0,1791.0,wd:Q2305074,Q2305074,1727,1791,True,,fuzzy 0.951
 4136,Louis Lumière,1864.0,1948.0,wd:Q1962284,Q1962284,1864,1948,True,True,strong
 41360,Walter Dorwin Teague,1883.0,1961.0,wd:Q2447709,Q2447709,1883,1960,True,True,strong
 4139,Léon Gérard,,,wd:Q79459650,Q79459650,1817,1896,,,weak
@@ -2894,8 +3062,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 43674,Rosemarie Trockel,1952.0,,wd:Q65990,Q65990,1952,,True,,strong
 43697,Allan McCollum,1944.0,,wd:Q2837749,Q2837749,1944,,True,,strong
 43717,Cecilia Beaux,1855.0,1942.0,wd:Q466677,Q466677,1855,1942,True,True,strong
-437631,Hermann-Paul,1864.0,1940.0,wd:Q3134127,Q3134127,1864; 1874,1940,True,True,strong
 437631,Hermann-Paul,1864.0,1940.0,met:hermann paul||,,,,,,weak
+437631,Hermann-Paul,1864.0,1940.0,wd:Q3134127,Q3134127,1864; 1874,1940,True,True,strong
 437716,Domenico dalle Greche,1503.0,1603.0,wd:Q19569557,Q19569557,1543,1543; 1558,False,False,conflict
 437873,Hippolyte Petitjean,1854.0,1929.0,wd:Q539063,Q539063,1854,1929,True,True,strong
 438029,Dave Heath,1931.0,2016.0,wd:Q18422135,Q18422135,1931,2016,True,True,strong
@@ -2916,6 +3084,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 43918,Claire Van Vliet,1933.0,,met:claire van vliet|1933|,,1933,,True,,strong
 439257,Jennie C. Jones,1968.0,,met:jennie c jones|1968|,,1968,,True,,strong
 439260,Joan Snyder,1940.0,,wd:Q6205466,Q6205466,1940,,True,,strong
+439287,George Frederick Watts,1817.0,1904.0,wd:Q183245,Q183245,1817,1904,True,,fuzzy 0.977
 439342,Orazio Borgianni,1568.0,1616.0,wd:Q2265356,Q2265356,1574; 1578,1616,False,True,conflict
 439423,Platt D. Babbitt,1823.0,1879.0,wd:Q21068920,Q21068920,1822,1879,True,True,strong
 439433,Robert H. Vance,1825.0,1876.0,wd:Q41096345,Q41096345,1825,1876,True,True,strong
@@ -2949,6 +3118,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 44559,Étienne-Jules Marey,1830.0,1904.0,wd:Q289217,Q289217,1830,1904,True,True,strong
 44622,Abastenia St. Leger Eberle,1878.0,1942.0,wd:Q4663562,Q4663562,1878,1942,True,True,strong
 44643,Giorgio Sommer,1834.0,1914.0,wd:Q64212,Q64212,1834,1914,True,True,strong
+44732,Robert van Audenaerd,1663.0,1743.0,wd:Q4072372,Q4072372,1663,1743,True,,fuzzy 0.976
 44735,Carlo Maratti,1625.0,1713.0,wd:Q538998,Q538998,1625,1713,True,True,strong
 44738,Cecco Bravo,1607.0,1661.0,wd:Q2313382,Q2313382,1601,1661,False,True,conflict
 4474,Salvatore Pinto,1905.0,1966.0,wd:Q52157098,Q52157098,1905,1966,True,True,strong
@@ -2959,6 +3129,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 447979,Print Club of New York,,,met:print club of new york||,,,,,,weak
 448,Andreas Groll,1812.0,1872.0,met:andreas groll||,,,,,,weak
 448320,Toni Schneiders,1920.0,2006.0,wd:Q109691,Q109691,1920,2006,True,True,strong
+448403,Godefroy Engelman,1788.0,1839.0,wd:Q943172,Q943172,1788,1839,True,,fuzzy 0.971
 448945,Melvin Edwards,1937.0,2026.0,wd:Q3305305,Q3305305,1937,2026,True,True,strong
 448974,Tyler Mitchell,1995.0,,met:tyler mitchell|1995|,,1995,,True,,strong
 449075,Martin Rakotoarimanana,1969.0,,met:martin rakotoarimanana|1963|,,1963,,False,,conflict
@@ -2977,6 +3148,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 454,Ernst Halberstadt,1910.0,1987.0,met:ernst halberstadt|1910|1987,,1910,1987,True,True,strong
 45420,Alfred Maurer,1868.0,1932.0,wd:Q1387251,Q1387251,1868,1932,True,True,strong
 454573,Julien Antoine Peulot,1827.0,1927.0,met:julien antoine peulot|1827|,,1827,,True,,weak
+454599,August Clot,1858.0,1936.0,wd:Q2871130,Q2871130,1858,1936,True,,fuzzy 0.957
 454845,Fred Carlo,1911.0,1987.0,met:fred carlo|1911|1987,,1911,1987,True,True,strong
 455026,Winfred Rembert,1945.0,2021.0,met:winfred rembert|1945|2021,,1945,2021,True,True,strong
 455648,Adger Cowans,1936.0,,met:adger cowans|1936|,,1936,,True,,strong
@@ -2984,13 +3156,15 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 45685,Edward Francis Finden,1791.0,1857.0,wd:Q5342983,Q5342983,1791,1857,True,True,strong
 45688,William Finden,1787.0,1852.0,wd:Q8009038,Q8009038,1787,1852,True,True,strong
 45691,John Cousen,1804.0,1880.0,wd:Q6227331,Q6227331,1804,1880,True,True,strong
+45694,James-Baylie Allen,1803.0,1876.0,wd:Q6129509,Q6129509,1803,1876,True,,fuzzy 0.944
 45697,Thomas Higham,1796.0,1844.0,wd:Q18508682,Q18508682,1790; 1795,1844,True,True,strong
 457,Philippe Halsman,1906.0,1979.0,wd:Q704572,Q704572,1901; 1906,1979,True,True,strong
 45700,Henry Thomas Ryall,1811.0,1867.0,wd:Q5729161,Q5729161,1811,1867,True,True,strong
+45703,James Tilbitts Willmore,1800.0,1863.0,wd:Q6144273,Q6144273,1800,1863,True,,fuzzy 0.933
 45713,James Hopwood,1795.0,,met:james hopwood|1795|1899,,1795,1899,True,,weak
 45713,James Hopwood,1795.0,,wd:Q16239954,Q16239954,1750; 1752,1819,False,,conflict
-457161,Destouches,,,met:destouches|1800|1900,,1800,1900,,,weak
 457161,Destouches,,,met:destouches|1794|1794,,1794,1794,,,weak
+457161,Destouches,,,met:destouches|1800|1900,,1800,1900,,,weak
 457164,Arnaud de Vresse,,,wd:Q47518059,Q47518059,1814; 1856,1870; 1871,,,weak
 457179,Walter Frères,,,met:walter freres||,,,,,,weak
 45719,Samuel Fisher,,,met:samuel fisher|1806|1861,,1806,1861,,,weak
@@ -3002,8 +3176,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 457390,Athena Painter,-540.0,-445.0,wd:Q755187,Q755187,-600,-500,False,False,conflict
 457523,Carmen Herrera,1915.0,2022.0,wd:Q522662,Q522662,1915,2022,True,True,strong
 4579,Marcantonio Raimondi,1470.0,1534.0,wd:Q728375,Q728375,1475; 1480,1534,False,True,conflict
-4584,Raphael,1483.0,1520.0,met:raphael||,,,,,,weak
 4584,Raphael,1483.0,1520.0,wd:Q5597,Q5597,1483,1520,True,True,strong
+4584,Raphael,1483.0,1520.0,met:raphael||,,,,,,weak
 45854,Carl Bloch,1834.0,1890.0,wd:Q547055,Q547055,1834,1890,True,True,strong
 45863,Yasuhide Kobashi,1931.0,,wd:Q8049963,Q8049963,1931,2003,True,,weak
 4589,Agostino Veneziano,1490.0,1540.0,wd:Q2623716,Q2623716,1490,1536; 1540,True,True,strong
@@ -3024,19 +3198,23 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 4622,Adamo Scultori,1530.0,1585.0,wd:Q4680183,Q4680183,1530,1585; 1587,True,True,strong
 46275,Oliver H. Willard,1828.0,1875.0,wd:Q60474143,Q60474143,1775; 1828,1875,True,True,strong
 4629,Marco Dente,1486.0,1527.0,wd:Q712750,Q712750,1493; 1515,1527,False,True,conflict
+463,Paul B. Haviland,1880.0,1950.0,wd:Q2580510,Q2580510,1880,1950,True,,fuzzy 0.929
 4634,Francesco Salviati,1510.0,1563.0,wd:Q704594,Q704594,1510,1563,True,True,strong
 4637,Ugo da Carpi,1479.0,1532.0,wd:Q1967967,Q1967967,1480,1523; 1532,True,True,strong
 46402,Thomas Allom,1804.0,1872.0,wd:Q1131981,Q1131981,1804,1872,True,True,strong
+4642,Balthasar Peruzzi,1481.0,1536.0,wd:Q177213,Q177213,1481,1536,True,,fuzzy 0.857
 46429,Alex Harris,1949.0,,wd:Q107703775,Q107703775,1949,,True,,strong
 4645,Antonio da Trento,1508.0,1550.0,wd:Q3620374,Q3620374,1508; 1520,1550,True,True,strong
 4648,Andrea Schiavone,1500.0,1563.0,wd:Q495060,Q495060,1510,1563,False,True,conflict
 46553,Auguste Mestral,1812.0,1884.0,wd:Q2749018,Q2749018,1812,1884,True,True,strong
 4656,Andrea Andreani,,,wd:Q493332,Q493332,1558,1623; 1629,,,weak
+46600,Jeffrey A. Wolin,1951.0,,met:jeffrey wolin|1951|,,1951,,True,,fuzzy 0.929
 46603,Norbert Goeneutte,1854.0,1894.0,wd:Q552667,Q552667,1854,1894,True,True,strong
 46615,William Weege,1935.0,,wd:Q77325246,Q77325246,1935,,True,,strong
 46628,Jean Le Pautre,1618.0,1682.0,wd:Q290751,Q290751,1618,1682,True,True,strong
 4663,Giambologna,1529.0,1608.0,wd:Q220136,Q220136,1529,1608,True,True,strong
 4666,Nicolo della Casa,,,wd:Q16666530,Q16666530,1543,1548,,,weak
+46665,John A. De Martelly,1903.0,1979.0,met:john s de martelly|1903|1979,,1903,1979,True,,fuzzy 0.889
 46677,Sem,1863.0,1934.0,wd:Q1508923,Q1508923,1863,1934,True,True,strong
 46689,William Scott,,,wd:Q257928,Q257928,1913,1989,,,weak
 46689,William Scott,,,met:william scott|1739|1816,,1739,1816,,,weak
@@ -3051,7 +3229,6 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 4678,René Boyvin,1525.0,1580.0,wd:Q325354,Q325354,1525,1598,True,False,conflict
 4681,Robert Boissard,1570.0,1603.0,met:robert boissard|1586|1691,,1586,1691,False,False,conflict
 46814,Elkington & Co.,,,wd:Q1331639,Q1331639,1829,1963,,,weak
-46814,Elkington & Co.,,,met:elkington and co|1830|1963,,1830,1963,,,weak
 46829,Praxiteles,-400.0,-330.0,wd:Q105290,Q105290,-394,-329,False,True,conflict
 4684,Domenico del Barbiere,1506.0,1571.0,wd:Q1411009,Q1411009,1506,1565; 1570,True,True,strong
 46852,Ellen Carey,1952.0,,wd:Q55128933,Q55128933,1952,,True,,strong
@@ -3119,13 +3296,16 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 48078,George Morland,1763.0,1804.0,wd:Q2405427,Q2405427,1763,1804,True,True,strong
 48102,Antoine Jean Weber,1797.0,1875.0,met:antoine jean weber|1797|1875,,1797,1875,True,True,strong
 48151,John Edgar Platt,1886.0,1967.0,wd:Q16005865,Q16005865,1886; 1892,1956; 1967,True,True,strong
+4817,William Doyle,1769.0,1828.0,wd:Q12056590,Q12056590,1769,1828,True,,fuzzy 0.867
 4820,Henry Williams,1787.0,1830.0,wd:Q20127277,Q20127277,1787,1830,True,True,strong
+4828,Paul J. Stankard,1943.0,,met:paul stankard|1943|,,1943,,True,,fuzzy 0.929
 48322,Tonita Peña,1893.0,1949.0,met:tonita pena also known as quah ah|1893|1949,,1893,1949,True,True,strong
 48337,Carl Andre,1935.0,2024.0,wd:Q315348,Q315348,1935,2024,True,True,strong
 48348,Elsa Peretti,1940.0,2021.0,wd:Q3051731,Q3051731,1940,2021,True,True,strong
 48398,Ferdinand Staeger,1880.0,1978.0,wd:Q1230425,Q1230425,1880,1976,True,True,strong
 48428,Erwin Lang,1886.0,1962.0,wd:Q1363173,Q1363173,1886,1962,True,True,strong
 48456,Philip Reinagle,1749.0,1833.0,wd:Q2086404,Q2086404,1748; 1749,1833,True,True,strong
+4850,Flora C. Mace,1949.0,,wd:Q106629607,Q106629607,1949,,True,,fuzzy 0.909
 4853,Joey Kirkpatrick,1952.0,,wd:Q107539969,Q107539969,1952,,True,,strong
 4861,Jon Kuhn,1949.0,,wd:Q94512539,Q94512539,1949,,True,,strong
 48660,Jacques Hnizdovsky,1915.0,1985.0,wd:Q2388812,Q2388812,1915,1985,True,True,strong
@@ -3181,8 +3361,11 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 51193,Sal Lopes,1943.0,,met:sal lopes||,,,,,,weak
 512,Calvert Richard Jones,1804.0,1877.0,wd:Q5024269,Q5024269,1802; 1804,1877,True,True,strong
 5122,Maurice Marinot,1882.0,1960.0,wd:Q3301121,Q3301121,1882,1960,True,True,strong
+51244,Louis Henri Sullivan,1856.0,1924.0,wd:Q243240,Q243240,1856,1924,True,,fuzzy 0.95
 51249,The Kalo Shop,,,wd:Q22906065,Q22906065,1900,1970,,,weak
+5131,Henri Cros,1840.0,1907.0,wd:Q3132707,Q3132707,1840,1840,True,,fuzzy 0.9
 5134,François-Émile Décorchemont,1880.0,1971.0,wd:Q3084550,Q3084550,1880,1971,True,True,strong
+51380,Fujita Kyōhei,1921.0,2004.0,met:kyohei fujita|1921|2004,,1921,2004,True,,fuzzy 1.0
 51414,Robert Adams,1937.0,,wd:Q1392710,Q1392710,1937,,True,,strong
 51414,Robert Adams,1937.0,,met:robert adams|1900|1900,,1900,1900,False,,conflict
 5145,Diego Velázquez,1599.0,1660.0,wd:Q297,Q297,1599,1660,True,True,strong
@@ -3212,9 +3395,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 521,Gertrude Käsebier,1852.0,1934.0,wd:Q271918,Q271918,1852,1934,True,True,strong
 52163,József Rippl-Ronai,1861.0,1927.0,wd:Q569369,Q569369,1861,1927,True,True,strong
 5218,Pisanello,1395.0,1455.0,wd:Q311082,Q311082,1395,1455,True,True,strong
+52242,John Jackson,1955.0,2006.0,met:john jackson|1769|1845,,1769,1845,False,False,conflict
 52242,John Jackson,1955.0,2006.0,wd:Q5390252,Q5390252,1778,1831,False,False,conflict
 52242,John Jackson,1955.0,2006.0,met:john jackson|1801|1848,,1801,1848,False,False,conflict
-52242,John Jackson,1955.0,2006.0,met:john jackson|1769|1845,,1769,1845,False,False,conflict
 522613,F. Holland Day,1864.0,1933.0,wd:Q555442,Q555442,1864,1933,True,True,strong
 522772,Master of the Egmont Albums,1480.0,1620.0,wd:Q97124776,Q97124776,16,16,False,False,conflict
 522853,Luca Signorelli,1436.0,1523.0,wd:Q7031,Q7031,1450; 1470,1523,False,True,conflict
@@ -3232,8 +3415,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 52976,Yun-Fei Ji,1963.0,,wd:Q8061172,Q8061172,1963,,True,,strong
 52979,Sigmund Abeles,1934.0,,wd:Q26252906,Q26252906,1934,2025,True,,weak
 52985,Adriaen Collaert,1560.0,1618.0,wd:Q2825010,Q2825010,1560,1618,True,True,strong
+52991,Alan Crane,1901.0,1969.0,wd:Q52157007,Q52157007,1901,1969,True,,fuzzy 0.909
 530,Robert Glenn Ketchum,1947.0,,wd:Q7344810,Q7344810,1947,,True,,strong
 53005,Eegyvadluk Ragee,1920.0,1983.0,met:eegyvadluk ragee|1920|1983,,1920,1983,True,True,strong
+53011,Johan Ulrich Krauss,1655.0,1719.0,wd:Q1291903,Q1291903,1655,1719,True,,fuzzy 0.947
 53017,Henri Le Sidaner,1862.0,1939.0,wd:Q577050,Q577050,1862,1939,True,True,strong
 53086,Christoffel van Sichem,1577.0,1658.0,wd:Q29422046,Q29422046,1546,1624,False,False,conflict
 53289,Georges Darcy,,,met:georges darcy|1900|1999,,1900,1999,,,weak
@@ -3260,10 +3445,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 53748,Marylyn Dintenfass,1943.0,,met:marylyn dintenfass|1943|,,1943,,True,,strong
 53779,Jean-Baptiste Mallet,1759.0,1835.0,wd:Q3164251,Q3164251,1759,1835,True,True,strong
 53782,Pierre Alexandre Wille,1748.0,1837.0,wd:Q2092945,Q2092945,1748,1821,True,False,conflict
+53797,Johann Andreas Graf,1637.0,1701.0,wd:Q19610048,Q19610048,1637,1701,True,,fuzzy 0.974
 5381,Maestro Giorgio Andreoli,1465.0,1553.0,wd:Q1346997,Q1346997,1465; 1500,1550; 1553,True,True,strong
 53819,Henri Lehmann,1814.0,1882.0,wd:Q240483,Q240483,1814,1882,True,True,strong
 538227,Kleophon Painter,-460.0,-360.0,wd:Q725534,Q725534,-500,-401,False,False,conflict
-538321,Johann Theodor de Bry,1561.0,1623.0,met:johann theodor de bry|1561|1623,,1561,1623,True,True,strong
 538321,Johann Theodor de Bry,1561.0,1623.0,wd:Q1696381,Q1696381,1561,1623,True,True,strong
 538324,Jost Amman,1539.0,1591.0,wd:Q116240,Q116240,1539,1591,True,True,strong
 538329,Cornelis Bos,1500.0,1566.0,wd:Q5171219,Q5171219,1508; 1510,1555; 1556,False,False,conflict
@@ -3303,6 +3488,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 54117,Laura McPhee,1958.0,,wd:Q6499196,Q6499196,1958,,True,,strong
 54131,Andrew Moore,1957.0,,met:andrew moore|1664|1664,,1664,1664,False,,conflict
 54131,Andrew Moore,1957.0,,met:andrew moore|1957|,,1957,,True,,strong
+54166,Wong Wucius,1936.0,,wd:Q6168386,Q6168386,1936,,True,,fuzzy 1.0
 5419,Francesco Xanto Avelli,1487.0,1544.0,wd:Q1643071,Q1643071,1480; 1486,1540; 1582,True,False,conflict
 542,James Knight,,,met:james knight||,,,,,,weak
 542079,Zhu Yunming,1460.0,1527.0,wd:Q557212,Q557212,1461,1527,True,True,strong
@@ -3322,11 +3508,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 544053,Edward Grazda,1947.0,,wd:Q55142944,Q55142944,1947,,True,,strong
 5443,Andrea Riccio,1470.0,1532.0,wd:Q283580,Q283580,1470,1532,True,True,strong
 54484,Kathan Brown,1935.0,2025.0,wd:Q6376101,Q6376101,1935,2025,True,True,strong
+5449,Wenzel Jamnitzer I,1508.0,1585.0,wd:Q90247,Q90247,1507,1585,True,,fuzzy 0.941
 54606,Gale Turnbull,1889.0,1962.0,wd:Q98558469,Q98558469,1889,1962,True,True,strong
 5461,Alessandro Vittoria,1525.0,1608.0,wd:Q1347426,Q1347426,1525,1608,True,True,strong
 54618,Vernon Kilns,,,wd:Q7922172,Q7922172,1931,1958,,,weak
 54662,Armand Séguin,1869.0,1903.0,wd:Q4792704,Q4792704,1869,1903,True,True,strong
 5467,Peter Flötner,1485.0,1546.0,wd:Q73088,Q73088,1485,1546,True,True,strong
+547,Heinrich Kuehn,1866.0,1944.0,wd:Q69758,Q69758,1866,1944,True,,fuzzy 0.963
 54719,Kano Naonobu,1607.0,1650.0,wd:Q3192787,Q3192787,1607,1650,True,True,strong
 54744,Qian Hui'an,1833.0,1911.0,wd:Q10564133,Q10564133,1833,1911,True,True,strong
 547754,William Carlson,1950.0,,met:william carlson|1950|,,1950,,True,,strong
@@ -3337,6 +3525,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 54873,Marcel Breuer,1902.0,1981.0,wd:Q57588,Q57588,1902,1981,True,True,strong
 5489,Tobias Wolff,,1606.0,met:tobias wolff|1561|1606,,1561,1606,,True,weak
 54932,Mark Steinmetz,1961.0,,wd:Q55219826,Q55219826,1961,,True,,strong
+5494,Hans R. Reinhart,1500.0,1581.0,wd:Q1581970,Q1581970,1500,1581,True,,fuzzy 0.929
 550,Dorothea Lange,1895.0,1965.0,wd:Q230673,Q230673,1895,1965,True,True,strong
 5500,Alessandro Algardi,1598.0,1654.0,wd:Q336798,Q336798,1598,1654,True,True,strong
 55035,Georges Hugnet,1906.0,1974.0,wd:Q458721,Q458721,1906,1974,True,True,strong
@@ -3384,6 +3573,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 557245,Hughie Lee-Smith,1915.0,1999.0,wd:Q5933571,Q5933571,1915,1999,True,True,strong
 55726,Tiffany Glass & Decorating Company,,,met:tiffany glass and decorating company|1892|1902,,1892,1902,,,weak
 55782,Rackstraw Downes,1939.0,,wd:Q7279809,Q7279809,1939,,True,,strong
+55820,William E. Williams,1950.0,,wd:Q42315098,Q42315098,1950,,True,,fuzzy 0.9
+55823,Rosalind Solomon,1930.0,2025.0,wd:Q7367254,Q7367254,1930,2025,True,,fuzzy 0.889
 55827,Lynne Cohen,1944.0,2014.0,wd:Q3269582,Q3269582,1944,2014,True,True,strong
 55844,Red Grooms,1937.0,,wd:Q3422714,Q3422714,1937,,True,,strong
 559,Joseph Lawton,,1874.0,met:joseph lawton||1874,,,1874,,True,weak
@@ -3407,7 +3598,6 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 5655,Paul Sandby,1731.0,1809.0,wd:Q266637,Q266637,1725; 1731,1809,True,True,strong
 56552,Laurent Guyot,1756.0,,wd:Q51463837,Q51463837,1756,1756; 1808,True,,weak
 56588,Tony Beltrand,1847.0,1904.0,wd:Q15407241,Q15407241,1847,1904,True,True,strong
-56591,Eugène Dété,1848.0,1922.0,met:eugene dete|1848|1922,,1848,1922,True,True,strong
 56591,Eugène Dété,1848.0,1922.0,wd:Q22994233,Q22994233,1848,1922,True,True,strong
 56594,Frédéric Florian,1858.0,1926.0,met:frederic florian|1858|1904,,1858,1904,True,False,conflict
 56637,Deborah Butterfield,1949.0,,wd:Q5248195,Q5248195,1949,,True,,strong
@@ -3488,8 +3678,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 57707,Robert Watts,1923.0,1988.0,wd:Q2159143,Q2159143,1923,1988,True,True,strong
 57722,Mel Ramos,1935.0,2018.0,wd:Q930286,Q930286,1935,2018,True,True,strong
 57731,Edward Fitzgerald,1927.0,,wd:Q532457,Q532457,1809,1883,False,,conflict
-5774,Donatello,1386.0,1466.0,met:donatello||,,,,,,weak
 5774,Donatello,1386.0,1466.0,wd:Q37562,Q37562,1386,1466,True,True,strong
+5774,Donatello,1386.0,1466.0,met:donatello||,,,,,,weak
 57741,Diane Wakoski,1937.0,,wd:Q1209000,Q1209000,1937,,True,,strong
 57753,Bernar Venet,1941.0,,wd:Q545445,Q545445,1941,,True,,strong
 5777,Annibale Fontana,1540.0,1587.0,wd:Q3618059,Q3618059,1540,1587,True,True,strong
@@ -3509,6 +3699,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 5807,Lorenzo Bartolini,1777.0,1850.0,wd:Q693288,Q693288,1777,1850,True,True,strong
 5813,Pierre Jean David d'Angers,1788.0,1856.0,wd:Q364498,Q364498,1788,1856,True,True,strong
 58139,Lee Friedlander,1934.0,,wd:Q711391,Q711391,1934,,True,,strong
+58167,Michael Lasne,1590.0,1667.0,wd:Q3215949,Q3215949,1590,1667,True,,fuzzy 0.96
 58170,Israël Henriet,1590.0,1661.0,wd:Q3155663,Q3155663,1590,1661,True,True,strong
 58176,Franz Kobell,1749.0,1822.0,wd:Q1447844,Q1447844,1749,1822,True,True,strong
 5819,Herter Brothers,,,wd:Q1614654,Q1614654,1864,1906,,,weak
@@ -3520,10 +3711,12 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 58270,Lois Lane,1948.0,,wd:Q20200826,Q20200826,1948,,True,,strong
 583,O. Winston Link,1914.0,2001.0,wd:Q2007300,Q2007300,1914,2001,True,True,strong
 5835,Jolán Gross-Bettelheim,1900.0,1972.0,wd:Q21664591,Q21664591,1900,1972,True,True,strong
+58375,Hendrick Hondius,1573.0,1650.0,wd:Q926814,Q926814,1573,1650,True,,fuzzy 0.941
 58378,Louis Pierre Théophile Dubois de Nehaut,1799.0,1872.0,wd:Q38041043,Q38041043,1799,1872,True,True,strong
 58428,Pedro de Mena,1628.0,1688.0,wd:Q727974,Q727974,1628,1688,True,True,strong
 5845,Erastus Dow Palmer,1817.0,1904.0,wd:Q5385009,Q5385009,1817,1904,True,True,strong
 58485,Guillaume Le Rouge,,1517.0,met:guillaume le rouge||,,,,,,weak
+58490,Robert A. Pruitt,1975.0,,wd:Q106819353,Q106819353,1975,,True,,fuzzy 0.929
 5850,Jean-Baptiste Clésinger,1814.0,1883.0,met:jean baptiste clesinger|1800|1900,,1800,1900,False,False,conflict
 5853,Daniel Pabst,1826.0,1910.0,wd:Q5218374,Q5218374,1826,1910,True,True,strong
 5856,Jean-Baptiste Carpeaux,1827.0,1875.0,wd:Q182791,Q182791,1827,1875,True,True,strong
@@ -3543,8 +3736,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 58883,Riza-yi Abbasi,,,wd:Q380726,Q380726,1540,1635; 1660,,,weak
 589,John Dillwyn Llewelyn,1810.0,1882.0,wd:Q3403542,Q3403542,1810,1882,True,True,strong
 58919,Louis Faurer,1916.0,2001.0,wd:Q326011,Q326011,1916,2001,True,True,strong
-58971,Richard Smith,,,wd:Q2150623,Q2150623,1931,2016,,,weak
 58971,Richard Smith,,,met:richard smith||,,,,,,weak
+58971,Richard Smith,,,wd:Q2150623,Q2150623,1931,2016,,,weak
 59129,Sultan Muhammad,,,wd:Q6712884,Q6712884,1470; 1500,1550; 1555,,,weak
 59136,Jack Whitten,1939.0,2018.0,wd:Q6115781,Q6115781,1939,2018,True,True,strong
 59145,Dan Rizzie,1951.0,,wd:Q22096436,Q22096436,1951,,True,,strong
@@ -3592,8 +3785,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 601,Danny Lyon,1942.0,,wd:Q5220576,Q5220576,1942,,True,,strong
 60124,Richard Barnes,1953.0,,met:richard barnes|1953|,,1953,,True,,strong
 60136,Maurice Loewy,1833.0,1907.0,wd:Q983371,Q983371,1833,1907,True,True,strong
+60139,Pierre Henri Puiseaux,1855.0,1928.0,wd:Q984602,Q984602,1855,1928,True,,fuzzy 0.976
 60215,Andrea Appiani,1754.0,1817.0,wd:Q493349,Q493349,1754,1817,True,True,strong
 60230,Albert Bloch,1882.0,1961.0,wd:Q321462,Q321462,1882,1961,True,True,strong
+60240,Walter L. Palmer,1854.0,1932.0,wd:Q15104966,Q15104966,1854,1932,True,,fuzzy 0.882
 60255,James Hamilton,1819.0,1878.0,wd:Q20127413,Q20127413,1819,1878,True,True,strong
 6026,Fukae Roshū,1699.0,1757.0,wd:Q52447640,Q52447640,1699,1757,True,True,strong
 60345,Tacita Dean,1965.0,,wd:Q449505,Q449505,1965,,True,,strong
@@ -3602,9 +3797,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 60385,Corita Kent,1918.0,1986.0,wd:Q5170723,Q5170723,1918; 1919,1986,True,True,strong
 60491,Pace Editions,,,met:pace editions||,,,,,,weak
 60520,Ernst Fries,1801.0,1833.0,wd:Q326338,Q326338,1801,1833,True,True,strong
+60526,William Hentschel,1892.0,1962.0,wd:Q94536805,Q94536805,1892,1962,True,,fuzzy 0.944
 60584,John William North,1842.0,1924.0,wd:Q6264235,Q6264235,1842,1924,True,True,strong
-60587,Charles Green,1840.0,1898.0,met:charles green|1785|1870,,1785,1870,False,False,conflict
 60587,Charles Green,1840.0,1898.0,wd:Q5078398,Q5078398,1840,1898,True,True,strong
+60587,Charles Green,1840.0,1898.0,met:charles green|1785|1870,,1785,1870,False,False,conflict
 6059,Blanche Lazzell,1878.0,1956.0,wd:Q4924866,Q4924866,1878,1956,True,True,strong
 60590,William Henry Millais,1828.0,1899.0,wd:Q21465412,Q21465412,1828,1899,True,True,strong
 60593,Aloisio Giovannoli,1550.0,1618.0,wd:Q21581362,Q21581362,1550,1550; 1618,True,True,strong
@@ -3619,11 +3815,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 60838,Ray Mortenson,1944.0,,wd:Q7297867,Q7297867,1944,,True,,strong
 60844,Adam Fuss,1961.0,,wd:Q4679085,Q4679085,1961,,True,,strong
 60940,William Callow,1812.0,1908.0,wd:Q2536852,Q2536852,1812,1908,True,True,strong
-61177,Henri Laurens,1885.0,1954.0,wd:Q738892,Q738892,1885,1954,True,True,strong
+610,Rev. John Richardson Major,1821.0,1871.0,met:john richardson major|1821|1871,,1821,1871,True,,fuzzy 0.913
 61177,Henri Laurens,1885.0,1954.0,met:henri laurens|1861|1933,,1861,1933,False,False,conflict
+61177,Henri Laurens,1885.0,1954.0,wd:Q738892,Q738892,1885,1954,True,True,strong
 61242,John Baily,,,met:john baily|1798|1820,,1798,1820,,,weak
 61245,Henry Barraud,1811.0,1874.0,wd:Q5717829,Q5717829,1811,1874,True,True,strong
 61264,Thomas Hope,1769.0,1831.0,wd:Q1308730,Q1308730,1769,1831,True,True,strong
+61299,Thomas Guff Lupton,1791.0,1873.0,wd:Q7790086,Q7790086,1791,1873,True,,fuzzy 0.944
 613,Frank Majore,1948.0,,wd:Q55218114,Q55218114,1948,,True,,strong
 6133,John Alexander Noble,1913.0,1983.0,met:john alexander noble|1913|1983,,1913,1983,True,True,strong
 6136,Walter Ronald Locke,1883.0,1949.0,met:walter ronald locke|1883|1949,,1883,1949,True,True,strong
@@ -3633,10 +3831,13 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 6148,Charles-Nicolas Odiot,1826.0,1868.0,met:charles nicolas odiot||,,,,,,weak
 61503,Edmonia Lewis,1844.0,1907.0,wd:Q512065,Q512065,1844,1907,True,True,strong
 61506,Jai Ram,,,met:jai ram||,,,,,,weak
+61535,Ricard Guinó,1890.0,1973.0,met:richard guino|1890|1973,,1890,1973,True,,fuzzy 0.96
 615509,Abdullah Frères,1858.0,1899.0,wd:Q317616,Q317616,1858,1899,True,True,strong
+615638,Mario Albertinelli,1474.0,1515.0,wd:Q436823,Q436823,1474,1515,True,,fuzzy 0.923
 615640,Ambrogio Lorenzetti,1285.0,1348.0,wd:Q211562,Q211562,1290; 1319,1347; 1348,False,True,conflict
 615658,Samuel Rogers,1763.0,1855.0,wd:Q3471218,Q3471218,1763,1855,True,True,strong
 61584,Petrus Christus,1410.0,1476.0,wd:Q312616,Q312616,1444,1475; 1476,False,True,conflict
+6160,Adolph Dehn,1895.0,1968.0,wd:Q4684075,Q4684075,1895,1968,True,,fuzzy 0.857
 61611,Emily Drayton Taylor,1860.0,1952.0,wd:Q22575827,Q22575827,1860,1952,True,True,strong
 6163,Tosa School,,,met:tosa school||,,,,,,weak
 6166,Maruyama Ōkyo,1733.0,1795.0,wd:Q405444,Q405444,1733,1795,True,True,strong
@@ -3705,6 +3906,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 62922,Maurice Sanchez,,,met:maurice sanchez||,,,,,,weak
 62931,Pietro Fancelli,1764.0,1850.0,wd:Q7192963,Q7192963,1764,1850,True,True,strong
 6294,Qian Gu,1508.0,1578.0,wd:Q7267612,Q7267612,1508,1578,True,True,strong
+63016,Qi Sheng,1965.0,,met:sheng qi|1965|,,1965,,True,,fuzzy 1.0
 63021,Zhang Huan,1965.0,,wd:Q180740,Q180740,1965,,True,,strong
 63024,Liu Zheng,1969.0,,met:liu zheng|1969|,,1969,,True,,strong
 63040,Fred Wilson,1954.0,,wd:Q5496574,Q5496574,1954,,True,,strong
@@ -3772,6 +3974,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 64320,Benigno Bossi,1727.0,1792.0,wd:Q3638203,Q3638203,1727,1792,True,True,strong
 64346,Richard Haas,1936.0,,wd:Q2149687,Q2149687,1936,,True,,strong
 64366,Sue Fuller,1914.0,2006.0,wd:Q7634090,Q7634090,1914,2006,True,True,strong
+64399,"Choying Dorje, the Tenth Black Hat Karmapa",1604.0,1674.0,met:choying dorje the tenth karmapa|1604|1674,,1604,1674,True,,fuzzy 0.861
 644,David McDermott,1952.0,,wd:Q42292782,Q42292782,1952,,True,,strong
 64402,Shravana,,,met:shravana||,,,,,,weak
 64465,George W. Shiebler & Co.,,,met:george w shiebler and co|1876|1907,,1876,1907,,,weak
@@ -3893,10 +4096,10 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 66482,Creighton Michael,1949.0,,wd:Q105090451,Q105090451,1949,,True,,strong
 66485,Manfred Mohr,1938.0,,wd:Q872832,Q872832,1938,,True,,strong
 66488,Hiroshi Murata,1941.0,,met:hiroshi murata|1941|,,1941,,True,,strong
-66491,John Phillips,1952.0,,met:john phillips|1914|1996,,1914,1996,False,,conflict
-66491,John Phillips,1952.0,,met:john phillips|1953|,,1953,,True,,strong
 66491,John Phillips,1952.0,,met:john phillips|1770|1823,,1770,1823,False,,conflict
 66491,John Phillips,1952.0,,met:john phillips|1825|1831,,1825,1831,False,,conflict
+66491,John Phillips,1952.0,,met:john phillips|1914|1996,,1914,1996,False,,conflict
+66491,John Phillips,1952.0,,met:john phillips|1953|,,1953,,True,,strong
 66494,Lucio Pozzi,1935.0,,wd:Q6697422,Q6697422,1935,,True,,strong
 66497,Leo Rabkin,1919.0,2015.0,wd:Q28784581,Q28784581,1919,2015,True,True,strong
 66505,Edward Shalala,1949.0,,wd:Q105090442,Q105090442,1949,,True,,strong
@@ -3924,6 +4127,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 66735,Stephen Antonakos,1926.0,2013.0,wd:Q15429571,Q15429571,1926,2013,True,True,strong
 667386,Giovanni Bellini,1431.0,1516.0,wd:Q17169,Q17169,1424; 1430,1516,True,True,strong
 6674,Bernd Becher,1931.0,2007.0,wd:Q16947617,Q16947617,1931,2007,True,True,strong
+66765,Frédéric Schall,1752.0,1825.0,wd:Q3165987,Q3165987,1752,1825,True,,fuzzy 0.857
 66768,Charles Motte,1784.0,1836.0,wd:Q2959859,Q2959859,1784,1836,True,True,strong
 6677,Hilla Becher,1934.0,2015.0,wd:Q16947611,Q16947611,1934,2015,True,True,strong
 667855,Juan Sánchez,1954.0,,wd:Q16186464,Q16186464,1954,,True,,strong
@@ -3965,8 +4169,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 67337,Aaron Arnow,,,met:aaron arnow|1950|2000,,1950,2000,,,weak
 67340,Abraham Blooteling,1640.0,1690.0,wd:Q329791,Q329791,1640,1690,True,True,strong
 673517,William Pether,1728.0,1821.0,wd:Q3568880,Q3568880,1733; 1738,1821,False,True,conflict
-67361,Alfred Cadart,1825.0,1875.0,met:alfred cadart|1828|1875,,1828,1875,False,True,conflict
 67361,Alfred Cadart,1825.0,1875.0,wd:Q21644962,Q21644962,1825; 1828,1875,True,True,strong
+67361,Alfred Cadart,1825.0,1875.0,met:alfred cadart|1828|1875,,1828,1875,False,True,conflict
 67382,Edward Ancourt,1841.0,,met:edward ancourt|1872|1895,,1872,1895,False,,conflict
 67385,Andre Marty,1857.0,,met:andre marty|1857|1920,,1857,1920,True,,weak
 67394,Antonio Salamanca,,,wd:Q5700294,Q5700294,1478,1562,,,weak
@@ -3980,6 +4184,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 67445,Aubert,,,met:aubert|1829|1929,,1829,1929,,,weak
 674461,Richard Learoyd,1966.0,,wd:Q42887030,Q42887030,1966,,True,,strong
 674489,Berardo Galiani,1724.0,1774.0,met:berardo galiani|1700|1771,,1700,1771,False,False,conflict
+67454,August Delâtre,1822.0,1907.0,wd:Q15969950,Q15969950,1822,1907,True,,fuzzy 0.966
 67457,Auguste Delâtre,,,wd:Q15969950,Q15969950,1822,1907,,,weak
 67460,Auguste Delâtre,,,wd:Q15969950,Q15969950,1822,1907,,,weak
 67463,Auguste Delâtre,,,wd:Q15969950,Q15969950,1822,1907,,,weak
@@ -4043,6 +4248,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 681012,Barent Fabritius,1624.0,1673.0,wd:Q261496,Q261496,1624,1673,True,True,strong
 68114,Gèrald Cramer,,,met:gerald cramer||,,,,,,weak
 68117,Gesellschaft Fur Vervielfaltigende Kunst,,,met:gesellschaft fur vervielfaltigende kunst||,,,,,,weak
+681232,Neil S. Winokur,1945.0,,met:neil winokur|1945|,,1945,,True,,fuzzy 0.923
 68144,Goupil et Cie,,,wd:Q942370,Q942370,1850,1884,,,weak
 681793,Anton Koberger,1435.0,1513.0,met:anton koberger|1445|1513,,1445,1513,False,True,conflict
 681919,Magdalena van de Passe,1595.0,1638.0,wd:Q438750,Q438750,1595; 1600,1638; 1640,True,True,strong
@@ -4055,14 +4261,15 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 68285,Insel Verlag,,,met:insel verlag||,,,,,,weak
 68324,J.B. Neumann,,,met:j b neumann|1887|1961,,1887,1961,,,weak
 68339,Jan Saenredam,1565.0,1607.0,wd:Q711775,Q711775,1565,1607,True,True,strong
+6834,John B. Flannagan,1895.0,1942.0,wd:Q6233387,Q6233387,1895,1942,True,,fuzzy 0.933
 68345,Janus Press,,,met:janus press||,,,,,,weak
 68354,Jean Louis Prévost,,,met:jean louis prevost|1760|1810,,1760,1810,,,weak
 68360,Johann Otmar,,,met:johann otmar|1502|1514,,1502,1514,,,weak
 68363,John Boydell,,,wd:Q321419,Q321419,1719; 1720,1804,,,weak
 68366,John Chamberlaine,,,met:john chamberlaine|1740|1812,,1740,1812,,,weak
+68369,John Murray,1768.0,2002.0,met:john murray|1768|2002,,1768,2002,True,True,strong
 68369,John Murray,1768.0,2002.0,met:john murray|1809|1898,,1809,1898,False,False,conflict
 68369,John Murray,1768.0,2002.0,met:john murray||,,,,,,weak
-68369,John Murray,1768.0,2002.0,met:john murray|1768|2002,,1768,2002,True,True,strong
 684,László Moholy-Nagy,1895.0,1946.0,wd:Q160448,Q160448,1895,1946,True,True,strong
 68411,Kerr Eby,1889.0,1946.0,wd:Q6394320,Q6394320,1889; 1890,1946,True,True,strong
 68426,L'Artiste,,,met:l artiste||,,,,,,weak
@@ -4108,9 +4315,9 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 68936,William Griggs,1832.0,1911.0,wd:Q18531319,Q18531319,1832,1911,True,True,strong
 68996,Georges Visat,,,wd:Q3103614,Q3103614,1910,2001,,,weak
 690,Henry Moore,1898.0,1986.0,wd:Q466588,Q466588,1831,1895,False,False,conflict
-690,Henry Moore,1898.0,1986.0,wd:Q151097,Q151097,1898,1986,True,True,strong
 690,Henry Moore,1898.0,1986.0,met:henry moore|1776|1848,,1776,1848,False,False,conflict
 690,Henry Moore,1898.0,1986.0,met:henry moore|1900|2000,,1900,2000,True,False,conflict
+690,Henry Moore,1898.0,1986.0,wd:Q151097,Q151097,1898,1986,True,True,strong
 6907,Frank Gehry,1929.0,2025.0,wd:Q180374,Q180374,1929,2025,True,True,strong
 69149,Robert Dunthorne,,,met:robert dunthorne|1854|1939,,1854,1939,,,weak
 6915,Ettore Sottsass,1917.0,2007.0,wd:Q78885,Q78885,1917,2007,True,True,strong
@@ -4153,6 +4360,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 69548,Waddington Graphics,,,met:waddington graphics||,,,,,,weak
 69557,William Heinemann,,,met:william heinemann||,,,,,,weak
 69563,William Mackenzie,,,met:william mackenzie|1840|1901,,1840,1901,,,weak
+695993,Cornelia Thomson,1970.0,,met:cornelia thomsen|1970|,,1970,,True,,fuzzy 0.938
 696,John Moran,1829.0,1902.0,wd:Q39480900,Q39480900,1821; 1831,1903,True,True,strong
 6966,Govardhan,,,wd:Q5588580,Q5588580,1596; 1600,1645; 1700,,,weak
 696624,Zoe Leonard,1961.0,,wd:Q218207,Q218207,1961,,True,,strong
@@ -4169,6 +4377,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 697165,Charles Shepherd,1830.0,1900.0,met:charles shepherd||,,,,,,weak
 698422,Feng Chaoran,1882.0,1954.0,wd:Q43128430,Q43128430,1882,1954,True,True,strong
 6989,Joseph Pennell,1857.0,1926.0,wd:Q1389068,Q1389068,1857,1926,True,True,strong
+699642,Julie H. Beers,1835.0,1913.0,wd:Q20440976,Q20440976,1835,1913,True,,fuzzy 0.897
 699703,Darrel Ellis,1958.0,1992.0,wd:Q77288010,Q77288010,1958,1992,True,True,strong
 700788,Eileen M. Foti,,,met:eileen m foti||,,,,,,weak
 703060,Joos de Bosscher,,,met:joos de bosscher|1491|1591,,1491,1591,,,weak
@@ -4189,13 +4398,16 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 709416,Philipp Veit,1793.0,1877.0,wd:Q548914,Q548914,1793,1877,True,True,strong
 71,Harry Callahan,1912.0,1999.0,wd:Q1383354,Q1383354,1912,1999,True,True,strong
 7108,Georg Thylstrup,,,wd:Q12313736,Q12313736,1884; 1894,1930,,,weak
+711,William J. Mullins,1860.0,1917.0,wd:Q54944467,Q54944467,1860,1917,True,,fuzzy 0.895
 711391,Tung Hing,,,met:tung hing||,,,,,,weak
 711393,Thomas Child,1841.0,1898.0,met:thomas child||,,,,,,weak
 7122,Mino da Fiesole,1430.0,1484.0,wd:Q477441,Q477441,1429,1484,True,True,strong
 7135,Antonio Abondio,1538.0,1591.0,wd:Q599474,Q599474,1538,1591,True,True,strong
 713611,William Thomas Saunders,1832.0,1892.0,wd:Q8018133,Q8018133,1832,1892,True,True,strong
 7156,Elie Nadelman,1882.0,1946.0,wd:Q1288595,Q1288595,1882,1946,True,True,strong
+716,Eadweard J. Muybridge,1830.0,1904.0,wd:Q190568,Q190568,1830,1904,True,,fuzzy 0.947
 716042,Jan de Bisschop,1628.0,1671.0,wd:Q12053160,Q12053160,1628,1671,True,True,strong
+716047,Constance Fredericka Gordon Cumming,1837.0,1924.0,met:constance frederica gordon cumming|1837|1924,,1837,1924,True,,fuzzy 0.986
 716052,Raven Chacon,1977.0,,wd:Q7296393,Q7296393,1977,,True,,strong
 716079,Adriaen van Ostade,1610.0,1685.0,wd:Q352438,Q352438,1610,1685,True,True,strong
 7166,Giovanni Battista Nini,1717.0,1786.0,wd:Q3164318,Q3164318,1717,1786,True,True,strong
@@ -4223,13 +4435,16 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 7530,Richard Riemerschmid,1868.0,1957.0,wd:Q64104,Q64104,1868,1957,True,True,strong
 754,Pim van Os,1910.0,1954.0,wd:Q18421803,Q18421803,1910,1954,True,True,strong
 7542,Guillaume Dupré,1576.0,1643.0,wd:Q3119825,Q3119825,1579,1640; 1643,False,True,conflict
+7558,William Frend De Morgan,1839.0,1917.0,wd:Q3568633,Q3568633,1839,1917,True,,fuzzy 0.85
 757,Timothy H. O'Sullivan,1840.0,1882.0,wd:Q1371063,Q1371063,1840,1882,True,True,strong
 7576,Mary Catherine Knight,1875.0,1956.0,met:mary catherine knight|1875|1956,,1875,1956,True,True,strong
 7584,Jane Carson,1879.0,1942.0,met:jane carson|1879|1942,,1879,1942,True,True,strong
 7588,Frances Barnum,,,met:frances barnum|1874|1952,,1874,1952,,,weak
 7591,Valerio Belli,1468.0,1546.0,wd:Q716539,Q716539,1468,1546,True,True,strong
 760,Paul Outerbridge,1896.0,1958.0,wd:Q1263693,Q1263693,1896,1958; 1959,True,True,strong
+7625,Ike Taiga,1723.0,1776.0,wd:Q2661041,Q2661041,1723,1776,True,,fuzzy 0.857
 763,Gordon Parks,1912.0,2006.0,wd:Q365682,Q365682,1912,2006,True,True,strong
+7658,Jean Baptiste fils Lelarge,1743.0,1802.0,wd:Q55097605,Q55097605,1743,1802,True,,fuzzy 0.902
 77,Henri Cartier-Bresson,1908.0,2004.0,wd:Q156567,Q156567,1908,2004,True,True,strong
 7739,Master Honoré,,,met:master honore||,,,,,,weak
 7772,Jean Bourdichon,1457.0,1521.0,wd:Q348333,Q348333,1457,1521,True,True,strong
@@ -4239,6 +4454,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 781,Eliot Porter,1901.0,1990.0,wd:Q762632,Q762632,1901,1990,True,True,strong
 7810,Lorenzo Veneziano,,,wd:Q2656102,Q2656102,1336; 1356,1379; 1390,,,weak
 7826,Neri da Rimini,,,wd:Q3338339,Q3338339,1270; 1310,1325,,,weak
+7832,John Biggers,1924.0,2001.0,wd:Q15516987,Q15516987,1924,2001,True,,fuzzy 0.923
 7835,Robert Blackburn,1920.0,2003.0,wd:Q7342130,Q7342130,1920,2003,True,True,strong
 784,William B. Post,1857.0,1925.0,wd:Q2764040,Q2764040,1857,1921; 1925,True,True,strong
 7873,Pierre Stèphan,,,met:pierre stephan|1765|1795,,1765,1795,,,weak
@@ -4299,6 +4515,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 8601,Jean Guillaume Moitte,1746.0,1810.0,wd:Q3172432,Q3172432,1746,1810,True,True,strong
 8607,René Lalique,1860.0,1945.0,wd:Q451400,Q451400,1860,1945,True,True,strong
 862,August Sander,1876.0,1964.0,wd:Q61530,Q61530,1876,1964,True,True,strong
+8624,John I Bacon,1740.0,1799.0,wd:Q918565,Q918565,1740,1799,True,,fuzzy 0.909
 8627,William Kent,1685.0,1748.0,wd:Q445433,Q445433,1684,1748,True,True,strong
 8642,Louis-Marin Bonnet,1736.0,1793.0,wd:Q1871431,Q1871431,1736,1793,True,True,strong
 8645,John David,1736.0,1793.0,met:john david||,,,,,,weak
@@ -4314,13 +4531,16 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 871,William Russell Sedgfield,1826.0,1902.0,wd:Q52305854,Q52305854,1826,1902,True,True,strong
 8712,Richard Hamilton,1922.0,2011.0,wd:Q159465,Q159465,1922,2011,True,True,strong
 8715,John Crome,1768.0,1821.0,wd:Q3503915,Q3503915,1768,1821,True,True,strong
+8718,Jacques François Saly,1717.0,1776.0,wd:Q2735088,Q2735088,1717,1776,True,,fuzzy 0.857
 8736,Anthony Nelme,,,wd:Q97576724,Q97576724,1622; 1681,1722,,,weak
+874,George H. Seeley,1880.0,1955.0,wd:Q780677,Q780677,1880,1955,True,,fuzzy 0.929
 8752,Samuel McIntire,1757.0,1811.0,wd:Q370420,Q370420,1757,1811,True,True,strong
 8762,Leon Bibel,1913.0,1995.0,wd:Q5575416,Q5575416,1912; 1913,1995,True,True,strong
 877,Herbert J. Seligmann,1891.0,1984.0,wd:Q52156728,Q52156728,1891,1984,True,True,strong
 8775,William Sharp,1900.0,1961.0,met:william sharp|1800|1900,,1800,1900,False,False,conflict
 8775,William Sharp,1900.0,1961.0,met:william sharp|1900|1961,,1900,1961,True,True,strong
 8775,William Sharp,1900.0,1961.0,wd:Q3568948,Q3568948,1749,1824,False,False,conflict
+8782,Walter Leroy Flint,1909.0,1991.0,wd:Q56033471,Q56033471,1909,1991,True,,fuzzy 1.0
 8799,Benjamin Pyne,,,wd:Q98963919,Q98963919,1648; 1693,1727; 1732,,,weak
 8802,Joseph-Charles Marin,1759.0,1834.0,wd:Q3184747,Q3184747,1759,1834,True,True,strong
 8820,Walter Rosenblum,1919.0,2006.0,wd:Q3565878,Q3565878,1919,2006,True,True,strong
@@ -4329,6 +4549,8 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 886,George Shadbolt,1819.0,1901.0,wd:Q5544446,Q5544446,1817; 1830,1901,True,True,strong
 889,Charles Sheeler,1883.0,1965.0,wd:Q624868,Q624868,1883,1965,True,True,strong
 8891,Henrik Wigström,1862.0,1923.0,wd:Q1369599,Q1369599,1862,1923,True,True,strong
+89,Linda S. Connor,1944.0,,wd:Q15459229,Q15459229,1944,,True,,fuzzy 0.923
+8911,Johan Viktor Aarne,1863.0,1934.0,wd:Q4054142,Q4054142,1863,1934,True,,fuzzy 0.944
 8914,Mikhail Evlampievich Perkhin,1860.0,1903.0,wd:Q1369109,Q1369109,1860,1903,True,True,strong
 8923,Anders Johan Nevalainen,1858.0,1933.0,wd:Q4315607,Q4315607,1858,1933,True,True,strong
 8943,Craig McPherson,1948.0,,wd:Q107399586,Q107399586,1948,,True,,strong
@@ -4336,6 +4558,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 8952,William H. Bell,1830.0,1910.0,wd:Q1755030,Q1755030,1830,1910,True,True,strong
 8963,Peter Bateman,1740.0,1825.0,met:peter bateman|1725|1825,,1725,1825,False,True,conflict
 8972,Félix Vallotton,1865.0,1925.0,wd:Q123740,Q123740,1865,1925,True,True,strong
+898,Arthur Siegel,1913.0,1978.0,wd:Q24704131,Q24704131,1913,1978,True,,fuzzy 0.929
 8989,Harvey Lewis,,1835.0,met:harvey lewis|1780|1835,,1780,1835,,True,weak
 8992,Samuel Kirk,1793.0,1872.0,wd:Q55721114,Q55721114,1793,1872,True,True,strong
 9002,Thomas Heming,1722.0,1801.0,met:thomas heming|1745|1773,,1745,1773,False,False,conflict
@@ -4353,6 +4576,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 9132,John Seymour,1738.0,1818.0,met:john seymour|1791|1816,,1791,1816,False,True,conflict
 9135,Thomas Seymour,1771.0,1848.0,wd:Q61764333,Q61764333,1771,1848,True,True,strong
 9146,Tucker Factory,,,wd:Q67044542,Q67044542,1826,1838,,,weak
+9153,Georgius Jacobius Johannes Van Os,1782.0,1861.0,met:george jacobus johannes van os|1782|1861,,1782,1861,True,,fuzzy 0.921
 9162,Pietro Lombardo,1435.0,1515.0,met:pietro lombardo or pietro di martino da carona|1435|1515,,1435,1515,True,True,strong
 9172,Andrea del Verrocchio,1435.0,1488.0,wd:Q183458,Q183458,1435,1488,True,True,strong
 9175,Jagoda Buic,1930.0,,wd:Q21550391,Q21550391,1930,2022,True,,weak
@@ -4395,6 +4619,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 9611,Mario Sironi,1885.0,1961.0,wd:Q643778,Q643778,1885,1961,True,True,strong
 9622,Philip Galle,1537.0,1612.0,wd:Q1379395,Q1379395,1537,1612,True,True,strong
 967,Paul Strand,1890.0,1976.0,wd:Q453839,Q453839,1890,1976,True,True,strong
+970,Karl F. Struss,1886.0,1981.0,wd:Q1351247,Q1351247,1886,1981,True,,fuzzy 0.917
 9707,Hans Leinberger,,,wd:Q896372,Q896372,1480; 1510,1530; 1531,,,weak
 9710,Master of Rabenden,,,met:master of rabenden|1500|1530,,1500,1530,,,weak
 9727,Veit Stoss,1445.0,1533.0,wd:Q163800,Q163800,1440; 1447,1533,True,True,strong
@@ -4404,7 +4629,6 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 976,John Stuart,1831.0,1907.0,met:john stuart|1831|1907,,1831,1907,True,True,strong
 9766,Jean de la Huerta,,,wd:Q1885156,Q1885156,1413,1462,,,weak
 979,Josef Sudek,1896.0,1976.0,wd:Q1356243,Q1356243,1896,1976,True,True,strong
-9793,Hendrik Dirk Kruseman van Elten,1829.0,1904.0,met:hendrik dirk kruseman van elten|1829|1904,,1829,1904,True,True,strong
 9793,Hendrik Dirk Kruseman van Elten,1829.0,1904.0,wd:Q1605029,Q1605029,1829,1904,True,True,strong
 98,Robert Demachy,1859.0,1936.0,wd:Q956823,Q956823,1859,1936,True,True,strong
 9817,Giunta di Tugio,1382.0,1450.0,met:giunta di tugio|1400|1466,,1400,1466,False,False,conflict
@@ -4413,6 +4637,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,entity_id,qid,cand_births,cand_death
 985,Hiroshi Sugimoto,1948.0,,wd:Q919236,Q919236,1948,,True,,strong
 9860,Ludwig Krug,1490.0,1532.0,wd:Q18508490,Q18508490,1483; 1488,1532,True,True,strong
 9863,Hans Daucher,1485.0,1538.0,wd:Q1579104,Q1579104,1480; 1486,1538,True,True,strong
+988,Frank Meadow Sutcliffe,1853.0,1941.0,wd:Q939537,Q939537,1853,1941,True,,fuzzy 0.913
 991,Maurice Tabard,1897.0,1984.0,wd:Q3143070,Q3143070,1897,1984,True,True,strong
 9922,Henri Rivière,1864.0,1951.0,wd:Q2731112,Q2731112,1864,1951,True,True,strong
 9925,Vija Celmins,1939.0,,wd:Q465777,Q465777,1938,,True,,strong

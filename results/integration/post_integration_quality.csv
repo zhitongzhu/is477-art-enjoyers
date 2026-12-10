@@ -1,0 +1,33 @@
+dimension,metric,value,notes
+accuracy,met_wikidata_birth_exact_agreement_pct,86.6,QID-linked Met artists with a birth year on both sides (n=17812)
+accuracy,met_wikidata_birth_within_2y_pct,91.0,
+accuracy,met_wikidata_death_within_2y_pct,92.2,n=16363
+accuracy,met_wikidata_links_with_date_conflict,2314,Identifier link kept; disagreement flagged in met_wikidata_links.csv
+accuracy,cross_museum_birth_exact_agreement_pct,92.7,Artists in both museums with a birth year in each (n=3508)
+completeness,cleveland_creator_links_with_wikidata_qid_pct,56.7,Share of artwork-creator links that carry a Wikidata QID after integration
+completeness,met_creator_links_with_wikidata_qid_pct,64.3,Share of artwork-creator links that carry a Wikidata QID after integration
+completeness,cleveland_distinct_artists,9064,
+completeness,cleveland_birth_year_known_museum_pct,76.0,
+completeness,cleveland_birth_year_known_after_wikidata_pct,76.0,
+completeness,cleveland_death_year_known_museum_pct,61.6,
+completeness,cleveland_death_year_known_after_wikidata_pct,61.6,
+completeness,cleveland_nationality_known_museum_pct,91.1,
+completeness,cleveland_citizenship_known_wikidata_pct,34.0,
+completeness,met_distinct_artists,62450,
+completeness,met_birth_year_known_museum_pct,75.8,
+completeness,met_birth_year_known_after_wikidata_pct,76.5,
+completeness,met_death_year_known_museum_pct,69.7,
+completeness,met_death_year_known_after_wikidata_pct,70.5,
+completeness,met_nationality_known_museum_pct,84.4,
+completeness,met_citizenship_known_wikidata_pct,27.6,
+completeness,cleveland_creators_linked_pct,39.3,confirmed + probable_fuzzy out of named Cleveland creators
+completeness,cleveland_creators_unmatched,4633,Mostly Cleveland-only artists; Wikidata pull was seeded from Met QIDs
+consistency,integrated_rows_equal_source_links,True,536240 rows vs 536240 Met + Cleveland creator links (no join inflation)
+consistency,duplicate_artwork_creator_keys,0,
+consistency,unified_artists_with_more_than_one_qid,0,
+consistency,artist_table_unique_ids,True,
+consistency,cross_museum_nationality_agreement_pct,87.2,"Exact text agreement for artists in both museums (n=3464); differences are often vocabulary, e.g. 'American' vs 'American, born Germany'"
+consistency,wikidata_artists_with_multiple_citizenships,2462,Kept as one '; '-separated field so counts are not inflated
+timeliness,met_artists_alive_per_met_but_deceased_per_wikidata,475,Met record has no end date (or 9999) while Wikidata records a death: museum data lags
+timeliness,of_which_died_2020_or_later,114,
+timeliness,source_snapshots,Met MetObjects.csv and Cleveland data.json: bulk open-access snapshots (SHA-256 pinned); Wikidata: SPARQL pull 2026-11,Fixed snapshots make results reproducible but not live

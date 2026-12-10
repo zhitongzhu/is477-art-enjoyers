@@ -16,10 +16,11 @@
     "creator_mentions": 479195,
     "anonymous_mentions": 17637,
     "misaligned_multi_value_rows": 0,
-    "mentions_with_qid": 296576,
-    "distinct_artist_keys": 62475,
+    "mentions_with_qid": 296625,
+    "distinct_artist_keys": 62450,
     "distinct_qids": 20137,
-    "artist_keys_without_qid": 42338,
+    "artist_keys_without_qid": 42313,
+    "no_qid_records_merged_into_qid_records": 25,
     "cells_with_more_than_one_qid_for_one_creator": 0
   },
   "wikidata": {
@@ -46,36 +47,39 @@
     "creator_ids_confirmed_to_an_entity_shared_with_another_id": 107
   },
   "cleveland_match_status": {
-    "unmatched": 4862,
+    "unmatched": 4633,
     "confirmed": 3358,
-    "ambiguous": 905,
+    "ambiguous": 906,
+    "probable_fuzzy": 228,
     "excluded_anonymous": 10
   },
   "cleveland_match_reasons": {
     "ambiguous | same name but a year disagrees beyond tolerance (data error or different person)": 292,
     "ambiguous | same name, insufficient dates to confirm": 613,
-    "confirmed | name + birth/death years agree": 3276,
+    "ambiguous | several similar-name candidates with agreeing dates": 1,
+    "confirmed | name + birth/death years agree": 3280,
     "confirmed | name + birth/death years agree (1 other same-name candidate(s) rejected/weak)": 58,
     "confirmed | name + birth/death years agree (2 other same-name candidate(s) rejected/weak)": 7,
     "confirmed | name + birth/death years agree (3 other same-name candidate(s) rejected/weak)": 6,
     "confirmed | name + birth/death years agree (6 other same-name candidate(s) rejected/weak)": 1,
-    "confirmed | name + birth/death years agree; 2 Met records for the same person (Met-side duplicates)": 9,
+    "confirmed | name + birth/death years agree; 2 Met records for the same person (Met-side duplicates)": 5,
     "confirmed | name + birth/death years agree; 3 Met records for the same person (Met-side duplicates)": 1,
     "excluded_anonymous | anonymous/unknown creator": 10,
-    "unmatched | no Met/Wikidata name match": 4862
+    "probable_fuzzy | similar name (fuzzy) + birth/death years agree": 228,
+    "unmatched | no Met/Wikidata name match": 4633
   },
   "completeness_by_distinct_artist": {
     "cleveland": {
-      "distinct_artists": 9071,
+      "distinct_artists": 9064,
       "birth_year_known_museum_pct": 76.0,
       "birth_year_known_after_wikidata_pct": 76.0,
       "death_year_known_museum_pct": 61.6,
       "death_year_known_after_wikidata_pct": 61.6,
       "nationality_known_museum_pct": 91.1,
-      "citizenship_known_wikidata_pct": 32.0
+      "citizenship_known_wikidata_pct": 34.0
     },
     "met": {
-      "distinct_artists": 62475,
+      "distinct_artists": 62450,
       "birth_year_known_museum_pct": 75.8,
       "birth_year_known_after_wikidata_pct": 76.5,
       "death_year_known_museum_pct": 69.7,
@@ -86,7 +90,11 @@
   },
   "integrated_rows": 536240,
   "overlap": {
-    "confirmed_cleveland_creators_in_met": 3358,
-    "of_which_with_qid": 3119
+    "confirmed_cleveland_creator_ids": 3358,
+    "probable_fuzzy_cleveland_creator_ids": 228,
+    "distinct_artists_in_both_museums": 3525,
+    "distinct_artists_in_both_with_qid": 3253,
+    "distinct_artists_met_only": 58925,
+    "distinct_artists_cleveland_only": 5539
   }
 }

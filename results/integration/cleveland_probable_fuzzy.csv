@@ -1,0 +1,229 @@
+cle_creator_id,cle_name,cle_birth,cle_death,match_status,reason,matched_entity_id,matched_qid,n_name_candidates,fuzzy_score
+10162,Dirk Vellert,1480.0,1547.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q501963,Q501963,0,0.96
+11603,Fra Bartolommeo,1472.0,1517.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7780,Q7780,0,0.966
+1210,Rudy O. Pozzatti,1925.0,2021.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:rudy pozzatti|1925|2021,,0,0.929
+12408,Theodor van Thulden,1606.0,1669.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q260817,Q260817,0,0.974
+12411,Sebastian Vrancx,1573.0,1647.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q976386,Q976386,0,0.97
+12414,Johann Martin von Rohoden,1778.0,1868.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q319579,Q319579,0,0.98
+12653,George Kolbe,1877.0,1947.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q561283,Q561283,0,0.957
+12749,Gerhard Wilhelm von Reutern,1794.0,1865.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1346226,Q1346226,0,0.982
+12767,Edward Jakob von Steinle,1810.0,1886.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q85077,Q85077,0,0.958
+13024,Philips de Koninck,1619.0,1688.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q166379,Q166379,0,0.909
+13205,Vassily Kandinsky,1866.0,1944.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q61064,Q61064,0,0.97
+13387,Hippolyte Jean Flandrin,1809.0,1864.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q472235,Q472235,0,0.878
+13436,Jean-Baptiste Marie Hüet,1745.0,1811.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2221472,Q2221472,0,0.857
+13980,Josef Maria Olbrich,1867.0,1908.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q44911,Q44911,0,0.923
+1408,Camille Pissarro Orovida,1893.0,1968.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7103894,Q7103894,0,1.0
+14153,Richard Beatty,1899.0,1961.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:richard r beatty|1899|1961,,0,0.933
+1420,Frederick Landseer Maur Griggs,1876.0,1938.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q5423942,Q5423942,0,0.909
+1462,Fredrick Nash,1782.0,1856.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q16066222,Q16066222,0,0.963
+14653,Arthur Burdett Frost I,1851.0,1928.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2865030,Q2865030,0,0.952
+14679,Mahonri MacIntosh Young,1877.0,1957.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6734820,Q6734820,0,0.979
+1489,Edwin Henry Landseer,1802.0,1873.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q328369,Q328369,0,0.909
+1516,John Fullylove,1845.0,1908.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q13479275,Q13479275,0,0.966
+1521,Garden William Fraser,1856.0,1921.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q43130394,Q43130394,0,1.0
+15215,Antonello Gaggini,1478.0,1536.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q578295,Q578295,0,0.97
+15373,Augustus Peck,1906.0,1975.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q56033537,Q56033537,0,0.929
+15553,Louis Wolchonock,1898.0,1973.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q43140051,Q43140051,0,0.968
+16443,Henry Auguste,1759.0,1816.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q12053067,Q12053067,0,0.923
+16701,Ludovico Cardi Cigoli,1559.0,1613.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q928350,Q928350,0,1.0
+1697,Anne-Louis Girodet de Roucy-Trioson,1767.0,1824.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q433434,Q433434,0,0.852
+17008,Victor D. Brenner,1871.0,1924.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q5762066,Q5762066,0,0.889
+1712,Narcisse Diaz de la Peña,1807.0,1876.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q724140,Q724140,0,0.857
+17415,John F. Flanagan,1865.0,1952.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q13425343,Q13425343,0,0.929
+17436,Henri Nocq,1868.0,1942.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15970866,Q15970866,0,0.9
+17596,Richard A. Loederer,1894.0,1981.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:richard loederer|1894|1981,,0,0.941
+17691,Joseph Emile Renier,1887.0,1966.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q52156592,Q52156592,0,0.882
+17742,Carl L. Schmitz,1900.0,1967.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q52150945,Q52150945,0,0.923
+17770,Richard Henry Recchia,1885.0,1983.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q52156532,Q52156532,0,0.895
+17803,Rene P. Chambellan,1893.0,1955.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2206097,Q2206097,0,0.919
+17833,Thomas Lo Medico,1904.0,1985.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7789892,Q7789892,0,0.941
+18938,Emile Antoine Bourdelle,1861.0,1929.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q314350,Q314350,0,1.0
+19024,Leza S. McVey,1907.0,1984.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6538174,Q6538174,0,0.909
+19249,Cornelis Pronck,1691.0,1759.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2726659,Q2726659,0,0.966
+19359,Victor D. Salvatore,1884.0,1965.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q97103911,Q97103911,0,0.941
+19417,C. Francesco Antommarchi,1780.0,1838.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q714001,Q714001,0,0.955
+19615,Karel I van Mander,1548.0,1606.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q206173,Q206173,0,1.0
+19667,Nicholas Henneman,1813.0,1898.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1726164,Q1726164,0,0.941
+19936,J. Craig Annan,1864.0,1946.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2138560,Q2138560,0,0.867
+19942,Alice M. Boughton,1866.0,1943.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q440673,Q440673,0,0.933
+19972,A. Horsley Hinton,1863.0,1908.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4722889,Q4722889,0,0.865
+19978,Dominicus Auliczek,1734.0,1804.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1237737,Q1237737,0,0.944
+20539,Harald Nielsen,1892.0,1977.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:harold nielsen|1892|1977,,0,0.929
+21067,Samuel II Drowne,1749.0,1815.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:samuel drowne|1749|1815,,0,0.897
+21165,William IV Moulton,1772.0,1861.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q98059556,Q98059556,0,1.0
+21212,Joseph III Moulton,1744.0,1816.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:joseph moulton|1744|1816,,0,0.875
+22154,Hieronymous Bosch,1450.0,1516.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q130531,Q130531,0,0.97
+22160,Bartholomeus Breenberg,1599.0,1657.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q809318,Q809318,0,0.978
+22218,John L. Moore,1939.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6249287,Q6249287,0,0.909
+22405,Adrian van der Cabel,1631.0,1705.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q11879,Q11879,0,0.976
+22479,Carlo Innocenzo Carlone,1686.0,1775.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1041995,Q1041995,0,0.957
+22607,Cornelis de Visscher,1628.0,1658.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q542383,Q542383,0,0.919
+22891,Michael Sweerts,1618.0,1664.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1342328,Q1342328,0,0.933
+23028,Peeter Baltens,1527.0,1584.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2094227,Q2094227,0,0.929
+23065,Peeter Bout,1658.0,1719.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q112250,Q112250,0,0.909
+2307,Jacopo del Sellaio,1441.0,1493.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2525549,Q2525549,0,0.914
+23139,Frans Crabbe van Esplegem,1480.0,1552.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1445420,Q1445420,0,0.98
+23146,Jacobus Neeffs,1610.0,1660.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2418563,Q2418563,0,0.963
+23197,Pieter I de Jode,1570.0,1634.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q724760,Q724760,0,1.0
+232,Col. Thomas Biggs,1822.0,1905.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:thomas biggs|1822|1905,,0,0.857
+23206,Jan I Sadeler,1550.0,1600.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3161745,Q3161745,0,0.917
+23209,Maarten de Vos,1532.0,1603.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q555022,Q555022,0,0.929
+23212,Pierre Louis van Schuppen,1627.0,1702.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3388039,Q3388039,0,0.92
+2386,Francisco de Goya,1746.0,1828.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q5432,Q5432,0,0.903
+24009,Lorenzo Lolli,1612.0,1691.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q52149197,Q52149197,0,0.96
+2432,Bartholomaeus Spranger,1546.0,1611.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q447682,Q447682,0,0.977
+25137,William E. Lescaze,1896.0,1969.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q550725,Q550725,0,0.938
+2535,Albert Bouts,1451.0,1549.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q380743,Q380743,0,0.96
+25803,Gottfried Bernhard Götz,1708.0,1774.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1539111,Q1539111,0,0.978
+25822,Johannes Ladenspelder,1512.0,1561.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q21175939,Q21175939,0,0.95
+25912,Ferdinand I Piloty,1786.0,1844.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q884266,Q884266,0,0.941
+25946,Georg Philipp I Rugendas,1666.0,1742.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q459054,Q459054,0,0.957
+25995,Mathis Zündt,1498.0,1572.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6791628,Q6791628,0,0.923
+26313,Carl Wilhelm I Kolbe,1757.0,1835.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1041108,Q1041108,0,0.947
+26320,Carl Köpping,1848.0,1914.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q168340,Q168340,0,0.917
+26492,Antonio Tapies,1923.0,2012.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q158099,Q158099,0,0.963
+2653,Ambrosius Bosschaert,1573.0,1621.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2251965,Q2251965,0,0.93
+2662,Asher B. Durand,1796.0,1886.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q391608,Q391608,0,0.875
+26787,Richard II Cooper,1740.0,1814.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7324877,Q7324877,0,1.0
+268,Mathew Brady,1823.0,1896.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q187850,Q187850,0,0.923
+27242,Antonio Domenico Gabbiani,1652.0,1726.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1083096,Q1083096,0,0.958
+27365,William Humphreys,1794.0,1865.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:william humphrys|1794|1865,,0,0.97
+27485,Robert Kerr Porter,1777.0,1842.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2701225,Q2701225,0,0.971
+27500,Samuel William I Reynolds,1773.0,1835.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3471270,Q3471270,0,0.958
+27821,T. Frantisek Simon,1877.0,1942.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q322089,Q322089,0,0.895
+27939,C. Pál Molnár,1894.0,1981.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q509411,Q509411,0,1.0
+28089,Josse Amman,1539.0,1591.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q116240,Q116240,0,0.857
+28095,Nikolaus Manuel Deutsch,1484.0,1530.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q670805,Q670805,0,0.978
+28208,Benoit II Audran,1700.0,1772.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4890151,Q4890151,0,1.0
+28293,Tsugouharu Foujita,1886.0,1968.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q261846,Q261846,0,0.971
+2849,Melchior de Hondecoeter,1636.0,1695.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q304411,Q304411,0,0.978
+2858,Maerten van Heemskerck,1498.0,1574.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q538350,Q538350,0,0.955
+28763,Alfred Brunet-Debaines,1845.0,1939.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4722175,Q4722175,0,0.88
+28832,Joseph Guillaume Bourdet,1799.0,1869.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q27179285,Q27179285,0,0.889
+28838,Baron Louis Albert Guillain Bacler d'Alber,1761.0,1824.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q535751,Q535751,0,0.988
+28850,Alolphe-Marie-Timothée Beaufrère,1876.0,1960.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2824771,Q2824771,0,0.969
+28956,Othone Coubine,1883.0,1969.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1342949,Q1342949,0,0.963
+290400,Raja Deen Dayal,1844.0,1905.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1182338,Q1182338,0,0.867
+291443,Ira W. Martin,1886.0,1960.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q43133923,Q43133923,0,0.909
+29265,Dominique Vivant Denon,1747.0,1825.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q468618,Q468618,0,0.88
+2927,Govaert Flinck,1615.0,1660.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q550401,Q550401,0,0.963
+29332,Clémente Pruche,1831.0,1870.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:clement pruche|1831|1870,,0,0.966
+29388,Pierre Charles Trémolière,1703.0,1739.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2093300,Q2093300,0,0.98
+29440,Giovanni Battista III Natali,1698.0,1765.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3766719,Q3766719,0,1.0
+29455,Domenico I Piola,1627.0,1703.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1054362,Q1054362,0,0.933
+29542,Jean-Baptiste I Monnoyer,1636.0,1699.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3087909,Q3087909,0,0.957
+296,Col. Alfred Capel-Cure,1826.0,1896.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4722421,Q4722421,0,0.895
+29851,Adlophe Lalauze,1838.0,1906.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2824851,Q2824851,0,0.933
+29867,Nicolas Delaunay,1739.0,1792.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q19629062,Q19629062,0,0.97
+29963,James E. Allen,1894.0,1964.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q47868857,Q47868857,0,0.917
+3002,Otto H. Bacher,1856.0,1909.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q18511902,Q18511902,0,0.867
+3014,Ralph A. Blakelock,1847.0,1919.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1353482,Q1353482,0,0.872
+30216,Reynold Weidenaar,1915.0,1985.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:reynold henry weidenaar|1915|1985,,0,0.85
+30589,Walesse Ting,1929.0,2010.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2095915,Q2095915,0,0.917
+306823,Jeffrey Whetstone,1968.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:jeff whetstone|1968|,,0,0.903
+307577,Rong Rong,1968.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:rongrong|1968|,,0,0.941
+308570,Paul Remmey,1903.0,1957.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:paul b remmey|1903|1957,,0,0.917
+30947,Will Carqueville,1871.0,1946.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15607287,Q15607287,0,0.914
+3113,Charles W. Hawthorne,1872.0,1930.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2153269,Q2153269,0,0.864
+312171,"Jan van der Straet, called Johannes Stradanus",1523.0,1605.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q143595,Q143595,0,0.886
+31244,Julius J. Lankes,1884.0,1960.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6106096,Q6106096,0,0.909
+31798,Stephen Alonso Schoff,1818.0,1905.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7608580,Q7608580,0,0.952
+31855,Alan J. Shields,1944.0,2005.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2636828,Q2636828,0,0.923
+32072,John Bradley Storrs,1885.0,1956.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3110301,Q3110301,0,0.864
+32126,William George Reindel,1871.0,1948.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:wilhelm georg reindel|1871|1948,,0,0.884
+3240,William L. Picknell,1854.0,1897.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q8014260,Q8014260,0,0.923
+3276,Charles Hasslewood Shannon,1863.0,1937.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q5078832,Q5078832,0,0.98
+329325,Nicolaus Knupfer,1603.0,1655.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q936917,Q936917,0,0.938
+32957,Alexander Zerdin Kruse,1890.0,1972.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q77577084,Q77577084,0,0.978
+33186,R. Stephens Wright,1903.0,1991.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:redmond stephens wright|1903|1991,,0,0.85
+33343,Victoria Ebbels Hutson Huntley,1900.0,1971.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7926791,Q7926791,0,0.868
+33687,S. Chatwood Burton,1881.0,1947.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q105716744,Q105716744,0,0.872
+33908,William Fowler Hopson,1849.0,1935.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:william f hopson|1849|1935,,0,0.865
+34752,Utagawa Toyokuni,1769.0,1825.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q950316,Q950316,0,0.941
+3494,Hugh M. Kepets,1946.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:hugh kepets|1946|,,0,0.917
+35,Felice A. Beato,1832.0,1909.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q318352,Q318352,0,0.923
+35537,Rai Sanyō,1780.0,1832.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:rai san yo|1780|1832,,0,0.947
+36062,Sekine Yoshio,1922.0,1989.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:yoshio sekine|1922|1989,,0,1.0
+36303,Hendrik Goudt,1583.0,1648.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2101519,Q2101519,0,0.963
+3664,Martha S. Baker,1871.0,1911.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q21995239,Q21995239,0,0.875
+36645,Dr. John Murray,1809.0,1898.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:john murray|1809|1898,,0,0.88
+3691,John I Smart,1741.0,1811.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6258207,Q6258207,0,0.909
+369784,Rosamond Purcell,1942.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q55219295,Q55219295,0,0.941
+37016,J. H. Bufford,1810.0,1870.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6238757,Q6238757,0,0.88
+3774,Anne-Marie Fragonard,1745.0,1823.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q8309899,Q8309899,0,1.0
+380589,George Balthazar Probst,1732.0,1801.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q18508223,Q18508223,0,0.933
+38323,Jean-Baptist Frénet,1814.0,1889.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3164095,Q3164095,0,0.974
+38659,Léonard Missone,1870.0,1943.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1879485,Q1879485,0,0.933
+38830,Jean I Bérain,1640.0,1711.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1373528,Q1373528,0,0.917
+38844,Louis Carmontelle,1717.0,1806.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q982053,Q982053,0,0.919
+394835,Lai Fong,1839.0,1890.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q19361378,Q19361378,0,0.941
+3989,Charles Burchfield,1893.0,1967.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3349279,Q3349279,0,0.947
+40057,Nicolas-François Chifflart,1825.0,1901.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3084252,Q3084252,0,1.0
+4019,Sydney Goodman,1936.0,2013.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q20873014,Q20873014,0,0.929
+40207,Edward H. Potthast,1857.0,1927.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1252045,Q1252045,0,0.895
+40633,Pieter II Stevens,1567.0,1624.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3388025,Q3388025,0,0.903
+41028,Sebastian Conca,1680.0,1764.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q774781,Q774781,0,0.968
+41163,Albert de Belleroche,1864.0,1944.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:albert belleroche|1864|1944,,0,0.919
+41357,Jean-Claude-Richard Saint-Non,1727.0,1791.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2305074,Q2305074,0,0.951
+439287,George Frederick Watts,1817.0,1904.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q183245,Q183245,0,0.977
+44732,Robert van Audenaerd,1663.0,1743.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4072372,Q4072372,0,0.976
+448403,Godefroy Engelman,1788.0,1839.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q943172,Q943172,0,0.971
+454599,August Clot,1858.0,1936.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2871130,Q2871130,0,0.957
+45694,James-Baylie Allen,1803.0,1876.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6129509,Q6129509,0,0.944
+45703,James Tilbitts Willmore,1800.0,1863.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6144273,Q6144273,0,0.933
+463,Paul B. Haviland,1880.0,1950.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2580510,Q2580510,0,0.929
+4642,Balthasar Peruzzi,1481.0,1536.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q177213,Q177213,0,0.857
+46600,Jeffrey A. Wolin,1951.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:jeffrey wolin|1951|,,0,0.929
+46665,John A. De Martelly,1903.0,1979.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:john s de martelly|1903|1979,,0,0.889
+4817,William Doyle,1769.0,1828.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q12056590,Q12056590,0,0.867
+4828,Paul J. Stankard,1943.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:paul stankard|1943|,,0,0.929
+4850,Flora C. Mace,1949.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q106629607,Q106629607,0,0.909
+51244,Louis Henri Sullivan,1856.0,1924.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q243240,Q243240,0,0.95
+5131,Henri Cros,1840.0,1907.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3132707,Q3132707,0,0.9
+51380,Fujita Kyōhei,1921.0,2004.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:kyohei fujita|1921|2004,,0,1.0
+52991,Alan Crane,1901.0,1969.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q52157007,Q52157007,0,0.909
+53011,Johan Ulrich Krauss,1655.0,1719.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1291903,Q1291903,0,0.947
+53797,Johann Andreas Graf,1637.0,1701.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q19610048,Q19610048,0,0.974
+54166,Wong Wucius,1936.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6168386,Q6168386,0,1.0
+5449,Wenzel Jamnitzer I,1508.0,1585.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q90247,Q90247,0,0.941
+547,Heinrich Kuehn,1866.0,1944.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q69758,Q69758,0,0.963
+5494,Hans R. Reinhart,1500.0,1581.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1581970,Q1581970,0,0.929
+55820,William E. Williams,1950.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q42315098,Q42315098,0,0.9
+55823,Rosalind Solomon,1930.0,2025.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7367254,Q7367254,0,0.889
+58167,Michael Lasne,1590.0,1667.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3215949,Q3215949,0,0.96
+58375,Hendrick Hondius,1573.0,1650.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q926814,Q926814,0,0.941
+58490,Robert A. Pruitt,1975.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q106819353,Q106819353,0,0.929
+60139,Pierre Henri Puiseaux,1855.0,1928.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q984602,Q984602,0,0.976
+60240,Walter L. Palmer,1854.0,1932.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15104966,Q15104966,0,0.882
+60526,William Hentschel,1892.0,1962.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q94536805,Q94536805,0,0.944
+610,Rev. John Richardson Major,1821.0,1871.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:john richardson major|1821|1871,,0,0.913
+61299,Thomas Guff Lupton,1791.0,1873.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q7790086,Q7790086,0,0.944
+61535,Ricard Guinó,1890.0,1973.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:richard guino|1890|1973,,0,0.96
+615638,Mario Albertinelli,1474.0,1515.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q436823,Q436823,0,0.923
+6160,Adolph Dehn,1895.0,1968.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4684075,Q4684075,0,0.857
+63016,Qi Sheng,1965.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:sheng qi|1965|,,0,1.0
+64399,"Choying Dorje, the Tenth Black Hat Karmapa",1604.0,1674.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:choying dorje the tenth karmapa|1604|1674,,0,0.861
+66765,Frédéric Schall,1752.0,1825.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3165987,Q3165987,0,0.857
+67454,August Delâtre,1822.0,1907.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15969950,Q15969950,0,0.966
+681232,Neil S. Winokur,1945.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:neil winokur|1945|,,0,0.923
+6834,John B. Flannagan,1895.0,1942.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q6233387,Q6233387,0,0.933
+695993,Cornelia Thomson,1970.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:cornelia thomsen|1970|,,0,0.938
+699642,Julie H. Beers,1835.0,1913.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q20440976,Q20440976,0,0.897
+711,William J. Mullins,1860.0,1917.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q54944467,Q54944467,0,0.895
+716,Eadweard J. Muybridge,1830.0,1904.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q190568,Q190568,0,0.947
+716047,Constance Fredericka Gordon Cumming,1837.0,1924.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:constance frederica gordon cumming|1837|1924,,0,0.986
+7558,William Frend De Morgan,1839.0,1917.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q3568633,Q3568633,0,0.85
+7625,Ike Taiga,1723.0,1776.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2661041,Q2661041,0,0.857
+7658,Jean Baptiste fils Lelarge,1743.0,1802.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q55097605,Q55097605,0,0.902
+7832,John Biggers,1924.0,2001.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15516987,Q15516987,0,0.923
+8624,John I Bacon,1740.0,1799.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q918565,Q918565,0,0.909
+8718,Jacques François Saly,1717.0,1776.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q2735088,Q2735088,0,0.857
+874,George H. Seeley,1880.0,1955.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q780677,Q780677,0,0.929
+8782,Walter Leroy Flint,1909.0,1991.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q56033471,Q56033471,0,1.0
+89,Linda S. Connor,1944.0,,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q15459229,Q15459229,0,0.923
+8911,Johan Viktor Aarne,1863.0,1934.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q4054142,Q4054142,0,0.944
+898,Arthur Siegel,1913.0,1978.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q24704131,Q24704131,0,0.929
+9153,Georgius Jacobius Johannes Van Os,1782.0,1861.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,met:george jacobus johannes van os|1782|1861,,0,0.921
+970,Karl F. Struss,1886.0,1981.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q1351247,Q1351247,0,0.917
+988,Frank Meadow Sutcliffe,1853.0,1941.0,probable_fuzzy,similar name (fuzzy) + birth/death years agree,wd:Q939537,Q939537,0,0.913

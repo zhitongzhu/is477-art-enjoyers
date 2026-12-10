@@ -1,0 +1,5 @@
+# Keep data files byte-identical on every OS so SHA-256 checks pass.
+# Without this, Git on Windows converts line endings and the hash changes.
+data/raw/*.json -text
+data/raw/*.csv -text
+data/raw/*.txt -text
