@@ -343,17 +343,21 @@ clean Python environment remain to be completed.
 
 ## Challenges
 
-**Record linkage without shared identifiers.**
+### Data Acquisition and Storage
 
-- *Met IDs:* the Met's own artist ID (`Constituent ID`) turned out to be unusable as a key so we keyed Met artists on Wikidata QIDs instead.
+One of the first challenges we encountered was acquiring the Cleveland Museum of Art dataset. When we initially tried to retrieve the data through API pagination, we found that there were duplicate artwork identifiers. We resolved this by switching to the official bulk JSON dataset. Another challenge was that both museum datasets were too large to upload directly to GitHub so we stored them in Box.
 
-- *Cleveland:* Cleveland has no artist QIDs. As our TA warned, aligning its artists with Wikidata required name and birth date logic. An exact name rule alone would have merged different people with the same name so every link also needs agreeing birth and death years.
+### Missing and Inconsistent Data
 
-- *Fuzzy matching:* a second, fuzzy stage recovers spelling variants ("Vassily"/"Vasily Kandinsky", "Eadweard J. Muybridge").
+When conducting our preliminary data quality assessment, we realized how much artist information was missing across the three datasets. This included artist nationalities, birth and death years, and Wikidata identifiers. We also found inconsistent date formats and instances where an artist's death year preceded their birth year. While we were able to standardize date formats and address placeholder values, it was difficult to determine how to handle conflicting information. We decided to flag these issues rather than make assumptions about which values were correct, as we did not want to introduce additional inaccuracies into our datasets.
 
-- *Conflicting dates:* some records disagree on dates. For example Walt Kuhn born 1877 in Wikidata but 1880 in Cleveland. These are kept as ambiguous rather than guessed.
+### Record Linkage
 
-- *Many-to-many risk:* artists with several citizenships could have multiplied artwork counts. We kept citizenships in one field and asserted row counts after every join.
+One of the biggest challenges of our project was finding a way to match artists across the three datasets. We initially considered using the Met's Constituent ID but found that it was not a reliable identifier. While we were able to use Wikidata identifiers for many Met artists, Cleveland did not provide these identifiers. This meant that we had to find another way to match artists using their names and biographical information. We also had to account for differences in spelling and the possibility that two different artists could have the same name. To address this, we incorporated birth and death years into our matching criteria and used fuzzy matching to identify potential matches.
+
+### Conflicting Information and Duplicates
+
+We also encountered artists with conflicting biographical information, multiple citizenships, and multiple creator identifiers. One concern was that artists with multiple citizenships could be counted more than once during integration, which would affect our analysis. We addressed this by storing multiple citizenships within a single field and checking our row counts throughout the integration process.
 
 ## Future Work
 
