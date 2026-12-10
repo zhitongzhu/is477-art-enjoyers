@@ -13,17 +13,67 @@
 - Documented the matching rules and data dictionary.
 
 **Jared: Data Acquisition and Storage**
+
 - Acquired and organized datasets from the Metropolitan Museum of Art, Cleveland Museum of Art, and Wikidata.
+
 - Developed scripts/acquire_met.py, scripts/acquire_cleveland.py, and scripts/acquire_wikidata.py to retrieve source data.
+
 - Implemented automated Box downloads for large datasets and SHA-256 checksum verification to ensure data integrity.
+
 - Documented dataset sources, formats, licensing, storage, and acquisition challenges in docs/data_sources.md.
+
 - Tested the acquisition and verification processes alongside the integration and post-integration quality assessment scripts.
   
 **Bernice: Data Quality Assessment and Cleaning:**
+
 - Assessed all three datasets across accuracy, completeness, consistency, and timeliness.
+
 - Developed scripts for data cleaning, quality reassessment, and before-and-after quality comparison.
+
 - Updated `run_all.py` to incorporate source-level cleaning before integration and successfully tested the complete workflow.
+
 - Documented quality findings, cleaning procedures, and remaining limitations in `README.md`, `docs/data_cleaning.md`, and `docs/workflow.md`.
+
+**Tongxin: Workflow Automation, Analysis, and Documentation**
+
+- Developed `run_all.py`, which runs every stage of the workflow in order, from the Box download to the visualizations.
+
+- Wrote `scripts/analyze_data.py` and `scripts/visualize.py` for the four research questions and their charts.
+
+- Wrote the Findings section and maintained the workflow documentation (`docs/workflow.md`) and data dictionary (`docs/data_dictionary.md`).
+
+
+## Summary
+
+Museums decide which artists the public sees and their collection records shape how art history is studied. This project asks how artists from different national and historical backgrounds are represented in two major American art museums, the Metropolitan Museum of Art (the Met) and the Cleveland Museum of Art, and how much an open knowledge base, Wikidata, can improve the biographical information behind those collections.
+
+We combine three public CC0-licensed sources. The Met's open access collection file has 503,378 artwork records. Cleveland's open access file has 68,819 artwork records with nested creator information. A Wikidata extract describes 19,665 artists with birth dates, death dates, and countries of citizenship. The museums record artist names, nationalities, and life dates in different formats and with different identifiers so answering our questions required the full curation chain taught in this course rather than a simple join.
+
+Our research questions are:
+
+1. How does the distribution of artists by nationality differ between the Met and the Cleveland Museum of Art?
+
+2. How does the representation of artists from different nationalities vary across historical time periods?
+
+3. Which artists appear in both collections, and how does the number of their artworks differ between the museums?
+
+4. How complete and consistent is artist information across the museum datasets, and how much can Wikidata improve it?
+
+The workflow is automated by a single orchestrator, [`run_all.py`](run_all.py) which runs ten single purpose scripts in order. It downloads the two large museum files from a shared Box folder and verifies all three datasets against SHA-256 checksums. It then assesses the quality of each source on accuracy, completeness, consistency and timeliness, and cleans the data. Placeholder and impossible dates become missing values, date formats are standardized, and timing conflicts are flagged rather than deleted. The cleaned files are integrated at the artist level by record linkage. Met artists are linked to Wikidata through their Wikidata identifiers, and Cleveland creators, who have no shared identifier, are matched on standardized name plus birth and death year, with a fuzzy name stage for spelling variants. A post integration quality assessment checks the result and the final scripts compute the analysis and draw four charts.
+
+Integration produced 536,240 artwork creator links, 62,450 distinct Met artists and 9,064 distinct Cleveland artists. The checks show the integration is sound. The integrated table has exactly as many rows as the source links, no artwork creator key is duplicated, linked Met and Wikidata records agree on birth year within two years in 91.1% of cases, and all 71 hand checked links were correct.
+
+The main findings are:
+
+- **Nationality:** American artists are the largest known group in both museums, 23.97% of Met artists and 33.98% of Cleveland artists. British artists are better represented at the Met (14.93% vs 8.08%), while Cleveland has higher shares of Japanese and Chinese artists.
+
+- **Time periods:** Italian artists lead in 1500–1699, British artists lead at the Met and French artists at Cleveland in the 1700s, and American artists dominate after 1950, reaching about 60% of Cleveland's artists.
+
+- **Shared artists:** 3,526 artists appear in both collections, often with very different depth. Walker Evans has 7,888 artworks at the Met but 8 at Cleveland.
+
+- **Wikidata enrichment:** gains were modest. Met birth year completeness rose from 76.13% to 76.65%, Cleveland saw no gain in life years, and citizenship was added for 27.6% of Met and 34.0% of Cleveland artists.
+
+The largest limitation is that our Wikidata extract was seeded from Met identifiers, so 4,633 Cleveland creators remain unmatched. These results describe the collection records we analyzed, not the museums' full acquisition histories or the artists' actual identities.
 
 ## Data Integration
 
@@ -305,6 +355,16 @@ An uninterrupted execution of the updated workflow and
 reproducibility testing in a fresh repository clone and
 clean Python environment remain to be completed.
 
+**Update (December 9, 2026):** Source-level cleaning is now part of the workflow: [`run_all.py`](run_all.py) runs ten stages, with cleaning before integration. The full workflow was then tested from a fresh clone of the repository:
+
+- all ten stages completed successfully in under two minutes, with the museum files already present in `data/raw/` (the Box download step verified their checksums and skipped re-downloading)
+
+- all three source datasets passed SHA-256 verification
+
+- the regenerated integration, quality, cleaning and analysis results were identical to the committed files.
+
+The only differences were the PNG chart files (different bytes, same content) and the row order of tied artists in `results/analysis/shared_artists.csv` (same 3,526 rows and counts).
+
 
 ## Challenges
 
@@ -332,10 +392,68 @@ clean Python environment remain to be completed.
 
 ## Reproducing
 
-```bash
-python scripts/integrate.py            # integration and record linkage (~1 min)
-python scripts/assess_integration.py   # post-integration quality assessment
-```
+## Reproducing
+
+These steps reproduce every result from a fresh clone. You need Python 3.10 or newer, about 2 GB of free disk space, and an internet connection (the workflow downloads the two museum files from Box).
+
+**1. Clone the repository and check out the final release**
+
+````bash
+git clone https://github.com/zhitongzhu/is477-art-enjoyers.git
+cd is477-art-enjoyers
+git checkout final-project
+````
+
+**2. Create a virtual environment and install the dependencies** from [`requirements.txt`](requirements.txt)
+
+macOS / Linux:
+
+````bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+````
+
+Windows (PowerShell):
+
+````powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+````
+
+**3. Run the whole workflow with one command**
+
+````bash
+python run_all.py
+````
+
+[`run_all.py`](run_all.py) runs these ten stages in order (about 2 minutes plus the download), and stops with an error message if any stage fails:
+
+1. Download the museum files from Box: [`download_box.py`](scripts/download_box.py) (~650 MB; skipped if the files are already in `data/raw/` with matching checksums)
+2. Verify all three datasets against their SHA-256 checksums
+3. Assess source data quality: [`assess_quality.py`](scripts/assess_quality.py)
+4. Clean the data: [`clean_data.py`](scripts/clean_data.py)
+5. Assess quality after cleaning: [`assess_cleaned_quality.py`](scripts/assess_cleaned_quality.py)
+6. Compare quality before and after cleaning: [`compare_quality.py`](scripts/compare_quality.py)
+7. Integrate the datasets: [`integrate.py`](scripts/integrate.py)
+8. Assess quality after integration: [`assess_integration.py`](scripts/assess_integration.py)
+9. Analyze the research questions: [`analyze_data.py`](scripts/analyze_data.py)
+10. Draw the charts: [`visualize.py`](scripts/visualize.py)
+
+**4. Find the outputs**
+
+| Output | Location |
+|---|---|
+| Quality and cleaning reports | [`results/`](results/) |
+| Integration results | [`results/integration/`](results/integration/) |
+| Analysis tables | [`results/analysis/`](results/analysis/) |
+| Charts | [`results/figures/`](results/figures/) |
+| Cleaned data and the full integrated table | `data/cleaned/` and `data/integrated/` (created by the workflow, not stored in GitHub) |
+
+The workflow uses a fixed random seed (477), so a fresh run reproduces the committed results.
+
+**If the Box download fails:** download `met_artworks.csv` and `cleveland_artworks.json` from the project's Box folder, put them in `data/raw/`, and run `python run_all.py` again. The checksums confirm you have the correct files.
 
 ## References
 
@@ -344,6 +462,28 @@ python scripts/assess_integration.py   # post-integration quality assessment
 - Python Software Foundation. *difflib — Helpers for computing deltas* (Python 3 standard library). https://docs.python.org/3/library/difflib.html
 
 - Wikidata contributors. *Wikidata Query Service.* https://query.wikidata.org (data CC0)
+
+**Datasets**
+
+- The Metropolitan Museum of Art. (2026). *The Metropolitan Museum of Art Open Access* [Data set, `MetObjects.csv`]. CC0 1.0. https://github.com/metmuseum/openaccess
+
+- Cleveland Museum of Art. (2026). *Cleveland Museum of Art Open Access* [Data set, `data.json`]. CC0 1.0. https://github.com/ClevelandMuseumArt/openaccess
+
+- Wikidata contributors. (2026). *Wikidata* [Data set, retrieved through the Wikidata Query Service]. CC0 1.0. https://www.wikidata.org and https://query.wikidata.org
+
+**Software**
+
+- Harris, C. R., et al. (2020). Array programming with NumPy. *Nature*, 585, 357–362. *NumPy* (v2.2.6). https://numpy.org
+
+- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science & Engineering*, 9(3), 90–95. *Matplotlib* (v3.10.9). https://matplotlib.org
+
+- Reitz, K., et al. *Requests* (v2.32.3). https://requests.readthedocs.io
+
+**Methods**
+
+- Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018.
+
+- Christen, P. (2012). *Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection.* Springer.
 
 ## Licensing
 
@@ -354,3 +494,4 @@ source licenses, attribution, and ethical considerations.
 
 The proposed software license is MIT, pending
 confirmation from the project contributors.
+The project's original code is released under the MIT License; see [`LICENSE`](LICENSE).
