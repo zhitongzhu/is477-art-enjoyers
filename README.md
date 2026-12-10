@@ -66,6 +66,27 @@ Cleveland's available record updates range from May 1, 2026 to November 18, 2026
 #### Integration Feasibility:
 While there were missing values and inconsistencies, integration is feasible because the datasets have usable information that support record linkage. Wikidata identifiers provide a basis for direct matching and when unavailable, artist names and biographical information can be used. We believe that standardizing date formats and addressing missing values before integration can improve the feasibility. However, any ambiguous identities and conflicting information should be treated with caution. Our detailed assessment results can be found in results/preliminary_quality.csv
 
+## Data Cleaning:
+After our preliminary data quality assessment, we implemented cleaning procedures to tackle our inconsistent data and  missing value issues. This process was documented in scripts/clean_data.py
+
+#### Metropolitan Museum of Art:
+The MET dataset had inconsistent artist birth and death dates. Placeholder values of 9999 and 0 were standardized as missing values which affected 23,738 entries. In addition, there were 1774 incomprehensible date entries which we converted to missing values. There were 4,839 full date entries that were standardized to year-only values. Pipe-separated date fields were preserved to maintain relationship between the artists and their biographical information and so all 503,378 artwork records were retained.
+
+#### Cleveland Museum of Art
+We standardized birth and death years to a consistent year format. 1 placeholder death year was converted to a missing value, 12 entries with death years preceding birth years were flagged for further review instead of being changed without support. In total, all 68,819 artwork recoeds, 57,045 creator entries, and 9,135 unique creator identifiers were preserved.
+
+#### Wikidata
+There were 188 unknown date values removed and treated as missing information. This process delivered 1 duplicate binding row which we removed. Therefore, the number of binding rows decreased from 25,679 to 25,678 and all 19,665 unique artist identifiers were preserved. There were 16 timing conflicts that were flagged for review. Due to this, the conflicting years and multiple citizenships were preserved to avoid removing potentially legitimate information or introducing changes with support.
+
+#### Cleaning Evaluation
+Our cleaned datasets were evaluated with the same 4 data quality factors as the preliminary. After cleaning, all 3 datasets had 0 date entries that were classified as incomprehensible after the checks. However, missing date counts increased because placeholders and useable values were converted to missing instead of being removed. Any remaining issues were documented as unresolved quality issues.
+
+The cleaning process improved date format consistency and validity while preserving artwork records and any unique identifiers. However, automated cleaning does not guarantee factual accuracy as any missing information is still a limitation.
+
+#### Reproducibility and Data Integrity:
+The original datasets were preserved in data/cleaned/. SHA-256 integrity verification confirmed that our original datasets remained unchanged after the initial cleaning. The cleaned datasets retain the input structures required by integrate.py. The run_all.py workflow was updated in order to execute data cleaning, post-cleaning quality assessment, as well as quality comparison before integration. 
+
+
 ### Post-integration quality assessment
 
 [`scripts/assess_integration.py`](scripts/assess_integration.py) measures the integrated data on all four dimensions. It writes [`results/integration/post_integration_quality.csv`](results/integration/post_integration_quality.csv).
