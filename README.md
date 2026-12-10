@@ -48,6 +48,23 @@
 
 
 ## Data Quality
+### Pre-integration Quality Assessment
+Before integration, we evaluated the Metropolitian Museum of Art (MET), Cleveland Museum of Art, and the Wikidata datasets over 4 data quality factors (Completeness, Accuracy, Consistency, and Timeliness). Our assessment was conducted used scripts/assess_quality.py.
+
+#### Completeness:
+Out of the 503,378 MET artworks that we analyzed, about 39.7% were missing artist names, 45.4% missing artist nationalities, and 53.1% were missing artist Wikidata URLS. Out of the 68,819 Cleveland artworks, about 29.2% didn't contain any creator information. Among the 57,045 artist entries, about 17.5% were missing birth years and 26.4% were missing death years. Wikidata contained 25,679 binding rows which represents 19,665 unique artists who are missing birth and death dates, citizenship information. These results show the potential of integrating the datasets to improve information completeness.
+
+#### Accuracy:
+We found that there were 1,774 incomprehensible data entries in the MET dataset, 1 in Cleveland, and 188 in Wikidata. In addition, 12 Cleveland creator entries and 16 Wikidata binding rows contained misinformation such as death years that preceded birth years. Checking this information identified any potential accuracy issues as opposed to verifying the historical information.
+
+#### Consistency:
+The Wikidata contained no duplicate binding rows and neither of the museum datasets contained any duplicate artwork identifiers before cleaning. However, the MET dataset did have inconsistent date formats. Wikidata did have 808 artists with conflicting birth years and 446 with conflicting death years. Additional identity consistency issues found during integration was 53 individuals associated with multiple Cleveland creator IDs and issues with MET Constituent IDs. 
+
+#### Timeliness:
+Cleveland's available record updates range from May 1, 2026 to November 18, 2026. There was a median of 194 days since the most recent update. Only 75 records were found missing or having incomprehensible information. We could not verify any reliable source update dates for the Wikidata and MET datasets.
+
+#### Integration Feasibility:
+While there were missing values and inconsistencies, integration is feasible because the datasets have usable information that support record linkage. Wikidata identifiers provide a basis for direct matching and when unavailable, artist names and biographical information can be used. We believe that standardizing date formats and addressing missing values before integration can improve the feasibility. However, any ambiguous identities and conflicting information should be treated with caution. Our detailed assessment results can be found in results/preliminary_quality.csv
 
 ### Post-integration quality assessment
 
