@@ -12,6 +12,13 @@
 
 - Documented the matching rules and data dictionary.
 
+**Jared: Data Acquisition and Storage
+- Acquired and organized datasets from the Metropolitan Museum of Art, Cleveland Museum of Art, and Wikidata.
+- Developed scripts/acquire_met.py, scripts/acquire_cleveland.py, and scripts/acquire_wikidata.py to retrieve source data.
+- Implemented automated Box downloads for large datasets and SHA-256 checksum verification to ensure data integrity.
+- Documented dataset sources, formats, licensing, storage, and acquisition challenges in docs/data_sources.md.
+- Tested the acquisition and verification processes alongside the integration and post-integration quality assessment scripts.
+
 ## Data Integration
 
 [`scripts/integrate.py`](scripts/integrate.py) joins the three sources at the artist level. Full matching rules and the schema diagram are in [`docs/integration_plan.md`](docs/integration_plan.md). Every output column is described in [`docs/integrated_data_dictionary.md`](docs/integrated_data_dictionary.md).
