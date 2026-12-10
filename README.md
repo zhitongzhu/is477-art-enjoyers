@@ -24,6 +24,34 @@
 - Developed scripts for data cleaning, quality reassessment, and before-and-after quality comparison.
 - Updated `run_all.py` to incorporate source-level cleaning before integration and successfully tested the complete workflow.
 - Documented quality findings, cleaning procedures, and remaining limitations in `README.md`, `docs/data_cleaning.md`, and `docs/workflow.md`.
+  
+## Data Acquisition and Storage
+
+This project integrates three datasets acquired from the Metropolitan Museum of Art (Met), Cleveland Museum of Art, and Wikidata. Python acquisition scripts were developed in order to retrieve and organize the datasets while also preserving their original formats.
+
+#### Metropolitan Museum of Art
+
+The Met dataset was acquired through the official [Met Open Access repository](https://github.com/metmuseum/openaccess) using `scripts/acquire_met.py`. The dataset contains 503,378 artwork records with 54 attributes, including artwork information, artist names, nationalities, biographical dates, and Wikidata identifiers. The official bulk CSV was used to obtain collection-wide metadata and the dataset is approximately 325 MB and is stored as `data/raw/met_artworks.csv`.
+
+#### Cleveland Museum of Art
+
+The Cleveland dataset was acquired through the [Cleveland Museum Open Access repository](https://github.com/ClevelandMuseumArt/openaccess) using `scripts/acquire_cleveland.py`. The dataset contains 68,819 artwork records with artwork metadata and nested creator information, including artist names, birth and death years, and biographical descriptions. An initial attempt to acquire records through API pagination ended up in duplicate artwork identifiers. In order to address this issue, we decided to switch to the official bulk JSON dataset, which contained 68,819 unique artwork IDs. The dataset is approximately 330 MB and is stored as `data/raw/cleveland_artworks.json`.
+
+#### Wikidata
+
+Artist information was acquired through the [Wikidata Query Service](https://query.wikidata.org/) using SPARQL queries implemented in `scripts/acquire_wikidata.py`. The queries used artist identifiers from the Met dataset in order to retrieve artist names, birth and death dates, and countries of citizenship. Because the queries were based on Met identifiers, artists appearing exclusively in Cleveland may not be properly represented. This creates a limitation in the coverage of artist biographical information across the two museums. The dataset is approximately 17 MB and is stored as `data/raw/wikidata_artists.json`.
+
+### Data Storage
+
+The two museum datasets used exceeds GitHub's file size limit and are stored in the team's [shared Box folder](https://uofi.app.box.com/folder/439406075201). The smaller Wikidata dataset is stored directly in the GitHub repository and automated retrieval allows the museum datasets to be downloaded directly into `data/raw/`, which removes the need to manually download files from Box.
+
+### Data Integrity Verification
+
+SHA-256 checksums were generated for all three datasets during acquisition. The verification script, `scripts/verify_integrity.py`, calculates each dataset's checksum and compares it against its recorded value to ensure that the original files remain unchanged. All 3 datasets successfully passed SHA-256 integrity verification and the automated Box downloads were also tested by removing the local museum datasets and retrieving new copies. Both downloaded files matched their original checksums, demonstrating that the acquisition and retrieval processes are reproducible.
+
+### Reproducibility
+
+The original dataset snapshots can be verified from the repository root using `python scripts/verify_integrity.py`. The complete automated workflow can be also be executed using `python run_all.py`. The workflow retrieves the  datasets from Box, verifies the data integrity, and performs the preliminary quality assessment, data cleaning, quality reassessment, integration, analysis, and visualization. For any additional information about acquisition methods, licensing, and known limitations, see [Data Sources and Acquisition Documentation](docs/data_sources.md).
 
 ## Data Integration
 
@@ -33,13 +61,13 @@
 
 **Steps** (following the Week 8 record linkage pipeline):
 
-1. **Pre-processing:** split 104,526 multi-creator Met records into one row per creator. Lowercase names and remove accents and punctuation, parse Cleveland's "Name (Nationality, birth–death)" descriptions with regular expressions, collapse 25,679 Wikidata rows to 19,665 artists which keeps multiple citizenships in one field so they cannot multiply artwork counts.
+1. **Pre-processing:** split 104,526 multi-creator Met records into one row per creator. Made all names and removed accents and punctuation, parse Cleveland's "Name (Nationality, birth–death)" descriptions with regular expressions, collapse 25,679 Wikidata rows to 19,665 artists which keeps multiple citizenships in one field so they cannot multiply artwork counts.
 
 2. **Deduplication:** merge 25 Met records without a QID into the QID record of the same person (same name and life years).
 
-3. **Comparison and classification:** a Cleveland creator is confirmed when the name matches and birth and death years agree within 2 years. Creators with no same name candidate go to a fuzzy stage. Blocking on birth year (±2), then a 0–1 name similarity ratio (Python's `difflib` like the Levenshtein ratio from Week 8). Unresolved cases are ambiguous and kept for review. A name alone never creates a link.
+3. **Comparison and classification:** a Cleveland creator is confirmed when the name of the creator matches and birth and death years agree within 2 years. Creators with no same name candidate go to a fuzzy stage. Blocking on birth year (±2), then a 0–1 name similarity ratio (Python's `difflib` like the Levenshtein ratio from Week 8). Unresolved cases are ambiguous and kept for review. We never use the name alone to connect any data as it is unreliable.
 
-4. **Integrated tables:** one row per museum × artwork × creator (536,240 rows, regenerated by the workflow [sample](results/integration/integrated_sample_2000.csv)), and [one row per artist](results/integration/artists_integrated.csv) with distinct artwork counts per museum. All joins are many to one and row counts are asserted.
+4. **Integrated tables:** one row per museum, artwork, creator (536,240 rows, regenerated by the workflow [sample](results/integration/integrated_sample_2000.csv)), and [one row per artist](results/integration/artists_integrated.csv) with distinct artwork counts per museum. All joins are many to one and row counts are asserted.
 
 **Results** ([`match_summary.json`](results/integration/match_summary.json)):
 
