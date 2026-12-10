@@ -25,7 +25,7 @@
 - Updated `run_all.py` to incorporate source-level cleaning before integration and successfully tested the complete workflow.
 - Documented quality findings, cleaning procedures, and remaining limitations in `README.md`, `docs/data_cleaning.md`, and `docs/workflow.md`.
   
-## Data Acquisition and Storage
+## Data Profile
 
 This project integrates three datasets acquired from the Metropolitan Museum of Art (Met), Cleveland Museum of Art, and Wikidata. Python acquisition scripts were developed in order to retrieve and organize the datasets while also preserving their original formats.
 
@@ -87,11 +87,11 @@ The original dataset snapshots can be verified from the repository root using `p
 
 - **Duplicates:** 53 people appear under two Cleveland creator IDs ([list](results/integration/cleveland_possible_duplicate_creators.csv)).
 
-### Relevance to Research Questions
+#### Relevance to Research Questions
 
 The Metropolitan and Cleveland datasets provide artwork and artist information which is important to compare the nationality distribution, historical representation, and shared artists across the museum collections. Wikidata suuports these datasets with artist biographical information, which allows us to evaluate whether integration improves data completeness.
 
-### Ethical and Legal Considerations
+#### Ethical and Legal Considerations
 
 All three source datasets are available under CC0 1.0, allowing their reuse and redistribution. We preserve source attribution and document licensing information in DATA_LICENSE.md. Any missing biographical information and inconsistent nationality classifications may introduce bias into comparisons. Therefore, our findings are representative of the available records opposed to the broader population of artists.
 
