@@ -17,7 +17,10 @@ flowchart TD
     B[Wikidata GitHub Snapshot] --> E[SHA-256 Verification]
     D --> E
     E --> F[Source Data Quality Assessment]
-    F --> G[Normalization and Duplicate Resolution]
+    F --> C[Source Data Cleaning]
+    C --> P[Post-cleaning Quality Assessment]
+    P --> Q[Before-and-after Quality Comparison]
+    Q --> G[Normalization and Duplicate Resolution]
     G --> H[Record Linkage and Fuzzy Matching]
     H --> I[Integrated Dataset]
     I --> J[Post-integration Quality Assessment]
@@ -33,11 +36,13 @@ flowchart TD
 | 1. Dataset retrieval | [download_box.py](../scripts/download_box.py) | Raw museum datasets |
 | 2. Integrity verification | [run_all.py](../run_all.py) | SHA-256 validation |
 | 3. Source quality assessment | [assess_quality.py](../scripts/assess_quality.py) | preliminary_quality.csv |
-| 4. Integration | [integrate.py](../scripts/integrate.py) | Integrated datasets and matching results |
-| 5. Post-integration assessment | [assess_integration.py](../scripts/assess_integration.py) | post_integration_quality.csv |
-| 6. Analysis | [analyze_data.py](../scripts/analyze_data.py) | Four analytical CSV files |
-| 7. Visualization | [visualize.py](../scripts/visualize.py) | Four PNG figures |
-
+| 4. Data cleaning | [clean_data.py](../scripts/clean_data.py) | Cleaned datasets, cleaning_summary.csv, unresolved_quality_issues.csv |
+| 5. Post-cleaning assessment | [assess_cleaned_quality.py](../scripts/assess_cleaned_quality.py) | cleaned_quality.csv |
+| 6. Quality comparison | [compare_quality.py](../scripts/compare_quality.py) | quality_comparison.csv |
+| 7. Integration | [integrate.py](../scripts/integrate.py) | Integrated datasets and matching results |
+| 8. Post-integration assessment | [assess_integration.py](../scripts/assess_integration.py) | post_integration_quality.csv |
+| 9. Analysis | [analyze_data.py](../scripts/analyze_data.py) | Four analytical CSV files |
+| 10. Visualization | [visualize.py](../scripts/visualize.py) | Four PNG figures |
 ## Data Acquisition and Integrity
 
 The Met and Cleveland datasets are retrieved from Box
@@ -56,6 +61,28 @@ A previously encountered Wikidata checksum discrepancy
 was resolved by restoring the verified original bytes.
 
 The workflow terminates if integrity verification fails.
+
+## Data Cleaning:
+
+The cleaning process performs:
+
+- Standardization of artist birth and death date formats
+- Conversion of placeholder and invalid dates to missing values
+- Identification of timing inconsistencies
+- Removal of duplicate Wikidata binding rows
+
+The original datasets can be found in `data/raw/`
+Cleaned datasets are found in `data/cleaned/`.
+
+The cleaned datasets are reassessed and compared against the preliminary.
+
+Cleaning Outputs:
+- [Cleaning Summary](../results/cleaning_summary.csv)
+- [Post-cleaning Quality Assessment](../results/cleaned_quality.csv)
+- [Quality Comparison](../results/quality_comparison.csv)
+- [Unresolved Quality Issues](../results/unresolved_quality_issues.csv)
+
+See [Data Cleaning Documentation](data_cleaning.md) for details.
 
 ## Data Integration
 
@@ -79,9 +106,12 @@ Integration parameters:
 The current integration contains 536,240 artwork-creator
 associations.
 
-The workflow includes internal normalization and duplicate
-resolution, but separate source-level cleaning has not
-yet been incorporated.
+The workflow incorporates separate source-level cleaning
+before integration, in addition to internal normalization
+and duplicate resolution.
+
+The cleaned datasets are passed to integrate.py through
+the --met, --cleveland, and --wikidata arguments.
 
 See [Integration Plan](integration_plan.md) for details.
 
@@ -135,7 +165,7 @@ and stops when a required stage fails.
 
 ## Reproducibility Status
 
-All seven stages have been executed successfully,
+All ten stages have been executed successfully,
 including the updated integration and analysis scripts.
 
 All three raw datasets passed SHA-256 verification.
@@ -154,3 +184,4 @@ remain to be completed.
 - [Integration Plan](integration_plan.md)
 - [Machine-readable Metadata](../metadata.json)
 - [Data Licensing](../DATA_LICENSE.md)
+- [Data Cleaning](data_cleaning.md)
