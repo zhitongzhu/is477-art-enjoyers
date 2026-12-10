@@ -38,7 +38,7 @@ cle_creator_id,cle_name,cle_birth,cle_death,match_status,reason,matched_entity_i
 10628,Hans Schmidt,,1669.0,unmatched,no Met/Wikidata name match,,,0,
 10691,Negroli Workshop,1500.0,1561.0,unmatched,no Met/Wikidata name match,,,0,
 10735,Policoro Painter,,,unmatched,no Met/Wikidata name match,,,0,
-10789,Master A,,0.0,unmatched,no Met/Wikidata name match,,,0,
+10789,Master A,,,unmatched,no Met/Wikidata name match,,,0,
 10906,Painter of Berlin 1899,,,unmatched,no Met/Wikidata name match,,,0,
 1094,Forbes J. Whiteside,1918.0,2015.0,unmatched,no Met/Wikidata name match,,,0,
 10987,Workshop of Athens 894,,,unmatched,no Met/Wikidata name match,,,0,

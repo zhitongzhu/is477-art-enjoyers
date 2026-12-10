@@ -1,0 +1,13 @@
+dataset,operation,count
+Cleveland,artworks_processed,68819
+Cleveland,chronology_conflicts_flagged,12
+Cleveland,creator_entries_processed,57045
+Cleveland,placeholders_removed,1
+Met,artworks_processed,503378
+Met,full_dates_normalized,4839
+Met,invalid_dates_removed,1774
+Met,placeholders_removed,23738
+Wikidata,binding_rows_processed,25679
+Wikidata,chronology_conflicts_flagged,16
+Wikidata,duplicate_bindings_removed,1
+Wikidata,unknown_dates_removed,188
